@@ -17,6 +17,7 @@ Every tool except `list_projects` and `get_result` takes a **project**, by the n
 | Tracked list, visibility summary, results list | A few seconds |
 | Search Console connection check, Search Console query | A few seconds |
 | Content brief, draft, FAQs, key points, featured image | One to three minutes |
+| Draft review | One to two minutes |
 | AEO audit | Two to four minutes |
 | Content refresh | Three to six minutes |
 | Internal links | About a minute |
@@ -170,6 +171,124 @@ Writes the key points of one piece of content: short, quotable statements in you
 Ask: "Give me key points for the SBOM guide draft."
 
 ## Audits and links
+
+### review_draft
+
+Reviews a draft before you publish it and returns up to five findings, most important first. It is a quick editorial read for AEO, SEO and AI-sounding writing. The draft can come from anywhere: Google Docs, Word, your CMS or the chat. It works for a person asking in a chat and for an agent that fixes the draft on its own.
+
+| Input | Required | Meaning |
+|---|---|---|
+| content | yes | The whole draft as text or Markdown, with its title, headings and links as written. Up to 300 KB, about 300,000 characters or 45,000 words. |
+| targetQuery | no | The question or search the page should win, up to 200 characters. Without it Hi, Moose infers one from the draft and labels it inferred. |
+| contentType | no | The kind of page, when you know it: `blog-post`, `glossary-post`, `comparison-page`, `product-page`, `landing-page`, `solutions-page`, `documentation`, `case-study` or `other`. Without it Hi, Moose detects the type from the draft. |
+| metaDescription | no | The meta description written for the page, up to 1,000 characters. It is checked against the draft. |
+| title | no | The title, when it is not the first heading of the draft |
+| outline | no | Only for a draft sent in parts: the full list of its headings |
+
+Hi, Moose first works out what kind of page the draft is and what its reader wants, then reviews it as that kind of page. A product, landing or solutions page is reviewed as a sales page: it is never told to add an FAQ, a summary box or more background. The result names the content type, whether it was given or detected, and how sure the detection is. When the detection is unsure, pass `contentType` and ask again.
+
+Pass `contentType` whenever your workflow already knows it. These are the values:
+
+| contentType | Use it for |
+|---|---|
+| `blog-post` | An article, guide or explainer. An article that compares two approaches or technologies is still a blog post. |
+| `glossary-post` | A page whose job is to define one term |
+| `comparison-page` | A sales page that sets your product against named competitors |
+| `product-page` | A page about one product or one product feature |
+| `landing-page` | A campaign, sign-up, download or event page built around one call to action |
+| `solutions-page` | A use-case or industry page |
+| `documentation` | Product documentation, a tutorial or a set-up guide |
+| `case-study` | A customer story |
+| `other` | Anything else, such as a press release |
+
+It checks five things:
+
+- whether the draft gives the reader of the target query what they came for
+- whether the answers are easy to find and still correct when quoted on their own
+- whether important claims are supported
+- the title, the headings, the link text and the meta description when one is passed
+- passages that say nothing specific or repeat an earlier point
+
+It uses the project's Brand Truth, brand voice and brand guidelines when they are saved.
+
+Only findings a careful editor would insist on are returned. A draft that needs nothing returns no findings, and that is a normal result. Before a finding is returned, Hi, Moose checks that the quoted passage is in the draft word for word, that the proposed text adds no number or link the draft does not contain, and, in a second read of the whole draft, that the problem is real and the fix does not change what the draft says. A finding that fails any of these is dropped.
+
+Every finding has the same fields, so an agent can apply it without asking anyone:
+
+| Field | Meaning |
+|---|---|
+| id | `F1`, `F2` and so on, most important first |
+| severity | `must_fix` or `should_fix` |
+| area | Which of the five checks it belongs to: `intent`, `answer`, `evidence`, `basics` or `writing` |
+| section | The heading the passage sits under, or `Title`, `Opening` or `Meta description` |
+| currentText | The exact passage, as it is in the draft. Empty when the finding is about something missing. |
+| occurrences | How many times that passage appears in the draft. Above 1, use `section` to find the right one. |
+| issue | What is wrong and what it costs the reader |
+| action | `replace`, `delete`, `insert` or `add_information` |
+| newText | The text to put in, for `replace` and `insert` |
+| informationNeeded | For `add_information`: exactly what is missing and where it goes, such as the source of a figure |
+
+Hi, Moose never makes up a source, a figure or an example to close a finding. It also never makes a draft worse: a claim without a source is flagged, never removed or softened. When the missing information cannot be found, the passage stays exactly as the writer wrote it.
+
+It is a review, not a rewrite: you get findings, never a revised draft. There is no score, no live search and no competitor research. Use `run_aeo_audit` for those. The review is not saved in the Library.
+
+#### For agent workflows
+
+The result comes back twice: as readable text, and as structured JSON with a published output schema, so an agent or a script can rely on the field names. The schema is part of the tool list at `https://mcp.himoose.com/tools.json`.
+
+Besides `findings`, the structured result carries:
+
+| Field | Meaning |
+|---|---|
+| schemaVersion | The version of the result shape. Within one version, fields are only added, never removed or renamed. |
+| contentType | The kind of page the draft was reviewed as |
+| contentTypeSource | `given` when you passed it, `detected` when Hi, Moose worked it out |
+| contentTypeConfidence | `high`, `medium` or `low`, for a detected type. On `low`, pass `contentType` and ask again. |
+| searchIntent | What the reader wants: `informational`, `how-to`, `comparison`, `commercial`, `transactional` or `navigational` |
+| targetQuery, targetQueryInferred | The query the draft was reviewed against, and whether Hi, Moose inferred it |
+| summary | Two sentences: what the draft does well and what most needs fixing |
+| findingCount, mustFixCount | How many findings came back, and how many of them are `must_fix` |
+| received | What arrived: words, headings, first and last heading |
+| brandContextUsed | Which of Brand Truth, brand voice and brand guidelines the review used |
+| checks | How many candidate findings there were and how many were dropped before the result |
+
+One finding looks like this:
+
+```json
+{
+  "id": "F1",
+  "severity": "must_fix",
+  "area": "evidence",
+  "section": "How fast is the fix?",
+  "currentText": "Acme Scan finds the issue and, according to studies, teams fix it 80% faster.",
+  "occurrences": 1,
+  "issue": "The 80% figure has no source, baseline or method, so a reader cannot check it.",
+  "action": "add_information",
+  "newText": null,
+  "informationNeeded": "The source of the 80% figure, what it was compared with and how it was measured. Add it right after this sentence."
+}
+```
+
+To apply the findings to a draft:
+
+1. Compare the `received` counts with the draft you sent. If they do not match, part of the draft did not arrive: send it again before changing anything.
+2. Take the findings in order. Find `currentText` in the draft. It is the draft's own text as a reader sees it, so a backslash that Google Docs puts before characters such as `_` or `#` is not in it.
+3. Do what `action` says:
+    - `replace`: put `newText` in place of `currentText`.
+    - `delete`: remove `currentText`.
+    - `insert`: add `newText` right after `currentText`, or in the section named in `section` when `currentText` is empty.
+    - `add_information`: look for what `informationNeeded` names in the sources you have, and add it where it says. When it cannot be found, leave the passage exactly as it is and report the finding as open, so a person can decide. Never remove or soften the claim.
+4. Change nothing the findings do not name, and never make up a source, a figure or an example.
+
+An empty `findings` list means the draft needs nothing on these checks. Leave it as it is.
+
+A draft review runs on the host device. On managed plans it runs in Hi, Moose's cloud when no host device is online. A cloud review uses the Brand Truth and brand voice saved for the project, and not the brand guidelines, which stay on the host device. The result says which of the three it used.
+
+The result starts with a "Received" line: the word count and the first and last heading of what arrived. Compare it with your draft to confirm the app sent all of it. A draft over the size limit is refused, never cut. The app then sends it in parts.
+
+Marks left by Google Docs or Word, such as a backslash before some characters or an empty first row in a table, are ignored.
+
+Ask: "Review this draft before I publish it: ..." or "Review my Google Doc 'SBOM guide' for the query 'SBOM generation tools'." or "Review this product page draft and apply the fixes: ..."
 
 ### run_aeo_audit
 

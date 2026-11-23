@@ -1,5 +1,5 @@
 ---
-source_hash: 780b3421a57ea7f13379e6beb69cb312371a853d9871504180935266ae4703a4
+source_hash: 22c2f348bf32b9505e851bb5587d0646d617edd32122835f0193bc57aa10132a
 ---
 
 # Werkzeug-Referenz
@@ -21,6 +21,7 @@ Jedes Werkzeug außer `list_projects` und `get_result` braucht ein **Projekt**, 
 | Verfolgungsliste, Sichtbarkeits-Zusammenfassung, Ergebnisliste | Wenige Sekunden |
 | Prüfung der Search-Console-Verbindung, Search-Console-Abfrage | Wenige Sekunden |
 | Content-Briefing, Entwurf, FAQs, Kernaussagen, Beitragsbild | Ein bis drei Minuten |
+| Entwurfsdurchsicht | Ein bis zwei Minuten |
 | AEO-Audit | Zwei bis vier Minuten |
 | Inhaltsaktualisierung | Drei bis sechs Minuten |
 | Interne Links | Etwa eine Minute |
@@ -174,6 +175,124 @@ Schreibt die Kernaussagen eines Inhalts: kurze, zitierfähige Aussagen in der St
 Fragen Sie: „Gib mir Kernaussagen für den Entwurf des SBOM-Leitfadens.“
 
 ## Audits und Links
+
+### review_draft
+
+Sieht einen Entwurf durch, bevor Sie ihn veröffentlichen, und gibt bis zu fünf Befunde zurück, den wichtigsten zuerst. Es ist eine schnelle redaktionelle Durchsicht auf AEO, SEO und Text, der nach KI klingt. Der Entwurf kann von überall kommen: Google Docs, Word, Ihr CMS oder der Chat. Es eignet sich für eine Person, die in einem Chat fragt, und für einen Agenten, der den Entwurf selbstständig korrigiert.
+
+| Eingabe | Pflicht | Bedeutung |
+|---|---|---|
+| content | ja | Der ganze Entwurf als Text oder Markdown, mit Titel, Überschriften und Links, wie sie geschrieben sind. Bis zu 300 KB, etwa 300.000 Zeichen oder 45.000 Wörter. |
+| targetQuery | nein | Die Frage oder Suche, die die Seite gewinnen soll, bis zu 200 Zeichen. Ohne Angabe leitet Hi, Moose eine aus dem Entwurf ab und kennzeichnet sie als abgeleitet. |
+| contentType | nein | Die Art der Seite, wenn Sie sie kennen: `blog-post`, `glossary-post`, `comparison-page`, `product-page`, `landing-page`, `solutions-page`, `documentation`, `case-study` oder `other`. Ohne Angabe erkennt Hi, Moose die Art aus dem Entwurf. |
+| metaDescription | nein | Die für die Seite geschriebene Meta-Beschreibung, bis zu 1.000 Zeichen. Sie wird mit dem Entwurf abgeglichen. |
+| title | nein | Der Titel, wenn er nicht die erste Überschrift des Entwurfs ist |
+| outline | nein | Nur für einen Entwurf, der in Teilen gesendet wird: die vollständige Liste seiner Überschriften |
+
+Hi, Moose ermittelt zuerst, welche Art von Seite der Entwurf ist und was ihr Leser will, und sieht ihn dann als diese Art von Seite durch. Eine Produktseite, Landingpage oder Lösungsseite wird als Verkaufsseite durchgesehen: Dabei wird nie verlangt, FAQs, einen Zusammenfassungskasten oder mehr Hintergrund zu ergänzen. Das Ergebnis nennt den Inhaltstyp, ob er angegeben oder erkannt wurde und wie sicher die Erkennung ist. Ist die Erkennung unsicher, übergeben Sie `contentType` und fragen Sie erneut.
+
+Übergeben Sie `contentType` immer dann, wenn Ihr Workflow ihn schon kennt. Das sind die Werte:
+
+| contentType | Verwenden für |
+|---|---|
+| `blog-post` | Ein Artikel, ein Leitfaden oder ein erklärender Text. Ein Artikel, der zwei Ansätze oder Technologien vergleicht, ist weiterhin ein Blogbeitrag. |
+| `glossary-post` | Eine Seite, deren Aufgabe es ist, einen Begriff zu definieren |
+| `comparison-page` | Eine Verkaufsseite, die Ihr Produkt namentlich genannten Wettbewerbern gegenüberstellt |
+| `product-page` | Eine Seite über ein Produkt oder eine Produktfunktion |
+| `landing-page` | Eine Kampagnen-, Anmelde-, Download- oder Veranstaltungsseite, die auf eine einzige Handlungsaufforderung ausgerichtet ist |
+| `solutions-page` | Eine Seite zu einem Anwendungsfall oder einer Branche |
+| `documentation` | Produktdokumentation, ein Tutorial oder eine Einrichtungsanleitung |
+| `case-study` | Eine Kundengeschichte |
+| `other` | Alles andere, etwa eine Pressemitteilung |
+
+Es prüft fünf Dinge:
+
+- ob der Entwurf dem Leser der Zielanfrage gibt, weswegen er gekommen ist
+- ob die Antworten leicht zu finden sind und auch dann noch stimmen, wenn sie für sich allein zitiert werden
+- ob wichtige Aussagen belegt sind
+- den Titel, die Überschriften, die Linktexte und die Meta-Beschreibung, wenn eine übergeben wird
+- Passagen, die nichts Konkretes sagen oder einen früheren Punkt wiederholen
+
+Es nutzt Brand Truth, Markenstimme und Markenrichtlinien des Projekts, wenn sie gespeichert sind.
+
+Zurückgegeben werden nur Befunde, auf denen ein sorgfältiger Redakteur bestehen würde. Ein Entwurf, der nichts braucht, liefert keine Befunde, und das ist ein normales Ergebnis. Bevor ein Befund zurückgegeben wird, prüft Hi, Moose, dass die zitierte Passage Wort für Wort im Entwurf steht, dass der vorgeschlagene Text keine Zahl und keinen Link hinzufügt, die der Entwurf nicht enthält, und, in einem zweiten Lesen des ganzen Entwurfs, dass das Problem echt ist und die Korrektur nicht ändert, was der Entwurf aussagt. Ein Befund, der eine dieser Prüfungen nicht besteht, wird verworfen.
+
+Jeder Befund hat dieselben Felder, damit ein Agent ihn umsetzen kann, ohne jemanden zu fragen:
+
+| Feld | Bedeutung |
+|---|---|
+| id | `F1`, `F2` und so weiter, der wichtigste zuerst |
+| severity | `must_fix` oder `should_fix` |
+| area | Zu welcher der fünf Prüfungen er gehört: `intent`, `answer`, `evidence`, `basics` oder `writing` |
+| section | Die Überschrift, unter der die Passage steht, oder `Title`, `Opening` oder `Meta description` |
+| currentText | Die genaue Passage, wie sie im Entwurf steht. Leer, wenn der Befund etwas Fehlendes betrifft. |
+| occurrences | Wie oft diese Passage im Entwurf vorkommt. Über 1 nutzen Sie `section`, um die richtige zu finden. |
+| issue | Was nicht stimmt und was es den Leser kostet |
+| action | `replace`, `delete`, `insert` oder `add_information` |
+| newText | Der einzusetzende Text, für `replace` und `insert` |
+| informationNeeded | Für `add_information`: genau, was fehlt und wohin es gehört, etwa die Quelle einer Zahl |
+
+Hi, Moose erfindet nie eine Quelle, eine Zahl oder ein Beispiel, um einen Befund zu schließen. Es macht einen Entwurf auch nie schlechter: Eine Aussage ohne Quelle wird markiert, nie entfernt oder abgeschwächt. Ist die fehlende Information nicht zu finden, bleibt die Passage genau so, wie der Verfasser sie geschrieben hat.
+
+Es ist eine Durchsicht, keine Neufassung: Sie erhalten Befunde, nie einen überarbeiteten Entwurf. Es gibt keine Bewertung, keine Live-Suche und keine Wettbewerberrecherche. Nutzen Sie dafür `run_aeo_audit`. Die Durchsicht wird nicht in der Library gespeichert.
+
+#### Für Agenten-Workflows
+
+Das Ergebnis kommt zweimal zurück: als lesbarer Text und als strukturiertes JSON mit veröffentlichtem Ausgabeschema, sodass sich ein Agent oder ein Skript auf die Feldnamen verlassen kann. Das Schema ist Teil der Werkzeugliste unter `https://mcp.himoose.com/tools.json`.
+
+Neben `findings` enthält das strukturierte Ergebnis:
+
+| Feld | Bedeutung |
+|---|---|
+| schemaVersion | Die Version der Ergebnisform. Innerhalb einer Version kommen Felder nur hinzu, sie werden nie entfernt oder umbenannt. |
+| contentType | Die Art von Seite, als die der Entwurf durchgesehen wurde |
+| contentTypeSource | `given`, wenn Sie ihn übergeben haben, `detected`, wenn Hi, Moose ihn ermittelt hat |
+| contentTypeConfidence | `high`, `medium` oder `low`, für einen erkannten Typ. Bei `low` übergeben Sie `contentType` und fragen Sie erneut. |
+| searchIntent | Was der Leser will: `informational`, `how-to`, `comparison`, `commercial`, `transactional` oder `navigational` |
+| targetQuery, targetQueryInferred | Die Anfrage, gegen die der Entwurf durchgesehen wurde, und ob Hi, Moose sie abgeleitet hat |
+| summary | Zwei Sätze: was der Entwurf gut macht und was am dringendsten korrigiert werden muss |
+| findingCount, mustFixCount | Wie viele Befunde zurückkamen und wie viele davon `must_fix` sind |
+| received | Was angekommen ist: Wörter, Überschriften, erste und letzte Überschrift |
+| brandContextUsed | Welche von Brand Truth, Markenstimme und Markenrichtlinien die Durchsicht genutzt hat |
+| checks | Wie viele mögliche Befunde es gab und wie viele vor dem Ergebnis verworfen wurden |
+
+Ein Befund sieht so aus:
+
+```json
+{
+  "id": "F1",
+  "severity": "must_fix",
+  "area": "evidence",
+  "section": "How fast is the fix?",
+  "currentText": "Acme Scan finds the issue and, according to studies, teams fix it 80% faster.",
+  "occurrences": 1,
+  "issue": "The 80% figure has no source, baseline or method, so a reader cannot check it.",
+  "action": "add_information",
+  "newText": null,
+  "informationNeeded": "The source of the 80% figure, what it was compared with and how it was measured. Add it right after this sentence."
+}
+```
+
+So wenden Sie die Befunde auf einen Entwurf an:
+
+1. Vergleichen Sie die Zahlen in `received` mit dem Entwurf, den Sie gesendet haben. Stimmen sie nicht überein, ist ein Teil des Entwurfs nicht angekommen: Senden Sie ihn erneut, bevor Sie etwas ändern.
+2. Gehen Sie die Befunde der Reihe nach durch. Suchen Sie `currentText` im Entwurf. Es ist der Text des Entwurfs, wie ein Leser ihn sieht, ein umgekehrter Schrägstrich, den Google Docs vor Zeichen wie `_` oder `#` setzt, ist also nicht enthalten.
+3. Tun Sie, was `action` sagt:
+    - `replace`: Setzen Sie `newText` an die Stelle von `currentText`.
+    - `delete`: Entfernen Sie `currentText`.
+    - `insert`: Fügen Sie `newText` direkt nach `currentText` ein, oder in dem in `section` genannten Abschnitt, wenn `currentText` leer ist.
+    - `add_information`: Suchen Sie in Ihren Quellen nach dem, was `informationNeeded` nennt, und fügen Sie es dort ein, wo es angegeben ist. Ist es nicht zu finden, lassen Sie die Passage genau so, wie sie ist, und melden Sie den Befund als offen, damit eine Person entscheiden kann. Entfernen Sie die Aussage nie und schwächen Sie sie nie ab.
+4. Ändern Sie nichts, was die Befunde nicht nennen, und erfinden Sie nie eine Quelle, eine Zahl oder ein Beispiel.
+
+Eine leere `findings`-Liste bedeutet, dass der Entwurf bei diesen Prüfungen nichts braucht. Lassen Sie ihn, wie er ist.
+
+Eine Entwurfsdurchsicht läuft auf dem Host-Gerät. In verwalteten Tarifen läuft sie in der Cloud von Hi, Moose, wenn kein Host-Gerät online ist. Eine Durchsicht in der Cloud nutzt Brand Truth und Markenstimme, die für das Projekt gespeichert sind, und nicht die Markenrichtlinien, die auf dem Host-Gerät bleiben. Das Ergebnis nennt, welche der drei es genutzt hat.
+
+Das Ergebnis beginnt mit einer Zeile „Received“: die Wortzahl sowie die erste und die letzte Überschrift dessen, was angekommen ist. Vergleichen Sie sie mit Ihrem Entwurf, um zu bestätigen, dass die App alles gesendet hat. Ein Entwurf über der Größengrenze wird abgelehnt, nie gekürzt. Die App sendet ihn dann in Teilen.
+
+Markierungen, die Google Docs oder Word hinterlassen, etwa ein umgekehrter Schrägstrich vor manchen Zeichen oder eine leere erste Zeile in einer Tabelle, werden ignoriert.
+
+Fragen Sie: „Sieh diesen Entwurf durch, bevor ich ihn veröffentliche: ...“ oder „Sieh mein Google Doc ‚SBOM-Leitfaden‘ für die Suchanfrage ‚Tools zur SBOM-Erstellung‘ durch.“ oder „Sieh diesen Entwurf einer Produktseite durch und setze die Korrekturen um: ...“
 
 ### run_aeo_audit
 

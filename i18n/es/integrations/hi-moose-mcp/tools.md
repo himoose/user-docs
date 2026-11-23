@@ -1,5 +1,5 @@
 ---
-source_hash: 780b3421a57ea7f13379e6beb69cb312371a853d9871504180935266ae4703a4
+source_hash: 22c2f348bf32b9505e851bb5587d0646d617edd32122835f0193bc57aa10132a
 ---
 
 # Referencia de herramientas
@@ -21,6 +21,7 @@ Todas las herramientas salvo `list_projects` y `get_result` reciben un **proyect
 | Lista de seguimiento, resumen de visibilidad, lista de resultados | Unos segundos |
 | Comprobación de la conexión con Search Console, consulta de Search Console | Unos segundos |
 | Brief de contenido, borrador, preguntas frecuentes, puntos clave, imagen destacada | De uno a tres minutos |
+| Revisión de borrador | De uno a dos minutos |
 | Auditoría AEO | De dos a cuatro minutos |
 | Actualización de contenido | De tres a seis minutos |
 | Enlaces internos | Alrededor de un minuto |
@@ -174,6 +175,124 @@ Escribe los puntos clave de un contenido: afirmaciones cortas y citables con la 
 Pide: «Dame los puntos clave del borrador de la guía de SBOM».
 
 ## Auditorías y enlaces
+
+### review_draft
+
+Revisa un borrador antes de que lo publiques y devuelve hasta cinco hallazgos, el más importante primero. Es una lectura editorial rápida centrada en AEO, SEO y texto que suena escrito por IA. El borrador puede venir de cualquier sitio: Google Docs, Word, tu CMS o el chat. Sirve tanto para una persona que pregunta en un chat como para un agente que corrige el borrador por su cuenta.
+
+| Entrada | Obligatoria | Significado |
+|---|---|---|
+| content | sí | El borrador completo como texto o Markdown, con su título, sus encabezados y sus enlaces tal como están escritos. Hasta 300 KB, unos 300.000 caracteres o 45.000 palabras. |
+| targetQuery | no | La pregunta o la búsqueda que la página debería ganar, hasta 200 caracteres. Sin ella, Hi, Moose deduce una a partir del borrador y la señala como deducida. |
+| contentType | no | El tipo de página, cuando lo conoces: `blog-post`, `glossary-post`, `comparison-page`, `product-page`, `landing-page`, `solutions-page`, `documentation`, `case-study` u `other`. Sin él, Hi, Moose detecta el tipo a partir del borrador. |
+| metaDescription | no | La meta descripción escrita para la página, hasta 1.000 caracteres. Se comprueba frente al borrador. |
+| title | no | El título, cuando no es el primer encabezado del borrador |
+| outline | no | Solo para un borrador enviado por partes: la lista completa de sus encabezados |
+
+Hi, Moose primero determina qué tipo de página es el borrador y qué quiere su lector, y después lo revisa como ese tipo de página. Una página de producto, de destino o de soluciones se revisa como una página de ventas: nunca se le pide añadir preguntas frecuentes, un cuadro de resumen ni más contexto. El resultado nombra el tipo de contenido, si se indicó o se detectó, y lo segura que es la detección. Cuando la detección no es segura, pasa `contentType` y vuelve a pedirlo.
+
+Pasa `contentType` siempre que tu flujo de trabajo ya lo conozca. Estos son los valores:
+
+| contentType | Úsalo para |
+|---|---|
+| `blog-post` | Un artículo, una guía o un texto explicativo. Un artículo que compara dos enfoques o tecnologías sigue siendo una entrada de blog. |
+| `glossary-post` | Una página cuya función es definir un término |
+| `comparison-page` | Una página de ventas que compara tu producto con competidores nombrados |
+| `product-page` | Una página sobre un producto o una función de un producto |
+| `landing-page` | Una página de campaña, registro, descarga o evento construida en torno a una sola llamada a la acción |
+| `solutions-page` | Una página de caso de uso o de sector |
+| `documentation` | Documentación de producto, un tutorial o una guía de configuración |
+| `case-study` | Una historia de cliente |
+| `other` | Cualquier otra cosa, como una nota de prensa |
+
+Comprueba cinco cosas:
+
+- si el borrador da al lector de la consulta objetivo lo que venía a buscar
+- si las respuestas son fáciles de encontrar y siguen siendo correctas cuando se citan por separado
+- si las afirmaciones importantes están respaldadas
+- el título, los encabezados, el texto de los enlaces y la meta descripción cuando se pasa una
+- pasajes que no dicen nada concreto o repiten un punto anterior
+
+Usa el Brand Truth, la voz de marca y las guías de marca del proyecto cuando están guardados.
+
+Solo se devuelven los hallazgos en los que un editor cuidadoso insistiría. Un borrador que no necesita nada no devuelve hallazgos, y ese es un resultado normal. Antes de devolver un hallazgo, Hi, Moose comprueba que el pasaje citado está en el borrador palabra por palabra, que el texto propuesto no añade ningún número ni enlace que el borrador no contenga y, en una segunda lectura del borrador completo, que el problema es real y que la corrección no cambia lo que dice el borrador. Un hallazgo que no supera alguna de estas comprobaciones se descarta.
+
+Todos los hallazgos tienen los mismos campos, así que un agente puede aplicarlos sin preguntar a nadie:
+
+| Campo | Significado |
+|---|---|
+| id | `F1`, `F2` y así sucesivamente, el más importante primero |
+| severity | `must_fix` o `should_fix` |
+| area | A cuál de las cinco comprobaciones pertenece: `intent`, `answer`, `evidence`, `basics` o `writing` |
+| section | El encabezado bajo el que está el pasaje, o `Title`, `Opening` o `Meta description` |
+| currentText | El pasaje exacto, tal como está en el borrador. Vacío cuando el hallazgo trata de algo que falta. |
+| occurrences | Cuántas veces aparece ese pasaje en el borrador. Por encima de 1, usa `section` para encontrar el correcto. |
+| issue | Qué falla y qué le cuesta al lector |
+| action | `replace`, `delete`, `insert` o `add_information` |
+| newText | El texto que hay que poner, para `replace` e `insert` |
+| informationNeeded | Para `add_information`: qué falta exactamente y dónde va, por ejemplo la fuente de una cifra |
+
+Hi, Moose nunca inventa una fuente, una cifra ni un ejemplo para cerrar un hallazgo. Tampoco empeora nunca un borrador: una afirmación sin fuente se señala, nunca se elimina ni se suaviza. Cuando la información que falta no se encuentra, el pasaje se queda exactamente como lo escribió el autor.
+
+Es una revisión, no una reescritura: recibes hallazgos, nunca un borrador corregido. No hay puntuación, ni búsqueda en vivo, ni investigación de competidores. Usa `run_aeo_audit` para eso. La revisión no se guarda en la Library.
+
+#### Para flujos de trabajo con agentes
+
+El resultado llega dos veces: como texto legible y como JSON estructurado con un esquema de salida publicado, de modo que un agente o un script pueden confiar en los nombres de los campos. El esquema forma parte de la lista de herramientas en `https://mcp.himoose.com/tools.json`.
+
+Además de `findings`, el resultado estructurado lleva:
+
+| Campo | Significado |
+|---|---|
+| schemaVersion | La versión de la forma del resultado. Dentro de una misma versión solo se añaden campos, nunca se eliminan ni se renombran. |
+| contentType | El tipo de página con el que se revisó el borrador |
+| contentTypeSource | `given` cuando lo pasaste tú, `detected` cuando lo determinó Hi, Moose |
+| contentTypeConfidence | `high`, `medium` o `low`, para un tipo detectado. Con `low`, pasa `contentType` y vuelve a pedirlo. |
+| searchIntent | Qué quiere el lector: `informational`, `how-to`, `comparison`, `commercial`, `transactional` o `navigational` |
+| targetQuery, targetQueryInferred | La consulta frente a la que se revisó el borrador, y si Hi, Moose la dedujo |
+| summary | Dos frases: qué hace bien el borrador y qué necesita más corrección |
+| findingCount, mustFixCount | Cuántos hallazgos se devolvieron y cuántos de ellos son `must_fix` |
+| received | Lo que llegó: palabras, encabezados, primer y último encabezado |
+| brandContextUsed | Cuáles de Brand Truth, voz de marca y guías de marca usó la revisión |
+| checks | Cuántos hallazgos candidatos hubo y cuántos se descartaron antes del resultado |
+
+Un hallazgo tiene este aspecto:
+
+```json
+{
+  "id": "F1",
+  "severity": "must_fix",
+  "area": "evidence",
+  "section": "How fast is the fix?",
+  "currentText": "Acme Scan finds the issue and, according to studies, teams fix it 80% faster.",
+  "occurrences": 1,
+  "issue": "The 80% figure has no source, baseline or method, so a reader cannot check it.",
+  "action": "add_information",
+  "newText": null,
+  "informationNeeded": "The source of the 80% figure, what it was compared with and how it was measured. Add it right after this sentence."
+}
+```
+
+Para aplicar los hallazgos a un borrador:
+
+1. Compara los recuentos de `received` con el borrador que enviaste. Si no coinciden, parte del borrador no llegó: envíalo de nuevo antes de cambiar nada.
+2. Toma los hallazgos en orden. Busca `currentText` en el borrador. Es el texto del propio borrador tal como lo ve un lector, así que no incluye la barra invertida que Google Docs pone delante de caracteres como `_` o `#`.
+3. Haz lo que dice `action`:
+    - `replace`: pon `newText` en lugar de `currentText`.
+    - `delete`: elimina `currentText`.
+    - `insert`: añade `newText` justo después de `currentText`, o en la sección indicada en `section` cuando `currentText` está vacío.
+    - `add_information`: busca en las fuentes que tienes lo que indica `informationNeeded` y añádelo donde dice. Cuando no se encuentra, deja el pasaje exactamente como está e informa del hallazgo como abierto, para que una persona pueda decidir. Nunca elimines ni suavices la afirmación.
+4. No cambies nada que los hallazgos no nombren, y nunca inventes una fuente, una cifra ni un ejemplo.
+
+Una lista `findings` vacía significa que el borrador no necesita nada en estas comprobaciones. Déjalo como está.
+
+Una revisión de borrador se ejecuta en el dispositivo anfitrión. En los planes gestionados se ejecuta en la nube de Hi, Moose cuando ningún dispositivo anfitrión está en línea. Una revisión en la nube usa el Brand Truth y la voz de marca guardados para el proyecto, y no las guías de marca, que se quedan en el dispositivo anfitrión. El resultado indica cuáles de los tres usó.
+
+El resultado empieza con una línea «Received»: el número de palabras y el primer y el último encabezado de lo que llegó. Compárala con tu borrador para confirmar que la app lo envió entero. Un borrador que supera el límite de tamaño se rechaza, nunca se corta. La app lo envía entonces por partes.
+
+Las marcas que dejan Google Docs o Word, como una barra invertida delante de algunos caracteres o una primera fila vacía en una tabla, se ignoran.
+
+Pide: «Revisa este borrador antes de que lo publique: ...» o «Revisa mi documento de Google "Guía de SBOM" para la consulta "herramientas de generación de SBOM"» o «Revisa este borrador de página de producto y aplica las correcciones: ...».
 
 ### run_aeo_audit
 

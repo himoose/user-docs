@@ -1,5 +1,5 @@
 ---
-source_hash: 780b3421a57ea7f13379e6beb69cb312371a853d9871504180935266ae4703a4
+source_hash: 22c2f348bf32b9505e851bb5587d0646d617edd32122835f0193bc57aa10132a
 ---
 
 # Riferimento degli strumenti
@@ -21,6 +21,7 @@ Ogni strumento tranne `list_projects` e `get_result` riceve un **progetto**, con
 | Elenco del monitoraggio, riepilogo di visibilità, elenco dei risultati | Pochi secondi |
 | Verifica del collegamento a Search Console, query di Search Console | Pochi secondi |
 | Brief di contenuto, bozza, FAQ, punti chiave, immagine in evidenza | Da uno a tre minuti |
+| Rilettura della bozza | Da uno a due minuti |
 | Audit AEO | Da due a quattro minuti |
 | Aggiornamento contenuto | Da tre a sei minuti |
 | Link interni | Circa un minuto |
@@ -174,6 +175,124 @@ Scrive i punti chiave di un contenuto: affermazioni brevi e citabili nella voce 
 Chiedi: «Dammi i punti chiave per la bozza della guida SBOM.»
 
 ## Audit e link
+
+### review_draft
+
+Rilegge una bozza prima che tu la pubblichi e restituisce fino a cinque rilievi, dal più importante. È una lettura editoriale rapida per AEO, SEO e testo che suona scritto dall'IA. La bozza può arrivare da qualsiasi fonte: Google Docs, Word, il tuo CMS o la chat. Funziona per una persona che chiede in una chat e per un agente che corregge la bozza da solo.
+
+| Input | Obbligatorio | Significato |
+|---|---|---|
+| content | sì | L'intera bozza come testo o Markdown, con il titolo, i titoli di sezione e i link così come sono scritti. Fino a 300 KB, circa 300.000 caratteri o 45.000 parole. |
+| targetQuery | no | La domanda o la ricerca che la pagina dovrebbe vincere, fino a 200 caratteri. Senza, Hi, Moose ne deduce una dalla bozza e la indica come dedotta. |
+| contentType | no | Il tipo di pagina, quando lo conosci: `blog-post`, `glossary-post`, `comparison-page`, `product-page`, `landing-page`, `solutions-page`, `documentation`, `case-study` o `other`. Senza, Hi, Moose rileva il tipo dalla bozza. |
+| metaDescription | no | La meta description scritta per la pagina, fino a 1.000 caratteri. Viene confrontata con la bozza. |
+| title | no | Il titolo, quando non è il primo titolo di sezione della bozza |
+| outline | no | Solo per una bozza inviata in più parti: l'elenco completo dei suoi titoli di sezione |
+
+Hi, Moose prima stabilisce che tipo di pagina è la bozza e cosa vuole il suo lettore, poi la rilegge come quel tipo di pagina. Una pagina prodotto, una pagina di destinazione o una pagina di soluzioni viene riletta come una pagina di vendita: non le viene mai chiesto di aggiungere FAQ, un riquadro di riepilogo o più contesto. Il risultato indica il tipo di contenuto, se è stato fornito o rilevato, e quanto è sicuro il rilevamento. Quando il rilevamento è incerto, passa `contentType` e chiedi di nuovo.
+
+Passa `contentType` ogni volta che il tuo flusso di lavoro lo conosce già. Questi sono i valori:
+
+| contentType | Usalo per |
+|---|---|
+| `blog-post` | Un articolo, una guida o un testo esplicativo. Un articolo che confronta due approcci o tecnologie resta un articolo del blog. |
+| `glossary-post` | Una pagina il cui compito è definire un termine |
+| `comparison-page` | Una pagina di vendita che mette il tuo prodotto a confronto con concorrenti nominati |
+| `product-page` | Una pagina su un prodotto o su una funzionalità di un prodotto |
+| `landing-page` | Una pagina di campagna, iscrizione, download o evento costruita attorno a un solo invito all'azione |
+| `solutions-page` | Una pagina su un caso d'uso o su un settore |
+| `documentation` | Documentazione di prodotto, un tutorial o una guida alla configurazione |
+| `case-study` | La storia di un cliente |
+| `other` | Qualsiasi altra cosa, per esempio un comunicato stampa |
+
+Controlla cinque cose:
+
+- se la bozza dà al lettore della query obiettivo ciò per cui è venuto
+- se le risposte sono facili da trovare e restano corrette anche quando vengono citate da sole
+- se le affermazioni importanti sono supportate
+- il titolo, i titoli di sezione, il testo dei link e la meta description quando ne viene passata una
+- i passaggi che non dicono nulla di specifico o ripetono un punto già detto
+
+Usa Brand Truth, la voce del brand e le linee guida del brand del progetto quando sono salvati.
+
+Vengono restituiti solo i rilievi su cui un redattore attento insisterebbe. Una bozza che non ha bisogno di nulla non restituisce rilievi, ed è un risultato normale. Prima di restituire un rilievo, Hi, Moose verifica che il passaggio citato sia nella bozza parola per parola, che il testo proposto non aggiunga numeri o link che la bozza non contiene e, in una seconda lettura dell'intera bozza, che il problema sia reale e che la correzione non cambi ciò che la bozza dice. Un rilievo che non supera una di queste verifiche viene scartato.
+
+Ogni rilievo ha gli stessi campi, così un agente può applicarlo senza chiedere a nessuno:
+
+| Campo | Significato |
+|---|---|
+| id | `F1`, `F2` e così via, dal più importante |
+| severity | `must_fix` o `should_fix` |
+| area | A quale dei cinque controlli appartiene: `intent`, `answer`, `evidence`, `basics` o `writing` |
+| section | Il titolo di sezione sotto cui si trova il passaggio, oppure `Title`, `Opening` o `Meta description` |
+| currentText | Il passaggio esatto, così com'è nella bozza. Vuoto quando il rilievo riguarda qualcosa che manca. |
+| occurrences | Quante volte quel passaggio compare nella bozza. Sopra 1, usa `section` per trovare quello giusto. |
+| issue | Cosa non va e cosa costa al lettore |
+| action | `replace`, `delete`, `insert` o `add_information` |
+| newText | Il testo da inserire, per `replace` e `insert` |
+| informationNeeded | Per `add_information`: cosa manca esattamente e dove va, per esempio la fonte di una cifra |
+
+Hi, Moose non inventa mai una fonte, una cifra o un esempio per chiudere un rilievo. Inoltre non peggiora mai una bozza: un'affermazione senza fonte viene segnalata, mai rimossa o attenuata. Quando l'informazione mancante non si trova, il passaggio resta esattamente come l'ha scritto l'autore.
+
+È una rilettura, non una riscrittura: ricevi rilievi, mai una bozza revisionata. Non c'è punteggio, né ricerca dal vivo, né ricerca sui concorrenti. Per quelli usa `run_aeo_audit`. La rilettura non viene salvata nella Library.
+
+#### Per i flussi di lavoro con agenti
+
+Il risultato torna due volte: come testo leggibile e come JSON strutturato con uno schema di output pubblicato, così un agente o uno script possono fare affidamento sui nomi dei campi. Lo schema fa parte dell'elenco degli strumenti su `https://mcp.himoose.com/tools.json`.
+
+Oltre a `findings`, il risultato strutturato contiene:
+
+| Campo | Significato |
+|---|---|
+| schemaVersion | La versione della forma del risultato. All'interno di una stessa versione i campi vengono solo aggiunti, mai rimossi o rinominati. |
+| contentType | Il tipo di pagina con cui la bozza è stata riletta |
+| contentTypeSource | `given` quando l'hai passato tu, `detected` quando l'ha stabilito Hi, Moose |
+| contentTypeConfidence | `high`, `medium` o `low`, per un tipo rilevato. Con `low`, passa `contentType` e chiedi di nuovo. |
+| searchIntent | Cosa vuole il lettore: `informational`, `how-to`, `comparison`, `commercial`, `transactional` o `navigational` |
+| targetQuery, targetQueryInferred | La query rispetto a cui la bozza è stata riletta, e se Hi, Moose l'ha dedotta |
+| summary | Due frasi: cosa la bozza fa bene e cosa ha più bisogno di essere corretto |
+| findingCount, mustFixCount | Quanti rilievi sono stati restituiti e quanti di essi sono `must_fix` |
+| received | Cosa è arrivato: parole, titoli di sezione, primo e ultimo titolo di sezione |
+| brandContextUsed | Quali tra Brand Truth, voce del brand e linee guida del brand la rilettura ha usato |
+| checks | Quanti rilievi candidati c'erano e quanti sono stati scartati prima del risultato |
+
+Un rilievo si presenta così:
+
+```json
+{
+  "id": "F1",
+  "severity": "must_fix",
+  "area": "evidence",
+  "section": "How fast is the fix?",
+  "currentText": "Acme Scan finds the issue and, according to studies, teams fix it 80% faster.",
+  "occurrences": 1,
+  "issue": "The 80% figure has no source, baseline or method, so a reader cannot check it.",
+  "action": "add_information",
+  "newText": null,
+  "informationNeeded": "The source of the 80% figure, what it was compared with and how it was measured. Add it right after this sentence."
+}
+```
+
+Per applicare i rilievi a una bozza:
+
+1. Confronta i conteggi di `received` con la bozza che hai inviato. Se non coincidono, una parte della bozza non è arrivata: inviala di nuovo prima di cambiare qualcosa.
+2. Prendi i rilievi in ordine. Trova `currentText` nella bozza. È il testo della bozza così come lo vede un lettore, quindi non contiene la barra rovesciata che Google Docs mette prima di caratteri come `_` o `#`.
+3. Fai ciò che dice `action`:
+    - `replace`: metti `newText` al posto di `currentText`.
+    - `delete`: rimuovi `currentText`.
+    - `insert`: aggiungi `newText` subito dopo `currentText`, oppure nella sezione indicata in `section` quando `currentText` è vuoto.
+    - `add_information`: cerca nelle fonti che hai ciò che indica `informationNeeded` e aggiungilo dove dice. Quando non si trova, lascia il passaggio esattamente com'è e segnala il rilievo come aperto, così una persona può decidere. Non rimuovere e non attenuare mai l'affermazione.
+4. Non cambiare nulla che i rilievi non indicano, e non inventare mai una fonte, una cifra o un esempio.
+
+Un elenco `findings` vuoto significa che la bozza non ha bisogno di nulla su questi controlli. Lasciala com'è.
+
+Una rilettura della bozza viene eseguita sul dispositivo host. Nei piani gestiti viene eseguita nel cloud di Hi, Moose quando nessun dispositivo host è online. Una rilettura nel cloud usa Brand Truth e la voce del brand salvati per il progetto, e non le linee guida del brand, che restano sul dispositivo host. Il risultato indica quali dei tre ha usato.
+
+Il risultato inizia con una riga «Received»: il conteggio delle parole e il primo e l'ultimo titolo di sezione di ciò che è arrivato. Confrontala con la tua bozza per confermare che l'app l'ha inviata tutta. Una bozza oltre il limite di dimensione viene rifiutata, mai tagliata. L'app la invia allora in più parti.
+
+I segni lasciati da Google Docs o Word, come una barra rovesciata prima di alcuni caratteri o una prima riga vuota in una tabella, vengono ignorati.
+
+Chiedi: «Rileggi questa bozza prima che la pubblichi: ...» oppure «Rileggi il mio Google Doc "Guida SBOM" per la query "strumenti per generare SBOM".» oppure «Rileggi questa bozza di pagina prodotto e applica le correzioni: ...»
 
 ### run_aeo_audit
 

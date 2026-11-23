@@ -1,5 +1,5 @@
 ---
-source_hash: f6b60fa84f7159c860be50451695df1243a74140d9d22c9ceab1a3891bdd4231
+source_hash: 8a7e715b8fcedced82331d82d70418c6fa7e58115cae2cc36f1e6916dc35898f
 ---
 !!! note "Tradução automática"
     Esta página foi traduzida por IA. A versão em inglês é a versão oficial.
@@ -29,6 +29,7 @@ Com as ferramentas atuais, um app conectado pode:
 - Criar uma imagem destacada, com texto alternativo para a página
 - Escrever perguntas frequentes com esquema FAQPage para um rascunho salvo ou uma página do seu site
 - Escrever os pontos-chave de um rascunho salvo ou de uma página do seu site
+- Revisar um rascunho escrito em qualquer lugar antes de ele ser publicado: até cinco achados verificados, cada um com o trecho exato e a correção, em um formato fixo que uma pessoa pode ler ou um agente pode aplicar
 - Executar uma auditoria AEO de uma página publicada, um rascunho salvo ou um texto colado, com pontuações, problemas e correções propostas
 - Planejar links internos para uma página, um rascunho salvo ou um texto colado: para quais páginas rastreadas ela deve apontar, com o texto âncora, e quais páginas devem apontar para ela
 - Responder a "aparecemos na pesquisa com IA para este tema?" a partir dos resultados de visibilidade guardados: por motor, se a sua marca foi mencionada ou citada na última execução e antes, com um breve trecho da última resposta
@@ -156,9 +157,11 @@ As skills estão disponíveis apenas em alguns planos do ChatGPT; a OpenAI lista
 2. O Hi, Moose MCP o repassa ao dispositivo host, que executa o trabalho com o rastreamento, o Brand Truth e a pesquisa do projeto.
 3. O resultado volta para o app e é salvo na sua Library.
 
-Um brief, rascunho, imagem, conjunto de perguntas frequentes ou lista de pontos-chave leva de um a três minutos; uma auditoria AEO, de dois a quatro; uma atualização de conteúdo, de três a seis. Uma pergunta de visibilidade é respondida em poucos segundos e a lista de oportunidades em menos de um minuto. Se o app disser que o trabalho ainda está em andamento, peça para ele verificar de novo; ele busca o resultado quando estiver pronto. Se o dispositivo host estiver desligado ou desconectado, o app recebe uma mensagem informando isso.
+Um brief, rascunho, imagem, conjunto de perguntas frequentes ou lista de pontos-chave leva de um a três minutos; uma revisão de rascunho, de um a dois; uma auditoria AEO, de dois a quatro; uma atualização de conteúdo, de três a seis. Uma pergunta de visibilidade é respondida em poucos segundos e a lista de oportunidades em menos de um minuto. Se o app disser que o trabalho ainda está em andamento, peça para ele verificar de novo; ele busca o resultado quando estiver pronto.
 
-Os trabalhos rodam com a conta que está com a sessão iniciada no dispositivo host, então a Library que eles leem e gravam é a dessa conta. A tabela **Trabalhos recentes de agentes** em Configurações mostra o que foi pedido, por qual app e se terminou.
+Nos planos gerenciados, briefs, rascunhos, perguntas frequentes, pontos-chave, imagens destacadas, auditorias AEO e revisões de rascunho rodam na nuvem do Hi, Moose quando o projeto não tem dispositivo host ou o host não está online. Uma execução na nuvem usa o Brand Truth e a voz da marca salvos para o projeto. Ela não consegue ler o rastreamento do site nem as diretrizes de marca, que ficam no dispositivo host. Para todas as outras ferramentas, e nos planos BYOK, o app recebe uma mensagem informando que o dispositivo host está desligado ou desconectado.
+
+Os trabalhos que rodam no dispositivo host rodam com a conta que está com a sessão iniciada nele, então a Library que eles leem e gravam é a dessa conta. A tabela **Trabalhos recentes de agentes** em Configurações mostra o que foi pedido, por qual app e se terminou.
 
 ## Desconectar um app
 

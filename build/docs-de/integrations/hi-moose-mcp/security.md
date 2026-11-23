@@ -1,5 +1,5 @@
 ---
-source_hash: 92b709aa9110d9c3a7437a333bdd7dabed324b876e92fdc43d26ac88bd2ad3ad
+source_hash: fa4ecca2a19601b1c3df84d2abff0eb999137f95c17b5dc9e90bbba54f230a31
 ---
 !!! note "Maschinell übersetzt"
     Diese Seite wurde von einer KI übersetzt. Maßgeblich ist die englische Fassung.
@@ -88,12 +88,14 @@ So verläuft eine Anfrage:
 1. Die MCP-App sendet den Werkzeugnamen und die Eingabe an den Server.
 2. Der Server prüft das Token und bittet die Cloud von Hi, Moose, einen Auftragsdatensatz für das Projekt anzulegen. Die Cloud prüft den Projektzugriff und schreibt den Datensatz.
 3. Das Host-Gerät, das Aufträge für seine Projekte beobachtet, nimmt den Auftrag auf und führt ihn aus.
-4. Der Host schreibt das Ergebnis in den Auftragsdatensatz und speichert es in der Library. Der Server gibt das Ergebnis an die MCP-App zurück.
+4. Der Host schreibt das Ergebnis in den Auftragsdatensatz und speichert es in der Library. Der Server gibt das Ergebnis an die MCP-App zurück. Eine Entwurfsdurchsicht (`review_draft`) ist die Ausnahme: Sie wird zurückgegeben und nicht in der Library gespeichert.
 
 Was das für Ihre Daten bedeutet:
 
 - Anfrage und Ergebnis laufen als Auftragsdatensatz durch die Cloud von Hi, Moose (Google Cloud, Region USA). Die Tabelle **Letzte Agenten-Aufträge** in den Einstellungen liest ihn, um zu zeigen, was angefragt wurde, von welcher App und welchem Konto, und ob es abgeschlossen ist. Auftragsdatensätze werden automatisch gelöscht, in der Regel innerhalb eines Tages. Arbeit, die in der Library gespeichert ist, bleibt dort und ist von dieser Löschung nicht betroffen.
 - In bezahlten Plänen bewahrt Hi, Moose außerdem 12 Monate lang einen Aktivitätsdatensatz zu jedem Auftrag auf: welches Konto und welche App angefragt haben, für welches Projekt und Werkzeug, wann, was angefragt wurde, ob der Auftrag abgeschlossen wurde und wie groß das Ergebnis war. Er enthält nie das Ergebnis, und eingefügter Text mit mehr als 2.000 Zeichen wird durch seine Länge ersetzt. Nur die Cloud von Hi, Moose schreibt diese Datensätze, eine verbundene App oder ein Teammitglied kann sie also weder ändern noch löschen. Kostenlose Pläne haben keinen Aktivitätsdatensatz.
+- Ein an `review_draft` gesendeter Entwurf ist Teil der Anfrage. Er bleibt im Auftragsdatensatz, bis dieser Datensatz gelöscht wird, und er wird an das Modell gesendet, das die Durchsicht schreibt. Er wird nicht in der Library gespeichert.
+- In verwalteten Tarifen laufen einige wenige Werkzeuge in der Cloud von Hi, Moose, wenn das Projekt kein Host-Gerät hat oder der Host nicht online ist: Briefings, Entwürfe, FAQs, Kernaussagen, Beitragsbilder, AEO-Audits und Entwurfsdurchsichten. Ein Lauf in der Cloud liest Brand Truth und Markenstimme, die Hi, Moose für das Projekt in seiner Cloud aufbewahrt, sowie die aus der Library synchronisierten Briefings und Entwürfe. Er liest weder den Site-Crawl noch die Markenrichtlinien. In BYOK-Tarifen läuft nichts in der Cloud: Die App erhält eine Meldung, dass das Host-Gerät nicht verfügbar ist.
 - Erzeugte Bilder werden im Hi, Moose-Cloud-Speicher des Kontos abgelegt und als Link zurückgegeben.
 - Modellaufrufe nutzen denselben Weg wie die App: die verwalteten Modelle Ihres Tarifs, Ihre eigenen Modellschlüssel, falls Sie welche hinterlegt haben, oder ein lokales Modell, falls Sie eines betreiben. Eine MCP-App zu verbinden ändert nicht, welche Modelle Ihre Inhalte sehen.
 - Die eigenen Protokolle des Servers halten den Werkzeugnamen, die Dauer des Aufrufs und ob der Client gestreamt hat. Sie halten nie die Eingabe oder das Ergebnis fest.

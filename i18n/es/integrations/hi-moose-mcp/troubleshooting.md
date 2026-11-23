@@ -1,5 +1,5 @@
 ---
-source_hash: 977a6ada886e819cd249d9998b4b2a595f0857e7471b53a7bae2bb4d8ec2d52a
+source_hash: 2d1bf6877ec0fc5cb052d23d897a752a11e54f2f83a7f8d1fb0cd5fd4ec2c3ac
 ---
 
 # Resolución de problemas
@@ -26,9 +26,20 @@ Los briefs, borradores, auditorías y audios tardan minutos, y algunas apps deja
 
 El audio es lo que más tarda: unos 5 minutos un episodio corto, 9 el estándar y 15 el profundo. El dispositivo anfitrión ejecuta varios trabajos a la vez: las listas, las comprobaciones de cobertura y las preguntas de visibilidad responden mientras un borrador o un episodio de audio sigue en marcha, y los trabajos de redacción se ejecutan de pocos en pocos. Una ejecución de visibilidad iniciada en el dispositivo es el único trabajo que se ejecuta solo.
 
+## «Esta versión de Hi, Moose todavía no puede ejecutar ...»
+
+El dispositivo anfitrión ejecuta una versión de Hi, Moose más antigua que la que necesita la herramienta. Actualiza Hi, Moose en el dispositivo anfitrión y vuelve a pedirlo. Una revisión de borrador (`review_draft`) necesita la versión 0.9.240 o posterior.
+
 ## La app eligió el proyecto equivocado
 
 Las herramientas reciben el proyecto por nombre. Dilo en la petición, por ejemplo «para el proyecto Acme», o pide a la app que liste primero los proyectos y luego elija. Si dos proyectos tienen nombres parecidos, usa exactamente el que aparece en Hi, Moose.
+
+## El trabajo se ejecutó, pero no está en Trabajos recientes de agentes
+
+La tabla **Trabajos recientes de agentes** lista los trabajos del proyecto que está abierto en Hi, Moose, para la cuenta con sesión iniciada ahí. Dos cosas que comprobar:
+
+- **Con qué cuenta está conectada la app.** Una app conectada trabaja en los proyectos de la cuenta que inició sesión en ella. Dos cuentas o equipos pueden tener cada uno un proyecto con el mismo nombre, y la app solo llega al que su propia cuenta puede ver. Pide a la app que liste los proyectos: la lista muestra cada proyecto con su id y si tiene dispositivo anfitrión.
+- **Dónde se ejecutó el trabajo.** En los planes gestionados, cuando el proyecto no tiene dispositivo anfitrión o el anfitrión no está en línea, algunas herramientas se ejecutan en la nube de Hi, Moose. El trabajo sigue apareciendo en la tabla Trabajos recientes de agentes de ese proyecto, pero no se ejecutó en un dispositivo anfitrión.
 
 ## El conector no se conecta
 

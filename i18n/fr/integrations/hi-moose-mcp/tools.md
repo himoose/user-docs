@@ -1,5 +1,5 @@
 ---
-source_hash: 780b3421a57ea7f13379e6beb69cb312371a853d9871504180935266ae4703a4
+source_hash: 22c2f348bf32b9505e851bb5587d0646d617edd32122835f0193bc57aa10132a
 ---
 
 # Référence des outils
@@ -21,6 +21,7 @@ Chaque outil sauf `list_projects` et `get_result` prend un **projet**, par le no
 | Liste du suivi, résumé de visibilité, liste des résultats | Quelques secondes |
 | Vérification de la connexion Search Console, requête Search Console | Quelques secondes |
 | Brief de contenu, brouillon, FAQ, points clés, image à la une | Une à trois minutes |
+| Relecture de brouillon | Une à deux minutes |
 | Audit AEO | Deux à quatre minutes |
 | Actualisation de contenu | Trois à six minutes |
 | Liens internes | Environ une minute |
@@ -174,6 +175,124 @@ Rédige les points clés d'un contenu : des énoncés courts et citables, dans l
 Demandez : « Donne-moi les points clés du brouillon du guide SBOM. »
 
 ## Audits et liens
+
+### review_draft
+
+Relit un brouillon avant que vous le publiiez et renvoie jusqu'à cinq constats, le plus important en premier. C'est une lecture éditoriale rapide pour l'AEO, le SEO et les textes qui sonnent comme écrits par une IA. Le brouillon peut venir de n'importe où : Google Docs, Word, votre CMS ou le chat. Il convient à une personne qui pose la question dans un chat comme à un agent qui corrige le brouillon tout seul.
+
+| Entrée | Obligatoire | Signification |
+|---|---|---|
+| content | oui | Le brouillon entier en texte ou en Markdown, avec son titre, ses titres de section et ses liens tels qu'ils sont écrits. Jusqu'à 300 Ko, environ 300 000 caractères ou 45 000 mots. |
+| targetQuery | non | La question ou la recherche que la page doit gagner, jusqu'à 200 caractères. Sans elle, Hi, Moose en déduit une à partir du brouillon et l'indique comme déduite. |
+| contentType | non | Le type de page, quand vous le connaissez : `blog-post`, `glossary-post`, `comparison-page`, `product-page`, `landing-page`, `solutions-page`, `documentation`, `case-study` ou `other`. Sans lui, Hi, Moose détecte le type à partir du brouillon. |
+| metaDescription | non | La méta-description rédigée pour la page, jusqu'à 1 000 caractères. Elle est vérifiée par rapport au brouillon. |
+| title | non | Le titre, quand ce n'est pas le premier titre de section du brouillon |
+| outline | non | Uniquement pour un brouillon envoyé en plusieurs parties : la liste complète de ses titres de section |
+
+Hi, Moose détermine d'abord de quel type de page il s'agit et ce que veut son lecteur, puis relit le brouillon comme ce type de page. Une page produit, une page d'atterrissage ou une page de solutions est relue comme une page de vente : il ne lui est jamais demandé d'ajouter une FAQ, un encadré de résumé ou plus de contexte. Le résultat nomme le type de contenu, indique s'il a été fourni ou détecté, et à quel point la détection est sûre. Quand la détection est incertaine, passez `contentType` et redemandez.
+
+Passez `contentType` chaque fois que votre flux de travail le connaît déjà. Voici les valeurs :
+
+| contentType | À utiliser pour |
+|---|---|
+| `blog-post` | Un article, un guide ou un texte explicatif. Un article qui compare deux approches ou deux technologies reste un article de blog. |
+| `glossary-post` | Une page dont le rôle est de définir un terme |
+| `comparison-page` | Une page de vente qui oppose votre produit à des concurrents nommés |
+| `product-page` | Une page sur un produit ou sur une fonctionnalité d'un produit |
+| `landing-page` | Une page de campagne, d'inscription, de téléchargement ou d'événement construite autour d'un seul appel à l'action |
+| `solutions-page` | Une page de cas d'usage ou de secteur |
+| `documentation` | Une documentation produit, un tutoriel ou un guide d'installation |
+| `case-study` | Un témoignage client |
+| `other` | Tout le reste, par exemple un communiqué de presse |
+
+Il vérifie cinq choses :
+
+- si le brouillon donne au lecteur de la requête cible ce qu'il est venu chercher
+- si les réponses sont faciles à trouver et restent exactes quand elles sont citées seules
+- si les affirmations importantes sont étayées
+- le titre, les titres de section, le texte des liens et la méta-description quand elle est transmise
+- les passages qui ne disent rien de précis ou répètent un point déjà fait
+
+Il utilise le Brand Truth, la voix de marque et les règles de marque du projet quand ils sont enregistrés.
+
+Seuls les constats sur lesquels un relecteur attentif insisterait sont renvoyés. Un brouillon qui n'a besoin de rien ne renvoie aucun constat, et c'est un résultat normal. Avant de renvoyer un constat, Hi, Moose vérifie que le passage cité figure mot pour mot dans le brouillon, que le texte proposé n'ajoute aucun chiffre ni lien que le brouillon ne contient pas et, lors d'une seconde lecture du brouillon entier, que le problème est réel et que la correction ne change pas ce que dit le brouillon. Un constat qui échoue à l'une de ces vérifications est écarté.
+
+Chaque constat a les mêmes champs, pour qu'un agent puisse l'appliquer sans rien demander à personne :
+
+| Champ | Signification |
+|---|---|
+| id | `F1`, `F2` et ainsi de suite, le plus important en premier |
+| severity | `must_fix` ou `should_fix` |
+| area | Celle des cinq vérifications à laquelle il appartient : `intent`, `answer`, `evidence`, `basics` ou `writing` |
+| section | Le titre de section sous lequel se trouve le passage, ou `Title`, `Opening` ou `Meta description` |
+| currentText | Le passage exact, tel qu'il est dans le brouillon. Vide quand le constat porte sur quelque chose qui manque. |
+| occurrences | Combien de fois ce passage apparaît dans le brouillon. Au-dessus de 1, utilisez `section` pour trouver le bon. |
+| issue | Ce qui ne va pas et ce que cela coûte au lecteur |
+| action | `replace`, `delete`, `insert` ou `add_information` |
+| newText | Le texte à mettre, pour `replace` et `insert` |
+| informationNeeded | Pour `add_information` : ce qui manque exactement et où cela va, par exemple la source d'un chiffre |
+
+Hi, Moose n'invente jamais une source, un chiffre ou un exemple pour clore un constat. Il ne dégrade jamais non plus un brouillon : une affirmation sans source est signalée, jamais supprimée ni atténuée. Quand l'information manquante reste introuvable, le passage reste exactement tel que le rédacteur l'a écrit.
+
+C'est une relecture, pas une réécriture : vous recevez des constats, jamais un brouillon révisé. Il n'y a pas de score, pas de recherche en direct et pas de recherche sur les concurrents. Utilisez `run_aeo_audit` pour cela. La relecture n'est pas enregistrée dans la Library.
+
+#### Pour les flux de travail d'agents
+
+Le résultat revient deux fois : en texte lisible, et en JSON structuré avec un schéma de sortie publié, pour qu'un agent ou un script puisse se fier aux noms des champs. Le schéma fait partie de la liste des outils à `https://mcp.himoose.com/tools.json`.
+
+En plus de `findings`, le résultat structuré contient :
+
+| Champ | Signification |
+|---|---|
+| schemaVersion | La version de la forme du résultat. Au sein d'une même version, des champs sont seulement ajoutés, jamais supprimés ni renommés. |
+| contentType | Le type de page selon lequel le brouillon a été relu |
+| contentTypeSource | `given` quand vous l'avez passé, `detected` quand Hi, Moose l'a déterminé |
+| contentTypeConfidence | `high`, `medium` ou `low`, pour un type détecté. Sur `low`, passez `contentType` et redemandez. |
+| searchIntent | Ce que veut le lecteur : `informational`, `how-to`, `comparison`, `commercial`, `transactional` ou `navigational` |
+| targetQuery, targetQueryInferred | La requête par rapport à laquelle le brouillon a été relu, et si Hi, Moose l'a déduite |
+| summary | Deux phrases : ce que le brouillon fait bien et ce qui a le plus besoin d'être corrigé |
+| findingCount, mustFixCount | Combien de constats ont été renvoyés, et combien d'entre eux sont `must_fix` |
+| received | Ce qui est arrivé : mots, titres de section, premier et dernier titre de section |
+| brandContextUsed | Lesquels du Brand Truth, de la voix de marque et des règles de marque la relecture a utilisés |
+| checks | Combien de constats candidats il y avait et combien ont été écartés avant le résultat |
+
+Un constat ressemble à ceci :
+
+```json
+{
+  "id": "F1",
+  "severity": "must_fix",
+  "area": "evidence",
+  "section": "How fast is the fix?",
+  "currentText": "Acme Scan finds the issue and, according to studies, teams fix it 80% faster.",
+  "occurrences": 1,
+  "issue": "The 80% figure has no source, baseline or method, so a reader cannot check it.",
+  "action": "add_information",
+  "newText": null,
+  "informationNeeded": "The source of the 80% figure, what it was compared with and how it was measured. Add it right after this sentence."
+}
+```
+
+Pour appliquer les constats à un brouillon :
+
+1. Comparez les décomptes de `received` avec le brouillon que vous avez envoyé. S'ils ne correspondent pas, une partie du brouillon n'est pas arrivée : renvoyez-le avant de modifier quoi que ce soit.
+2. Prenez les constats dans l'ordre. Trouvez `currentText` dans le brouillon. C'est le texte du brouillon tel qu'un lecteur le voit, donc une barre oblique inverse que Google Docs place devant des caractères comme `_` ou `#` n'y figure pas.
+3. Faites ce que dit `action` :
+    - `replace` : mettez `newText` à la place de `currentText`.
+    - `delete` : supprimez `currentText`.
+    - `insert` : ajoutez `newText` juste après `currentText`, ou dans la section nommée dans `section` quand `currentText` est vide.
+    - `add_information` : cherchez dans les sources dont vous disposez ce que nomme `informationNeeded`, et ajoutez-le à l'endroit indiqué. Quand c'est introuvable, laissez le passage exactement tel quel et signalez le constat comme ouvert, pour qu'une personne puisse décider. Ne supprimez et n'atténuez jamais l'affirmation.
+4. Ne modifiez rien que les constats ne nomment pas, et n'inventez jamais une source, un chiffre ou un exemple.
+
+Une liste `findings` vide signifie que le brouillon n'a besoin de rien sur ces vérifications. Laissez-le tel quel.
+
+Une relecture de brouillon s'exécute sur l'appareil hôte. Sur les forfaits gérés, elle s'exécute dans le cloud de Hi, Moose quand aucun appareil hôte n'est en ligne. Une relecture dans le cloud utilise le Brand Truth et la voix de marque enregistrés pour le projet, et pas les règles de marque, qui restent sur l'appareil hôte. Le résultat indique lesquels des trois il a utilisés.
+
+Le résultat commence par une ligne « Received » : le nombre de mots, puis le premier et le dernier titre de section de ce qui est arrivé. Comparez-la avec votre brouillon pour confirmer que l'application a tout envoyé. Un brouillon qui dépasse la limite de taille est refusé, jamais coupé. L'application l'envoie alors en plusieurs parties.
+
+Les marques laissées par Google Docs ou Word, comme une barre oblique inverse devant certains caractères ou une première ligne vide dans un tableau, sont ignorées.
+
+Demandez : « Relis ce brouillon avant que je le publie : ... » ou « Relis mon Google Doc "Guide SBOM" pour la requête "outils de génération de SBOM". » ou « Relis ce brouillon de page produit et applique les corrections : ... »
 
 ### run_aeo_audit
 

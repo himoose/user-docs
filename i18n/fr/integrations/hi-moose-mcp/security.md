@@ -1,5 +1,5 @@
 ---
-source_hash: 92b709aa9110d9c3a7437a333bdd7dabed324b876e92fdc43d26ac88bd2ad3ad
+source_hash: fa4ecca2a19601b1c3df84d2abff0eb999137f95c17b5dc9e90bbba54f230a31
 ---
 
 # Sécurité et traitement des données
@@ -83,12 +83,14 @@ Voici le chemin que suit une demande :
 1. L'application MCP envoie au serveur le nom de l'outil et son entrée.
 2. Le serveur vérifie le jeton et demande au cloud de Hi, Moose de créer un enregistrement de tâche pour le projet. Le cloud vérifie l'accès au projet et écrit l'enregistrement.
 3. L'appareil hôte, qui surveille les tâches de ses projets, prend la tâche et l'exécute.
-4. L'hôte écrit le résultat dans l'enregistrement de tâche et l'enregistre dans la Library. Le serveur renvoie le résultat à l'application MCP.
+4. L'hôte écrit le résultat dans l'enregistrement de tâche et l'enregistre dans la Library. Le serveur renvoie le résultat à l'application MCP. Une relecture de brouillon (`review_draft`) fait exception : elle est renvoyée et n'est pas enregistrée dans la Library.
 
 Ce que cela signifie pour vos données :
 
 - La demande et le résultat transitent par le cloud de Hi, Moose (Google Cloud, région États-Unis) sous forme d'enregistrement de tâche. Le tableau **Tâches récentes des agents** des Paramètres le lit pour montrer ce qui a été demandé, depuis quelle application et quel compte, et si c'est terminé. Les enregistrements de tâche sont supprimés automatiquement, en général en moins d'un jour. Le travail enregistré dans la Library y est conservé et n'est pas concerné par cette suppression.
 - Sur les offres payantes, Hi, Moose conserve aussi un enregistrement d'activité de chaque tâche pendant 12 mois : quel compte et quelle application l'ont demandée, pour quel projet et quel outil, quand, ce qui a été demandé, si elle s'est terminée et la taille du résultat. Il ne contient jamais le résultat, et un texte collé de plus de 2 000 caractères est remplacé par sa longueur. Seul le cloud de Hi, Moose écrit ces enregistrements, donc une application connectée ou un membre de l'équipe ne peut ni les modifier ni les supprimer. Les offres gratuites n'ont pas d'enregistrement d'activité.
+- Un brouillon envoyé à `review_draft` fait partie de la demande. Il est conservé dans l'enregistrement de tâche jusqu'à la suppression de cet enregistrement, et il est envoyé au modèle qui rédige la relecture. Il n'est pas enregistré dans la Library.
+- Sur les forfaits gérés, quelques outils s'exécutent dans le cloud de Hi, Moose quand le projet n'a pas d'appareil hôte ou que l'hôte n'est pas en ligne : briefs, brouillons, FAQ, points clés, images à la une, audits AEO et relectures de brouillon. Une exécution dans le cloud lit le Brand Truth et la voix de marque que Hi, Moose conserve dans son cloud pour le projet, ainsi que les briefs et brouillons synchronisés depuis la Library. Elle ne lit ni le crawl du site ni les règles de marque. Sur les forfaits BYOK, rien ne s'exécute dans le cloud : l'application reçoit un message indiquant que l'appareil hôte n'est pas disponible.
 - Les images générées sont stockées dans le stockage cloud Hi, Moose du compte et renvoyées sous forme de lien.
 - Les appels aux modèles suivent le même chemin que l'application : les modèles gérés de votre forfait, vos propres clés de modèle si vous les avez apportées, ou un modèle local si vous en exécutez un. Connecter une application MCP ne change pas quels modèles voient votre contenu.
 - Les journaux du serveur lui-même conservent le nom de l'outil, la durée de l'appel et si le client a utilisé le streaming. Ils ne conservent jamais l'entrée ni le résultat.

@@ -1,5 +1,5 @@
 ---
-source_hash: f6b60fa84f7159c860be50451695df1243a74140d9d22c9ceab1a3891bdd4231
+source_hash: 8a7e715b8fcedced82331d82d70418c6fa7e58115cae2cc36f1e6916dc35898f
 ---
 # Hi, Moose MCP
 
@@ -24,6 +24,7 @@ Con las herramientas actuales, una app conectada puede:
 - Crear una imagen destacada, con texto alternativo para la página
 - Escribir preguntas frecuentes con esquema FAQPage para un borrador guardado o una página de tu sitio
 - Escribir los puntos clave de un borrador guardado o de una página de tu sitio
+- Revisar un borrador escrito en cualquier sitio antes de que se publique: hasta cinco hallazgos comprobados, cada uno con el pasaje exacto y la corrección, en una forma fija que una persona puede leer o un agente puede aplicar
 - Ejecutar una auditoría AEO de una página publicada, un borrador guardado o un texto pegado, con puntuaciones, problemas y correcciones propuestas
 - Planificar enlaces internos para una página, un borrador guardado o un texto pegado: a qué páginas rastreadas debería enlazar, con el texto de anclaje, y qué páginas deberían enlazar a ella
 - Responder a "¿aparecemos en la búsqueda con IA para este tema?" a partir de los resultados de visibilidad guardados: por motor, si tu marca fue mencionada o citada en la última ejecución y antes, con un breve extracto de la última respuesta
@@ -151,9 +152,11 @@ Las skills solo están disponibles en algunos planes de ChatGPT; OpenAI indica l
 2. Hi, Moose MCP la pasa al dispositivo anfitrión, que ejecuta el trabajo con el rastreo, el Brand Truth y la investigación del proyecto.
 3. El resultado vuelve a la app y se guarda en tu Library.
 
-Un brief, un borrador, una imagen, un conjunto de preguntas frecuentes o una lista de puntos clave tardan de uno a tres minutos; una auditoría AEO, de dos a cuatro; una actualización de contenido, de tres a seis. Una pregunta de visibilidad se responde en unos segundos y la lista de oportunidades, en menos de un minuto. Si la app dice que el trabajo sigue en curso, pídele que vuelva a comprobarlo; recoge el resultado cuando está listo. Si el dispositivo anfitrión está apagado o sin sesión, la app recibe un mensaje que lo indica.
+Un brief, un borrador, una imagen, un conjunto de preguntas frecuentes o una lista de puntos clave tardan de uno a tres minutos; una revisión de borrador, de uno a dos; una auditoría AEO, de dos a cuatro; una actualización de contenido, de tres a seis. Una pregunta de visibilidad se responde en unos segundos y la lista de oportunidades, en menos de un minuto. Si la app dice que el trabajo sigue en curso, pídele que vuelva a comprobarlo; recoge el resultado cuando está listo.
 
-Los trabajos se ejecutan con la cuenta con sesión iniciada en el dispositivo anfitrión, así que la Library que leen y escriben es la de esa cuenta. La tabla **Trabajos recientes de agentes** en Ajustes muestra qué se pidió, desde qué app y si terminó.
+En los planes gestionados, los briefs, los borradores, las preguntas frecuentes, los puntos clave, las imágenes destacadas, las auditorías AEO y las revisiones de borrador se ejecutan en la nube de Hi, Moose cuando el proyecto no tiene dispositivo anfitrión o el anfitrión no está en línea. Una ejecución en la nube usa el Brand Truth y la voz de marca guardados para el proyecto. No puede leer el rastreo del sitio ni las guías de marca, que se quedan en el dispositivo anfitrión. Para todas las demás herramientas, y en los planes BYOK, la app recibe un mensaje que indica que el dispositivo anfitrión está apagado o sin sesión.
+
+Los trabajos que se ejecutan en el dispositivo anfitrión se ejecutan con la cuenta con sesión iniciada ahí, así que la Library que leen y escriben es la de esa cuenta. La tabla **Trabajos recientes de agentes** en Ajustes muestra qué se pidió, desde qué app y si terminó.
 
 ## Desconectar una app
 

@@ -22,9 +22,20 @@ Briefs, drafts, audits and audio take minutes, and some apps stop waiting before
 
 Audio takes longest: about 5 minutes for a short episode, 9 for standard and 15 for deep. The host device runs several jobs at once: lists, coverage checks and visibility questions answer while a draft or an audio episode is still being made, and writing jobs run a few at a time. A visibility run started on the device is the one job that runs alone.
 
+## "This version of Hi, Moose cannot run ... yet"
+
+The host device runs an older version of Hi, Moose than the tool needs. Update Hi, Moose on the host device and ask again. A draft review (`review_draft`) needs version 0.9.240 or newer.
+
 ## The app picked the wrong project
 
 Tools take the project by name. Say it in the request, for example "for the Acme project", or ask the app to list the projects first and then pick. If two projects have similar names, use the one shown in Hi, Moose exactly.
+
+## The job ran, but it is not in Recent agent jobs
+
+The **Recent agent jobs** table lists jobs for the project that is open in Hi, Moose, for the account signed in there. Two things to check:
+
+- **Which account the app is connected with.** A connected app works on the projects of the account that signed in to it. Two accounts or teams can each have a project with the same name, and the app only reaches the one its own account can see. Ask the app to list the projects: the list shows each project with its id and whether it has a host device.
+- **Where the job ran.** On managed plans, when the project has no host device or the host is not online, some tools run in Hi, Moose's cloud. The job still appears in the Recent agent jobs table of that project, but it did not run on a host device.
 
 ## The connector will not connect
 

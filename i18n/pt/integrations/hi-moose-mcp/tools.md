@@ -1,5 +1,5 @@
 ---
-source_hash: 780b3421a57ea7f13379e6beb69cb312371a853d9871504180935266ae4703a4
+source_hash: 22c2f348bf32b9505e851bb5587d0646d617edd32122835f0193bc57aa10132a
 ---
 
 # Referência de ferramentas
@@ -21,6 +21,7 @@ Todas as ferramentas, exceto `list_projects` e `get_result`, recebem um **projet
 | Lista de acompanhamento, resumo de visibilidade, lista de resultados | Alguns segundos |
 | Verificação da conexão com o Search Console, consulta ao Search Console | Alguns segundos |
 | Brief de conteúdo, rascunho, perguntas frequentes, pontos-chave, imagem destacada | De um a três minutos |
+| Revisão de rascunho | De um a dois minutos |
 | Auditoria AEO | De dois a quatro minutos |
 | Atualização de conteúdo | De três a seis minutos |
 | Links internos | Cerca de um minuto |
@@ -174,6 +175,124 @@ Escreve os pontos-chave de um conteúdo: afirmações curtas e citáveis, na voz
 Peça: "Me dê os pontos-chave do rascunho do guia de SBOM."
 
 ## Auditorias e links
+
+### review_draft
+
+Revisa um rascunho antes de você publicar e devolve até cinco achados, o mais importante primeiro. É uma leitura editorial rápida voltada para AEO, SEO e texto que soa escrito por IA. O rascunho pode vir de qualquer lugar: Google Docs, Word, seu CMS ou o chat. Serve para uma pessoa que pede em um chat e para um agente que corrige o rascunho sozinho.
+
+| Entrada | Obrigatório | Significado |
+|---|---|---|
+| content | sim | O rascunho inteiro como texto ou Markdown, com o título, os títulos de seção e os links como foram escritos. Até 300 KB, cerca de 300.000 caracteres ou 45.000 palavras. |
+| targetQuery | não | A pergunta ou a busca que a página deve vencer, até 200 caracteres. Sem ela, o Hi, Moose infere uma a partir do rascunho e a indica como inferida. |
+| contentType | não | O tipo de página, quando você sabe qual é: `blog-post`, `glossary-post`, `comparison-page`, `product-page`, `landing-page`, `solutions-page`, `documentation`, `case-study` ou `other`. Sem ele, o Hi, Moose detecta o tipo a partir do rascunho. |
+| metaDescription | não | A meta descrição escrita para a página, até 1.000 caracteres. Ela é conferida com o rascunho. |
+| title | não | O título, quando ele não é o primeiro título de seção do rascunho |
+| outline | não | Só para um rascunho enviado em partes: a lista completa dos títulos de seção dele |
+
+O Hi, Moose primeiro identifica que tipo de página o rascunho é e o que o leitor dela quer, e depois o revisa como esse tipo de página. Uma página de produto, de destino ou de soluções é revisada como uma página de vendas: ela nunca recebe o pedido de acrescentar perguntas frequentes, uma caixa de resumo ou mais contexto. O resultado indica o tipo de conteúdo, se ele foi informado ou detectado, e o grau de certeza da detecção. Quando a detecção não é segura, passe `contentType` e peça de novo.
+
+Passe `contentType` sempre que o seu fluxo de trabalho já souber qual é. Estes são os valores:
+
+| contentType | Use para |
+|---|---|
+| `blog-post` | Um artigo, guia ou texto explicativo. Um artigo que compara duas abordagens ou tecnologias continua sendo um post de blog. |
+| `glossary-post` | Uma página cuja função é definir um termo |
+| `comparison-page` | Uma página de vendas que compara o seu produto com concorrentes citados pelo nome |
+| `product-page` | Uma página sobre um produto ou um recurso de um produto |
+| `landing-page` | Uma página de campanha, cadastro, download ou evento construída em torno de uma única chamada para ação |
+| `solutions-page` | Uma página de caso de uso ou de setor |
+| `documentation` | Documentação de produto, um tutorial ou um guia de configuração |
+| `case-study` | Uma história de cliente |
+| `other` | Qualquer outra coisa, como um comunicado de imprensa |
+
+Ela verifica cinco coisas:
+
+- se o rascunho dá ao leitor da consulta-alvo o que ele veio buscar
+- se as respostas são fáceis de encontrar e continuam corretas quando citadas sozinhas
+- se as afirmações importantes têm sustentação
+- o título, os títulos de seção, o texto dos links e a meta descrição quando uma é passada
+- trechos que não dizem nada específico ou repetem um ponto anterior
+
+Ela usa o Brand Truth, a voz da marca e as diretrizes de marca do projeto quando estão salvos.
+
+Só são devolvidos os achados em que um editor cuidadoso insistiria. Um rascunho que não precisa de nada não devolve achados, e esse é um resultado normal. Antes de devolver um achado, o Hi, Moose verifica que o trecho citado está no rascunho palavra por palavra, que o texto proposto não acrescenta nenhum número ou link que o rascunho não contém e, em uma segunda leitura do rascunho inteiro, que o problema é real e que a correção não muda o que o rascunho diz. Um achado que falha em qualquer uma dessas verificações é descartado.
+
+Todo achado tem os mesmos campos, então um agente pode aplicá-lo sem perguntar a ninguém:
+
+| Campo | Significado |
+|---|---|
+| id | `F1`, `F2` e assim por diante, o mais importante primeiro |
+| severity | `must_fix` ou `should_fix` |
+| area | A qual das cinco verificações ele pertence: `intent`, `answer`, `evidence`, `basics` ou `writing` |
+| section | O título de seção sob o qual o trecho está, ou `Title`, `Opening` ou `Meta description` |
+| currentText | O trecho exato, como está no rascunho. Vazio quando o achado é sobre algo que falta. |
+| occurrences | Quantas vezes esse trecho aparece no rascunho. Acima de 1, use `section` para encontrar o certo. |
+| issue | O que está errado e o que isso custa ao leitor |
+| action | `replace`, `delete`, `insert` ou `add_information` |
+| newText | O texto a colocar, para `replace` e `insert` |
+| informationNeeded | Para `add_information`: exatamente o que falta e onde entra, como a fonte de um número |
+
+O Hi, Moose nunca inventa uma fonte, um número ou um exemplo para fechar um achado. Ele também nunca piora um rascunho: uma afirmação sem fonte é sinalizada, nunca removida nem suavizada. Quando a informação que falta não pode ser encontrada, o trecho fica exatamente como o autor o escreveu.
+
+É uma revisão, não uma reescrita: você recebe achados, nunca um rascunho corrigido. Não há pontuação, pesquisa ao vivo nem pesquisa de concorrentes. Use `run_aeo_audit` para isso. A revisão não é salva na Library.
+
+#### Para fluxos de trabalho com agentes
+
+O resultado volta duas vezes: como texto legível e como JSON estruturado com um esquema de saída publicado, para que um agente ou um script possam confiar nos nomes dos campos. O esquema faz parte da lista de ferramentas em `https://mcp.himoose.com/tools.json`.
+
+Além de `findings`, o resultado estruturado traz:
+
+| Campo | Significado |
+|---|---|
+| schemaVersion | A versão do formato do resultado. Dentro de uma mesma versão, campos só são acrescentados, nunca removidos nem renomeados. |
+| contentType | O tipo de página como o qual o rascunho foi revisado |
+| contentTypeSource | `given` quando você o passou, `detected` quando o Hi, Moose o identificou |
+| contentTypeConfidence | `high`, `medium` ou `low`, para um tipo detectado. Em `low`, passe `contentType` e peça de novo. |
+| searchIntent | O que o leitor quer: `informational`, `how-to`, `comparison`, `commercial`, `transactional` ou `navigational` |
+| targetQuery, targetQueryInferred | A consulta em relação à qual o rascunho foi revisado, e se o Hi, Moose a inferiu |
+| summary | Duas frases: o que o rascunho faz bem e o que mais precisa de correção |
+| findingCount, mustFixCount | Quantos achados voltaram e quantos deles são `must_fix` |
+| received | O que chegou: palavras, títulos de seção, primeiro e último título de seção |
+| brandContextUsed | Quais entre Brand Truth, voz da marca e diretrizes de marca a revisão usou |
+| checks | Quantos achados candidatos havia e quantos foram descartados antes do resultado |
+
+Um achado tem esta aparência:
+
+```json
+{
+  "id": "F1",
+  "severity": "must_fix",
+  "area": "evidence",
+  "section": "How fast is the fix?",
+  "currentText": "Acme Scan finds the issue and, according to studies, teams fix it 80% faster.",
+  "occurrences": 1,
+  "issue": "The 80% figure has no source, baseline or method, so a reader cannot check it.",
+  "action": "add_information",
+  "newText": null,
+  "informationNeeded": "The source of the 80% figure, what it was compared with and how it was measured. Add it right after this sentence."
+}
+```
+
+Para aplicar os achados a um rascunho:
+
+1. Compare as contagens de `received` com o rascunho que você enviou. Se não baterem, parte do rascunho não chegou: envie de novo antes de mudar qualquer coisa.
+2. Siga os achados em ordem. Encontre `currentText` no rascunho. Ele é o texto do próprio rascunho como um leitor o vê, então uma barra invertida que o Google Docs coloca antes de caracteres como `_` ou `#` não está nele.
+3. Faça o que `action` diz:
+    - `replace`: coloque `newText` no lugar de `currentText`.
+    - `delete`: remova `currentText`.
+    - `insert`: acrescente `newText` logo depois de `currentText`, ou na seção indicada em `section` quando `currentText` estiver vazio.
+    - `add_information`: procure nas fontes que você tem o que `informationNeeded` indica e acrescente onde ele diz. Quando não for possível encontrar, deixe o trecho exatamente como está e informe o achado como aberto, para que uma pessoa possa decidir. Nunca remova nem suavize a afirmação.
+4. Não mude nada que os achados não indiquem, e nunca invente uma fonte, um número ou um exemplo.
+
+Uma lista `findings` vazia significa que o rascunho não precisa de nada nessas verificações. Deixe-o como está.
+
+Uma revisão de rascunho roda no dispositivo host. Nos planos gerenciados, ela roda na nuvem do Hi, Moose quando nenhum dispositivo host está online. Uma revisão na nuvem usa o Brand Truth e a voz da marca salvos para o projeto, e não as diretrizes de marca, que ficam no dispositivo host. O resultado diz quais dos três ele usou.
+
+O resultado começa com uma linha "Received": a contagem de palavras e o primeiro e o último título de seção do que chegou. Compare com o seu rascunho para confirmar que o app enviou tudo. Um rascunho acima do limite de tamanho é recusado, nunca cortado. O app então o envia em partes.
+
+Marcas deixadas pelo Google Docs ou pelo Word, como uma barra invertida antes de alguns caracteres ou uma primeira linha vazia em uma tabela, são ignoradas.
+
+Peça: "Revise este rascunho antes de eu publicar: ..." ou "Revise meu Google Doc 'Guia de SBOM' para a consulta 'ferramentas de geração de SBOM'." ou "Revise este rascunho de página de produto e aplique as correções: ..."
 
 ### run_aeo_audit
 

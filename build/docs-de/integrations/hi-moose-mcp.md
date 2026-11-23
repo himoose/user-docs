@@ -1,5 +1,5 @@
 ---
-source_hash: f6b60fa84f7159c860be50451695df1243a74140d9d22c9ceab1a3891bdd4231
+source_hash: 8a7e715b8fcedced82331d82d70418c6fa7e58115cae2cc36f1e6916dc35898f
 ---
 !!! note "Maschinell übersetzt"
     Diese Seite wurde von einer KI übersetzt. Maßgeblich ist die englische Fassung.
@@ -29,6 +29,7 @@ Mit den aktuellen Werkzeugen kann eine verbundene App:
 - Ein Beitragsbild erstellen, mit Alt-Text für die Seite
 - FAQs mit FAQPage-Schema für einen gespeicherten Entwurf oder eine Seite Ihrer Website schreiben
 - Kernaussagen für einen gespeicherten Entwurf oder eine Seite Ihrer Website schreiben
+- Einen Entwurf, der irgendwo geschrieben wurde, vor der Veröffentlichung durchsehen: bis zu fünf geprüfte Befunde, jeweils mit der genauen Passage und der Korrektur, in einer festen Form, die eine Person lesen oder ein Agent umsetzen kann
 - Ein AEO-Audit für eine Live-Seite, einen gespeicherten Entwurf oder eingefügten Text ausführen, mit Bewertungen, Problemen und Korrekturvorschlägen
 - Interne Links für eine Seite, einen gespeicherten Entwurf oder eingefügten Text planen: auf welche gecrawlten Seiten sie verlinken sollte, mit Ankertext, und welche Seiten auf sie verlinken sollten
 - Die Frage „Erscheinen wir in der KI-Suche zu diesem Thema?“ aus den gespeicherten Sichtbarkeitsergebnissen beantworten: je Engine, ob Ihre Marke im letzten Lauf und davor erwähnt oder zitiert wurde, mit einem kurzen Auszug aus der letzten Antwort
@@ -156,9 +157,11 @@ Skills gibt es nur in einigen ChatGPT-Plänen; OpenAI nennt Business-, Enterpris
 2. Hi, Moose MCP übergibt sie an das Host-Gerät, das die Arbeit mit dem Crawl, Brand Truth und der Recherche des Projekts ausführt.
 3. Das Ergebnis geht an die App zurück und wird in Ihrer Library gespeichert.
 
-Ein Briefing, ein Entwurf, ein Bild, ein FAQ-Satz oder eine Liste von Kernaussagen dauert ein bis drei Minuten, ein AEO-Audit zwei bis vier, eine Inhaltsaktualisierung drei bis sechs. Eine Sichtbarkeitsfrage wird in wenigen Sekunden beantwortet, die Chancenliste in unter einer Minute. Sagt die App, die Arbeit laufe noch, bitten Sie sie, erneut nachzusehen; sie holt das Ergebnis ab, sobald es fertig ist. Ist das Host-Gerät aus oder abgemeldet, erhält die App eine entsprechende Meldung.
+Ein Briefing, ein Entwurf, ein Bild, ein FAQ-Satz oder eine Liste von Kernaussagen dauert ein bis drei Minuten, eine Entwurfsdurchsicht ein bis zwei, ein AEO-Audit zwei bis vier, eine Inhaltsaktualisierung drei bis sechs. Eine Sichtbarkeitsfrage wird in wenigen Sekunden beantwortet, die Chancenliste in unter einer Minute. Sagt die App, die Arbeit laufe noch, bitten Sie sie, erneut nachzusehen; sie holt das Ergebnis ab, sobald es fertig ist.
 
-Aufträge laufen unter dem Konto, das auf dem Host-Gerät angemeldet ist. Die Library, die sie lesen und beschreiben, ist also die Library dieses Kontos. Die Tabelle **Letzte Agenten-Aufträge** in den Einstellungen zeigt, was angefragt wurde, von welcher App, und ob es fertig wurde.
+In verwalteten Tarifen laufen Briefings, Entwürfe, FAQs, Kernaussagen, Beitragsbilder, AEO-Audits und Entwurfsdurchsichten in der Cloud von Hi, Moose, wenn das Projekt kein Host-Gerät hat oder der Host nicht online ist. Ein Lauf in der Cloud nutzt Brand Truth und Markenstimme, die für das Projekt gespeichert sind. Er kann den Site-Crawl und die Markenrichtlinien nicht lesen, die auf dem Host-Gerät bleiben. Bei jedem anderen Werkzeug und in BYOK-Tarifen erhält die App eine Meldung, dass das Host-Gerät aus oder abgemeldet ist.
+
+Aufträge, die auf dem Host-Gerät laufen, laufen unter dem Konto, das dort angemeldet ist. Die Library, die sie lesen und beschreiben, ist also die Library dieses Kontos. Die Tabelle **Letzte Agenten-Aufträge** in den Einstellungen zeigt, was angefragt wurde, von welcher App, und ob es fertig wurde.
 
 ## Eine App trennen
 

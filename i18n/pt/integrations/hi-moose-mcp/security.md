@@ -1,5 +1,5 @@
 ---
-source_hash: 92b709aa9110d9c3a7437a333bdd7dabed324b876e92fdc43d26ac88bd2ad3ad
+source_hash: fa4ecca2a19601b1c3df84d2abff0eb999137f95c17b5dc9e90bbba54f230a31
 ---
 
 # Segurança e tratamento de dados
@@ -83,12 +83,14 @@ Este é o caminho de uma solicitação:
 1. O app MCP envia ao servidor o nome da ferramenta e a sua entrada.
 2. O servidor verifica o token e pede à nuvem do Hi, Moose que crie um registro de trabalho para o projeto. A nuvem verifica o acesso ao projeto e grava o registro.
 3. O dispositivo host, que observa os trabalhos dos seus projetos, pega o trabalho e o executa.
-4. O host grava o resultado no registro de trabalho e o salva na Library. O servidor devolve o resultado ao app MCP.
+4. O host grava o resultado no registro de trabalho e o salva na Library. O servidor devolve o resultado ao app MCP. Uma revisão de rascunho (`review_draft`) é a exceção: ela é devolvida e não é salva na Library.
 
 O que isso significa para os seus dados:
 
 - A solicitação e o resultado passam pela nuvem do Hi, Moose (Google Cloud, região dos Estados Unidos) como um registro de trabalho. A tabela **Trabalhos recentes de agentes** em Configurações o lê para mostrar o que foi pedido, por qual app e conta, e se terminou. Os registros de trabalho são excluídos automaticamente, normalmente em até um dia. O trabalho salvo na Library fica guardado lá e não faz parte dessa exclusão.
 - Nos planos pagos, o Hi, Moose também guarda um registro de atividade de cada trabalho por 12 meses: qual conta e qual app pediram, para qual projeto e ferramenta, quando, o que foi pedido, se terminou e qual foi o tamanho do resultado. Ele nunca contém o resultado, e um texto colado com mais de 2.000 caracteres é substituído pelo seu tamanho. Só a nuvem do Hi, Moose grava esses registros, então um app conectado ou um membro da equipe não pode alterá-los nem excluí-los. Os planos gratuitos não têm registro de atividade.
+- Um rascunho enviado a `review_draft` faz parte da solicitação. Ele fica no registro de trabalho até esse registro ser excluído, e é enviado ao modelo que escreve a revisão. Ele não é salvo na Library.
+- Nos planos gerenciados, algumas poucas ferramentas rodam na nuvem do Hi, Moose quando o projeto não tem dispositivo host ou o host não está online: briefs, rascunhos, perguntas frequentes, pontos-chave, imagens destacadas, auditorias AEO e revisões de rascunho. Uma execução na nuvem lê o Brand Truth e a voz da marca que o Hi, Moose mantém na sua nuvem para o projeto, e os briefs e rascunhos sincronizados da Library. Ela não lê o rastreamento do site nem as diretrizes de marca. Nos planos BYOK nada roda na nuvem: o app recebe uma mensagem informando que o dispositivo host não está disponível.
 - Imagens geradas são guardadas no armazenamento em nuvem do Hi, Moose da conta e devolvidas como um link.
 - Chamadas a modelos usam o mesmo caminho do app: os modelos gerenciados do seu plano, as suas próprias chaves de modelo se você as trouxe, ou um modelo local se você roda um. Conectar um app MCP não muda quais modelos veem o seu conteúdo.
 - Os registros do próprio servidor guardam o nome da ferramenta, quanto tempo a chamada levou e se o cliente usou streaming. Eles nunca guardam a entrada nem o resultado.

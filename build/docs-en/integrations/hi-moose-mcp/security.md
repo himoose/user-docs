@@ -79,12 +79,14 @@ Here is the path a request takes:
 1. The MCP app sends the tool name and its input to the server.
 2. The server checks the token and asks Hi, Moose's cloud to create a job record for the project. The cloud checks project access and writes the record.
 3. The host device, which watches for jobs on its projects, picks the job up and runs it.
-4. The host writes the result to the job record and saves it in the Library. The server returns the result to the MCP app.
+4. The host writes the result to the job record and saves it in the Library. The server returns the result to the MCP app. A draft review (`review_draft`) is the exception: it is returned and not saved in the Library.
 
 What that means for your data:
 
 - The request and the result travel through Hi, Moose's cloud (Google Cloud, United States region) as a job record. The **Recent agent jobs** table in Settings reads it to show what was asked, by which app and account, and whether it finished. Job records are deleted automatically, usually within a day. Work saved to the Library is kept there and is not part of this deletion.
 - On paid plans, Hi, Moose also keeps an activity record of each job for 12 months: which account and app asked, for which project and tool, when, what was asked, whether it finished, and how large the result was. It never holds the result, and pasted text longer than 2,000 characters is replaced by its length. Only Hi, Moose's cloud writes these records, so a connected app or a team member cannot change or delete them. Free plans have no activity record.
+- A draft sent to `review_draft` is part of the request. It is held in the job record until that record is deleted, and it is sent to the model that writes the review. It is not saved in the Library.
+- On managed plans, a few tools run in Hi, Moose's cloud when the project has no host device or the host is not online: briefs, drafts, FAQs, key points, featured images, AEO audits and draft reviews. A cloud run reads the Brand Truth and brand voice that Hi, Moose keeps in its cloud for the project, and the briefs and drafts synced from the Library. It does not read the site crawl or the brand guidelines. On BYOK plans nothing runs in the cloud: the app gets a message saying the host device is not available.
 - Generated images are stored in the account's Hi, Moose cloud storage and returned as a link.
 - Model calls use the same path as the app: the managed models of your plan, your own model keys if you brought them, or a local model if you run one. Connecting an MCP app does not change which models see your content.
 - The server's own logs hold the tool name, how long the call took and whether the client streamed. They never hold the input or the result.

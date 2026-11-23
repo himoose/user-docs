@@ -1,5 +1,5 @@
 ---
-source_hash: 977a6ada886e819cd249d9998b4b2a595f0857e7471b53a7bae2bb4d8ec2d52a
+source_hash: 2d1bf6877ec0fc5cb052d23d897a752a11e54f2f83a7f8d1fb0cd5fd4ec2c3ac
 ---
 
 # Solução de problemas
@@ -26,9 +26,20 @@ Briefs, rascunhos, auditorias e áudio levam minutos, e alguns apps param de esp
 
 O áudio é o que leva mais tempo: cerca de 5 minutos para um episódio curto, 9 para padrão e 15 para profundo. O dispositivo host executa vários trabalhos ao mesmo tempo: listas, verificações de cobertura e perguntas de visibilidade respondem enquanto um rascunho ou um episódio de áudio ainda está sendo feito, e os trabalhos de escrita rodam poucos de cada vez. Uma execução de visibilidade iniciada no dispositivo é o único trabalho que roda sozinho.
 
+## "Esta versão do Hi, Moose ainda não consegue executar ..."
+
+O dispositivo host roda uma versão do Hi, Moose mais antiga do que a ferramenta precisa. Atualize o Hi, Moose no dispositivo host e peça de novo. Uma revisão de rascunho (`review_draft`) precisa da versão 0.9.240 ou mais recente.
+
 ## O app escolheu o projeto errado
 
 As ferramentas recebem o projeto pelo nome. Diga-o no pedido, por exemplo "para o projeto Acme", ou peça para o app listar os projetos primeiro e depois escolher. Se dois projetos têm nomes parecidos, use exatamente o nome mostrado no Hi, Moose.
+
+## O trabalho rodou, mas não está em Trabalhos recentes de agentes
+
+A tabela **Trabalhos recentes de agentes** lista os trabalhos do projeto que está aberto no Hi, Moose, para a conta com sessão iniciada nele. Duas coisas para conferir:
+
+- **Com qual conta o app está conectado.** Um app conectado trabalha nos projetos da conta que iniciou sessão nele. Duas contas ou equipes podem ter, cada uma, um projeto com o mesmo nome, e o app só alcança aquele que a própria conta dele consegue ver. Peça ao app para listar os projetos: a lista mostra cada projeto com o id e se ele tem dispositivo host.
+- **Onde o trabalho rodou.** Nos planos gerenciados, quando o projeto não tem dispositivo host ou o host não está online, algumas ferramentas rodam na nuvem do Hi, Moose. O trabalho continua aparecendo na tabela Trabalhos recentes de agentes desse projeto, mas não rodou em um dispositivo host.
 
 ## O conector não conecta
 

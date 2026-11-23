@@ -1,5 +1,5 @@
 ---
-source_hash: 977a6ada886e819cd249d9998b4b2a595f0857e7471b53a7bae2bb4d8ec2d52a
+source_hash: 2d1bf6877ec0fc5cb052d23d897a752a11e54f2f83a7f8d1fb0cd5fd4ec2c3ac
 ---
 
 # Risoluzione dei problemi
@@ -26,9 +26,20 @@ Brief, bozze, audit e audio richiedono minuti, e alcune app smettono di aspettar
 
 L'audio è il più lungo: circa 5 minuti per un episodio short, 9 per standard e 15 per deep. Il dispositivo host esegue più lavori insieme: elenchi, controlli di copertura e domande di visibilità rispondono mentre una bozza o un episodio audio è ancora in corso, e i lavori di scrittura girano pochi alla volta. Un'esecuzione di visibilità avviata sul dispositivo è l'unico lavoro che gira da solo.
 
+## «Questa versione di Hi, Moose non può ancora eseguire ...»
+
+Il dispositivo host esegue una versione di Hi, Moose più vecchia di quella che serve allo strumento. Aggiorna Hi, Moose sul dispositivo host e chiedi di nuovo. Una rilettura della bozza (`review_draft`) richiede la versione 0.9.240 o successiva.
+
 ## L'app ha scelto il progetto sbagliato
 
 Gli strumenti ricevono il progetto per nome. Dillo nella richiesta, per esempio «per il progetto Acme», oppure chiedi all'app di elencare prima i progetti e poi scegliere. Se due progetti hanno nomi simili, usa esattamente quello mostrato in Hi, Moose.
+
+## Il lavoro è stato eseguito, ma non è in Lavori recenti degli agenti
+
+La tabella **Lavori recenti degli agenti** elenca i lavori del progetto aperto in Hi, Moose, per l'account connesso lì. Due cose da controllare:
+
+- **Con quale account è collegata l'app.** Un'app collegata lavora sui progetti dell'account che ha effettuato l'accesso in essa. Due account o team possono avere ciascuno un progetto con lo stesso nome, e l'app raggiunge solo quello che il suo account può vedere. Chiedi all'app di elencare i progetti: l'elenco mostra ogni progetto con il suo id e se ha un dispositivo host.
+- **Dove è stato eseguito il lavoro.** Nei piani gestiti, quando il progetto non ha un dispositivo host o l'host non è online, alcuni strumenti vengono eseguiti nel cloud di Hi, Moose. Il lavoro compare comunque nella tabella Lavori recenti degli agenti di quel progetto, ma non è stato eseguito su un dispositivo host.
 
 ## Il connettore non si collega
 

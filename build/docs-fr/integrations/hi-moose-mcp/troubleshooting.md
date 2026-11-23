@@ -1,5 +1,5 @@
 ---
-source_hash: 977a6ada886e819cd249d9998b4b2a595f0857e7471b53a7bae2bb4d8ec2d52a
+source_hash: 2d1bf6877ec0fc5cb052d23d897a752a11e54f2f83a7f8d1fb0cd5fd4ec2c3ac
 ---
 !!! note "Traduction automatique"
     Cette page a été traduite par IA. La version anglaise fait foi.
@@ -31,9 +31,20 @@ Les briefs, brouillons, audits et épisodes audio prennent plusieurs minutes, et
 
 L'audio est le plus long : environ 5 minutes pour un épisode court, 9 pour standard et 15 pour approfondi. L'appareil hôte exécute plusieurs tâches à la fois : les listes, les vérifications de couverture et les questions de visibilité répondent pendant qu'un brouillon ou un épisode audio est encore en cours, et les tâches de rédaction s'exécutent par petits groupes. Une exécution de visibilité lancée sur l'appareil est la seule tâche qui s'exécute seule.
 
+## « Cette version de Hi, Moose ne peut pas encore exécuter ... »
+
+L'appareil hôte utilise une version de Hi, Moose plus ancienne que celle dont l'outil a besoin. Mettez Hi, Moose à jour sur l'appareil hôte et redemandez. Une relecture de brouillon (`review_draft`) demande la version 0.9.240 ou une version plus récente.
+
 ## L'application a choisi le mauvais projet
 
 Les outils prennent le projet par son nom. Dites-le dans la demande, par exemple « pour le projet Acme », ou demandez à l'application de lister d'abord les projets puis de choisir. Si deux projets ont des noms proches, utilisez exactement celui affiché dans Hi, Moose.
+
+## La tâche s'est exécutée, mais elle n'est pas dans Tâches récentes des agents
+
+Le tableau **Tâches récentes des agents** liste les tâches du projet ouvert dans Hi, Moose, pour le compte qui y est connecté. Deux choses à vérifier :
+
+- **Avec quel compte l'application est connectée.** Une application connectée travaille sur les projets du compte qui s'y est connecté. Deux comptes ou deux équipes peuvent chacun avoir un projet du même nom, et l'application n'atteint que celui que son propre compte peut voir. Demandez à l'application de lister les projets : la liste montre chaque projet avec son identifiant et s'il a un appareil hôte.
+- **Où la tâche s'est exécutée.** Sur les forfaits gérés, quand le projet n'a pas d'appareil hôte ou que l'hôte n'est pas en ligne, certains outils s'exécutent dans le cloud de Hi, Moose. La tâche apparaît toujours dans le tableau Tâches récentes des agents de ce projet, mais elle ne s'est pas exécutée sur un appareil hôte.
 
 ## Le connecteur ne se connecte pas
 

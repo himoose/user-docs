@@ -1,5 +1,5 @@
 ---
-source_hash: 92b709aa9110d9c3a7437a333bdd7dabed324b876e92fdc43d26ac88bd2ad3ad
+source_hash: fa4ecca2a19601b1c3df84d2abff0eb999137f95c17b5dc9e90bbba54f230a31
 ---
 
 # Sicurezza e trattamento dei dati
@@ -83,12 +83,14 @@ Ecco il percorso di una richiesta:
 1. L'app MCP invia al server il nome dello strumento e il suo input.
 2. Il server verifica il token e chiede al cloud di Hi, Moose di creare un record di lavoro per il progetto. Il cloud verifica l'accesso al progetto e scrive il record.
 3. Il dispositivo host, che osserva i lavori dei suoi progetti, prende il lavoro e lo esegue.
-4. L'host scrive il risultato nel record di lavoro e lo salva nella Library. Il server restituisce il risultato all'app MCP.
+4. L'host scrive il risultato nel record di lavoro e lo salva nella Library. Il server restituisce il risultato all'app MCP. Una rilettura della bozza (`review_draft`) è l'eccezione: viene restituita e non viene salvata nella Library.
 
 Cosa significa per i tuoi dati:
 
 - La richiesta e il risultato passano per il cloud di Hi, Moose (Google Cloud, regione Stati Uniti) come record di lavoro. La tabella **Lavori recenti degli agenti** nelle Impostazioni lo legge per mostrare cosa è stato chiesto, da quale app e account, e se è finito. I record di lavoro vengono eliminati automaticamente, di solito entro un giorno. Il lavoro salvato nella Library resta lì e non rientra in questa eliminazione.
 - Nei piani a pagamento, Hi, Moose conserva anche un record di attività di ogni lavoro per 12 mesi: quale account e quale app l'hanno chiesto, per quale progetto e strumento, quando, cosa è stato chiesto, se è finito e quanto era grande il risultato. Non contiene mai il risultato, e il testo incollato più lungo di 2.000 caratteri viene sostituito dalla sua lunghezza. Solo il cloud di Hi, Moose scrive questi record, quindi un'app collegata o un membro del team non possono modificarli né eliminarli. I piani gratuiti non hanno un record di attività.
+- Una bozza inviata a `review_draft` fa parte della richiesta. Resta nel record di lavoro finché quel record non viene eliminato, e viene inviata al modello che scrive la rilettura. Non viene salvata nella Library.
+- Nei piani gestiti, pochi strumenti vengono eseguiti nel cloud di Hi, Moose quando il progetto non ha un dispositivo host o l'host non è online: brief, bozze, FAQ, punti chiave, immagini in evidenza, audit AEO e riletture delle bozze. Un'esecuzione nel cloud legge il Brand Truth e la voce del brand che Hi, Moose conserva nel suo cloud per il progetto, e i brief e le bozze sincronizzati dalla Library. Non legge la scansione del sito né le linee guida del brand. Nei piani BYOK non viene eseguito nulla nel cloud: l'app riceve un messaggio che segnala che il dispositivo host non è disponibile.
 - Le immagini generate sono conservate nello spazio cloud Hi, Moose dell'account e restituite come link.
 - Le chiamate ai modelli usano lo stesso percorso dell'app: i modelli gestiti del tuo piano, le tue chiavi di modello se le hai portate, o un modello locale se ne esegui uno. Collegare un'app MCP non cambia quali modelli vedono i tuoi contenuti.
 - I log del server stesso conservano il nome dello strumento, la durata della chiamata e se il client ha usato lo streaming. Non conservano mai l'input né il risultato.

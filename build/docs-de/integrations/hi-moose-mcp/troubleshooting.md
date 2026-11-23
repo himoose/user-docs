@@ -1,5 +1,5 @@
 ---
-source_hash: 977a6ada886e819cd249d9998b4b2a595f0857e7471b53a7bae2bb4d8ec2d52a
+source_hash: 2d1bf6877ec0fc5cb052d23d897a752a11e54f2f83a7f8d1fb0cd5fd4ec2c3ac
 ---
 !!! note "Maschinell übersetzt"
     Diese Seite wurde von einer KI übersetzt. Maßgeblich ist die englische Fassung.
@@ -31,9 +31,20 @@ Briefings, Entwürfe, Audits und Audio dauern Minuten, und manche Apps hören au
 
 Audio dauert am längsten: etwa 5 Minuten für eine kurze Episode, 9 für standard und 15 für ausführlich. Das Host-Gerät führt mehrere Aufträge gleichzeitig aus: Listen, Abdeckungsprüfungen und Sichtbarkeitsfragen antworten, während ein Entwurf oder eine Audio-Episode noch entsteht, und Schreibaufträge laufen zu wenigen gleichzeitig. Ein auf dem Gerät gestarteter Sichtbarkeitslauf ist der einzige Auftrag, der allein läuft.
 
+## „Diese Version von Hi, Moose kann ... noch nicht ausführen“
+
+Auf dem Host-Gerät läuft eine ältere Version von Hi, Moose, als das Werkzeug braucht. Aktualisieren Sie Hi, Moose auf dem Host-Gerät und fragen Sie erneut. Eine Entwurfsdurchsicht (`review_draft`) braucht Version 0.9.240 oder neuer.
+
 ## Die App hat das falsche Projekt gewählt
 
 Werkzeuge nehmen das Projekt nach Name. Nennen Sie ihn in der Anfrage, zum Beispiel „für das Projekt Acme“, oder bitten Sie die App, zuerst die Projekte aufzulisten und dann zu wählen. Haben zwei Projekte ähnliche Namen, verwenden Sie genau den, der in Hi, Moose angezeigt wird.
+
+## Der Auftrag ist gelaufen, steht aber nicht unter Letzte Agenten-Aufträge
+
+Die Tabelle **Letzte Agenten-Aufträge** listet Aufträge für das Projekt, das in Hi, Moose geöffnet ist, für das dort angemeldete Konto. Zwei Dinge zum Prüfen:
+
+- **Mit welchem Konto die App verbunden ist.** Eine verbundene App arbeitet an den Projekten des Kontos, das sich bei ihr angemeldet hat. Zwei Konten oder Teams können jeweils ein Projekt mit demselben Namen haben, und die App erreicht nur das, das ihr eigenes Konto sehen kann. Bitten Sie die App, die Projekte aufzulisten: Die Liste zeigt jedes Projekt mit seiner ID und ob es ein Host-Gerät hat.
+- **Wo der Auftrag gelaufen ist.** In verwalteten Tarifen laufen manche Werkzeuge in der Cloud von Hi, Moose, wenn das Projekt kein Host-Gerät hat oder der Host nicht online ist. Der Auftrag erscheint weiterhin in der Tabelle Letzte Agenten-Aufträge dieses Projekts, ist aber nicht auf einem Host-Gerät gelaufen.
 
 ## Der Connector verbindet sich nicht
 
