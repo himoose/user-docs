@@ -1,5 +1,5 @@
 ---
-source_hash: 2d1bf6877ec0fc5cb052d23d897a752a11e54f2f83a7f8d1fb0cd5fd4ec2c3ac
+source_hash: e9a262a2cc5adda9e2afc8318999cb7652d21a84341ac88af6243d74304484a8
 ---
 !!! note "Traduction automatique"
     Cette page a été traduite par IA. La version anglaise fait foi.
@@ -33,7 +33,14 @@ L'audio est le plus long : environ 5 minutes pour un épisode court, 9 pour stan
 
 ## « Cette version de Hi, Moose ne peut pas encore exécuter ... »
 
-L'appareil hôte utilise une version de Hi, Moose plus ancienne que celle dont l'outil a besoin. Mettez Hi, Moose à jour sur l'appareil hôte et redemandez. Une relecture de brouillon (`review_draft`) demande la version 0.9.240 ou une version plus récente.
+L'appareil hôte utilise une version de Hi, Moose plus ancienne que celle dont l'outil a besoin. Mettez Hi, Moose à jour sur l'appareil hôte et redemandez. Une relecture de brouillon (`review_draft`) demande la version 0.9.240 ou une version plus récente. Une vérification technique de page (`technical_page_check`) demande la version 0.9.246 ou une version plus récente, et sa comparaison avec ce que l'ancienne page obtient demande la version 0.9.251 ou une version plus récente.
+
+## Résultats inattendus d'une vérification technique de page
+
+- **Une page de prévisualisation est signalée comme non indexable.** Les sites de prévisualisation et de préproduction sont en général bloqués pour la recherche volontairement. La vérification signale ce que voit un robot d'exploration. Écartez le constat si le blocage est voulu, et vérifiez à nouveau la page après le lancement.
+- **La comparaison avec ce que l'ancienne page obtient est absente.** Cette partie a besoin de l'adresse de l'ancienne page, d'un appareil hôte en ligne, et soit de Search Console connecté pour le projet, soit de résultats de visibilité enregistrés. Une vérification qui s'est exécutée dans le cloud la saute. La liste « Not checked » du résultat donne la raison.
+- **L'application dit que la limite des vérifications techniques de page dans le cloud est atteinte.** Les exécutions dans le cloud sont limitées à 5 par minute pour chaque compte, et à 20 par jour sur l'offre gratuite ou 200 par jour sur les offres payantes. Les exécutions sur un appareil hôte ne sont pas comptées : ouvrez donc Hi, Moose sur l'appareil hôte et redemandez.
+- **Un robot d'exploration est indiqué comme bloqué, alors que votre pare-feu l'autorise.** La vérification envoie ses requêtes depuis Hi, Moose sous le nom du robot. Un pare-feu qui vérifie l'adresse réseau du robot peut refuser ces requêtes et laisser quand même passer le vrai robot.
 
 ## L'application a choisi le mauvais projet
 

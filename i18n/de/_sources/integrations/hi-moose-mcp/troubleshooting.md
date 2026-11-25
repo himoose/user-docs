@@ -24,7 +24,14 @@ Audio takes longest: about 5 minutes for a short episode, 9 for standard and 15 
 
 ## "This version of Hi, Moose cannot run ... yet"
 
-The host device runs an older version of Hi, Moose than the tool needs. Update Hi, Moose on the host device and ask again. A draft review (`review_draft`) needs version 0.9.240 or newer.
+The host device runs an older version of Hi, Moose than the tool needs. Update Hi, Moose on the host device and ask again. A draft review (`review_draft`) needs version 0.9.240 or newer. A technical page check (`technical_page_check`) needs version 0.9.246 or newer, and its comparison with what the old page earns needs version 0.9.251 or newer.
+
+## Unexpected results from a technical page check
+
+- **A preview page is reported as not indexable.** Preview and staging sites are usually blocked from search on purpose. The check reports what a crawler sees. Set the finding aside if the block is meant to be there, and check the page again after launch.
+- **The comparison with what the old page earns is missing.** That part needs the old page's address, a host device that is online, and either Search Console connected for the project or stored visibility results. A check that ran in the cloud skips it. The "Not checked" list in the result gives the reason.
+- **The app says the limit for technical page checks in the cloud is reached.** Cloud runs are limited to 5 a minute for each account, and to 20 a day on the free plan or 200 a day on paid plans. Runs on a host device are not counted, so open Hi, Moose on the host device and ask again.
+- **A crawler is shown as blocked, but your firewall allows it.** The check sends its requests from Hi, Moose under the crawler's name. A firewall that checks the crawler's network address can refuse these requests and still let the real crawler in.
 
 ## The app picked the wrong project
 

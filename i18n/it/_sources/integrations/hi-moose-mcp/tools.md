@@ -18,6 +18,7 @@ Every tool except `list_projects` and `get_result` takes a **project**, by the n
 | Search Console connection check, Search Console query | A few seconds |
 | Content brief, draft, FAQs, key points, featured image | One to three minutes |
 | Draft review | One to two minutes |
+| Technical page check | One to three minutes |
 | AEO audit | Two to four minutes |
 | Content refresh | Three to six minutes |
 | Internal links | About a minute |
@@ -289,6 +290,77 @@ The result starts with a "Received" line: the word count and the first and last 
 Marks left by Google Docs or Word, such as a backslash before some characters or an empty first row in a table, are ignored.
 
 Ask: "Review this draft before I publish it: ..." or "Review my Google Doc 'SBOM guide' for the query 'SBOM generation tools'." or "Review this product page draft and apply the fixes: ..."
+
+### technical_page_check
+
+Checks the technical side of one page: whether search and AI crawlers can fetch it, whether it can be indexed, and what is wrong in its HTML. It works on a live page and on a preview or staging page before launch. The page does not have to belong to the project's site.
+
+| Input | Required | Meaning |
+|---|---|---|
+| url | yes | The full address of the one page to check, starting with `https://`. Up to 2,000 characters. |
+| oldUrl | no | The existing page this page replaces, for example the live page that a redesigned preview page will replace. The result then also compares the two pages. |
+
+The page checks are fixed rules with no model involved, so the same page gives the same result. A page with nothing wrong returns no findings, and that is a normal result.
+
+The result starts with two answers:
+
+- **Can crawlers fetch the page?** One row each for Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot and Perplexity-User. Each row comes from the `robots.txt` rules for that crawler and from a fetch that carries its name.
+- **Can the page be indexed?** Yes or no, with the exact reason: the status code, a `noindex` tag or header, `robots.txt`, or a canonical that points to another page.
+
+A preview page that is blocked from search is reported as not indexable, because that is what a crawler sees. Set that finding aside when the block is on purpose.
+
+It then checks:
+
+- redirects and response time
+- the canonical and the sitemap
+- what exists only after JavaScript runs (text, headings, links, title, canonical, structured data), by comparing the HTML the server sends with the page loaded in a browser
+- the title, meta description, sharing tags, language tag and viewport tag
+- the H1 count, the heading order, structured data that does not parse, and placeholder text
+- images: a missing alt attribute, file size, a file much larger than it is shown, missing width and height, a top image set to load late, and images that fail to load
+- links: broken, redirecting, written out with a preview address, with no text, or working only with JavaScript
+- page weight for AI fetchers: tokens in the raw HTML, tokens after conversion to text, and tokens before the main content starts
+
+Every finding has the same fields:
+
+| Field | Meaning |
+|---|---|
+| id | The rule that reported it, for example `h1_multiple` |
+| severity | `problem` or `minor` |
+| area | `crawlable`, `indexable`, `javascript`, `head_tags`, `structure`, `images`, `links`, `page_weight` or `old_page` |
+| issue | What is wrong |
+| where | The exact element, URL or value |
+| why | What the problem costs |
+| next | The step to take |
+| examples | More places where the same problem appears |
+
+The result also lists what was checked, what could not be checked and why, and the facts of the page: title, meta description, canonical, H1, word count, response time, redirects, whether the site has an `llms.txt` file, and the structured data types found. It comes back as readable text and as structured JSON with a published output schema, which is part of the tool list at `https://mcp.himoose.com/tools.json`.
+
+#### Comparing with the page it replaces
+
+With `oldUrl`, the result also lists what the old page has that the new page lost: title, meta description, H1, section headings, text length, internal links, structured data and canonical, and whether the path changed and needs a redirect.
+
+When the check runs on a host device, it also says what the old page earns today, over the last 90 days:
+
+- its Google clicks, impressions and average position, and the searches worth protecting, when Search Console is connected for the project
+- how many stored AI answers cite it, and for which prompts, when the project has stored visibility results
+
+A search is worth protecting at 10 or more clicks, or at an average position in the top 10 with 100 or more impressions. A prompt is worth protecting when the old page was cited in 3 or more of its stored answers and in at least 10% of them.
+
+A model then compares the two pages and warns only where the new page no longer answers one of those searches or prompts, in any wording. A second model pass checks each warning against both pages. The numbers in a warning come from the data, never from the model. These warnings have the area `old_page` and an id that ends in `_at_risk`. No warnings is a normal result.
+
+This part uses the [model for writing tasks](../hi-moose-mcp.md#model-for-writing-tasks) and counts against your plan's model usage. On a free managed plan it runs only when a local model is loaded on the host device. A check that runs in the cloud skips this part, and the result lists it as not checked.
+
+#### Where it runs and its limits
+
+A technical page check runs on the host device. When the project has no host device or the host is not online, it runs in Hi, Moose's cloud. This applies to every plan: free, paid and BYOK. A cloud run skips two image checks that need the desktop app (a file much larger than it is shown, and a top image set to load late) and the comparison with what the old page earns. The result names every check that was skipped.
+
+Cloud runs are limited for each account: 5 a minute, and 20 a day on the free plan or 200 a day on paid plans. Runs on a host device are not counted. One run sends at most 1,000 requests for images and links, and at most 300 to any one site.
+
+The fetches carry each crawler's name, but they come from Hi, Moose: from the host device, or from the cloud when no host device is online. A rule on the site that allows or blocks a crawler by its network address is therefore not visible to the check. An address that contains a user name or a password is refused. A page behind a password is reported as such, and the other checks then describe the password form.
+
+The tool checks one page per call. It does not judge the writing, score the page or run live search. Use `review_draft` for the words and `run_aeo_audit` for the scored content audit. The result is not saved in the Library.
+
+Ask: "Run a technical page check on https://preview.acme.example/pricing." or "Check https://preview.acme.example/pricing against the page it replaces, https://acme.example/pricing."
 
 ### run_aeo_audit
 

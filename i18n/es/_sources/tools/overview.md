@@ -15,6 +15,7 @@ Tools are grouped by what you're trying to do.
 | Tool | What it does |
 |---|---|
 | [AEO Audit a URL](../features/aeo-audits.md) | Score any page for answer-engine readiness |
+| [Technical page check](../features/technical-page-check.md) | Check one page's code for crawl, index, JavaScript, image and link problems |
 | [Capture ChatGPT fan-out queries](../features/fan-out-queries.md) | See the sub-questions behind a prompt |
 | [Capture Google AI Mode grounding queries](../features/grounding-queries.md) | Log the searches AI Mode runs to ground an answer |
 | [Create an entity graph](../features/entity-graph.md) | Map what your site says it's about, and how it connects |

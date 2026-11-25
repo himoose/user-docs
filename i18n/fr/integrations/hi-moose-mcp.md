@@ -1,5 +1,5 @@
 ---
-source_hash: 8a7e715b8fcedced82331d82d70418c6fa7e58115cae2cc36f1e6916dc35898f
+source_hash: 1c3ea01cdb1839a62f54440d1a1a57cc7a9c3b8dee74b90677174841371680a4
 ---
 # Hi, Moose MCP
 
@@ -25,6 +25,7 @@ Avec les outils actuels, une application connectée peut :
 - Rédiger une FAQ avec le balisage FAQPage pour un brouillon enregistré ou une page de votre site
 - Rédiger les points clés d'un brouillon enregistré ou d'une page de votre site
 - Relire un brouillon écrit n'importe où avant sa publication : jusqu'à cinq constats vérifiés, chacun avec le passage exact et la correction, dans une forme fixe qu'une personne peut lire ou qu'un agent peut appliquer
+- Vérifier le côté technique d'une page, en ligne ou sur un site de prévisualisation avant le lancement : si les robots des moteurs de recherche et des IA peuvent la récupérer, si elle peut être indexée et ce qui ne va pas dans son HTML, avec, sur demande, une comparaison avec la page qu'elle remplace
 - Lancer un audit AEO d'une page en ligne, d'un brouillon enregistré ou d'un texte collé, avec scores, problèmes et corrections proposées
 - Planifier les liens internes d'une page, d'un brouillon enregistré ou d'un texte collé : vers quelles pages explorées elle devrait pointer, avec le texte d'ancrage, et quelles pages devraient pointer vers elle
 - Répondre à « apparaissons-nous dans la recherche IA pour ce sujet ? » à partir des résultats de visibilité enregistrés : par moteur, si votre marque a été mentionnée ou citée lors de la dernière exécution et avant, avec un court extrait de la dernière réponse
@@ -49,7 +50,7 @@ https://mcp.himoose.com/mcp
 
 ### Modèle pour les tâches de rédaction
 
-Dans **Paramètres → Hi, Moose MCP**, le propriétaire du compte choisit aussi le **modèle pour les tâches de rédaction** : le modèle qui rédige les briefs, brouillons, FAQ, points clés, actualisations de contenu et audits AEO demandés par une application MCP. Les images à la une utilisent le modèle d'images. Par défaut, c'est Claude Sonnet 5.5. La liste correspond au sélecteur de modèles du chat, les modèles hors de votre forfait étant grisés ; si un modèle enregistré quitte votre forfait plus tard, les tâches de rédaction reviennent au modèle par défaut jusqu'à ce que vous en choisissiez un autre. Les membres de l'équipe voient quel modèle est utilisé mais ne peuvent pas le changer.
+Dans **Paramètres → Hi, Moose MCP**, le propriétaire du compte choisit aussi le **modèle pour les tâches de rédaction** : le modèle qui rédige les briefs, brouillons, FAQ, points clés, actualisations de contenu et audits AEO demandés par une application MCP. Les images à la une utilisent le modèle d'images. Par défaut, c'est Claude Sonnet 5.5. La liste correspond au sélecteur de modèles du chat, les modèles hors de votre forfait étant grisés ; si un modèle enregistré quitte votre forfait plus tard, les tâches de rédaction reviennent au modèle par défaut jusqu'à ce que vous en choisissiez un autre. Les membres de l'équipe voient quel modèle est utilisé mais ne peuvent pas le changer. Une vérification technique de page n'utilise ce modèle que pour une seule partie : la comparaison avec ce que l'ancienne page obtient dans la recherche Google et les réponses d'IA.
 
 ## Connecter dans Claude
 
@@ -152,9 +153,9 @@ Les skills ne sont disponibles que sur certaines offres ChatGPT ; OpenAI cite le
 2. Hi, Moose MCP la transmet à l'appareil hôte, qui exécute le travail avec l'exploration, le Brand Truth et la recherche du projet.
 3. Le résultat revient dans l'application et est enregistré dans votre Library.
 
-Un brief, un brouillon, une image, une FAQ ou une liste de points clés prend une à trois minutes, une relecture de brouillon une à deux, un audit AEO deux à quatre, et une actualisation de contenu trois à six. Une question de visibilité obtient sa réponse en quelques secondes, et la liste des opportunités en moins d'une minute. Si l'application dit que le travail est toujours en cours, demandez-lui de vérifier à nouveau ; elle récupère le résultat dès qu'il est prêt.
+Un brief, un brouillon, une image, une FAQ ou une liste de points clés prend une à trois minutes, une relecture de brouillon une à deux, une vérification technique de page une à trois, un audit AEO deux à quatre, et une actualisation de contenu trois à six. Une question de visibilité obtient sa réponse en quelques secondes, et la liste des opportunités en moins d'une minute. Si l'application dit que le travail est toujours en cours, demandez-lui de vérifier à nouveau ; elle récupère le résultat dès qu'il est prêt.
 
-Sur les forfaits gérés, les briefs, les brouillons, les FAQ, les points clés, les images à la une, les audits AEO et les relectures de brouillon s'exécutent dans le cloud de Hi, Moose quand le projet n'a pas d'appareil hôte ou que l'hôte n'est pas en ligne. Une exécution dans le cloud utilise le Brand Truth et la voix de marque enregistrés pour le projet. Elle ne peut pas lire l'exploration du site ni les règles de marque, qui restent sur l'appareil hôte. Pour tous les autres outils, et sur les forfaits BYOK, l'application reçoit un message indiquant que l'appareil hôte est éteint ou déconnecté.
+Sur les forfaits gérés, les briefs, les brouillons, les FAQ, les points clés, les images à la une, les audits AEO et les relectures de brouillon s'exécutent dans le cloud de Hi, Moose quand le projet n'a pas d'appareil hôte ou que l'hôte n'est pas en ligne. Une exécution dans le cloud utilise le Brand Truth et la voix de marque enregistrés pour le projet. Elle ne peut pas lire l'exploration du site ni les règles de marque, qui restent sur l'appareil hôte. Pour tous les autres outils, et sur les forfaits BYOK, l'application reçoit un message indiquant que l'appareil hôte est éteint ou déconnecté. Une vérification technique de page est la seule exception : elle s'exécute dans le cloud sur tous les forfaits, forfaits BYOK compris, avec une limite sur les exécutions dans le cloud pour chaque compte.
 
 Les tâches qui s'exécutent sur l'appareil hôte s'exécutent avec le compte qui y est connecté : la Library qu'elles lisent et écrivent est donc celle de ce compte. Le tableau **Tâches récentes des agents** dans les Paramètres montre ce qui a été demandé, par quelle application, et si c'est terminé.
 

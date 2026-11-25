@@ -34,6 +34,7 @@ A working Hi, Moose session should be able to answer:
 - **[Visibility](visibility/overview.md)** — Track how your brand shows up across Google AI Overviews, Google AI Mode, ChatGPT, Claude, Perplexity, Gemini, Grok, Bing Copilot, DeepSeek and Meta AI, and get notified when something meaningful changes.
 - **[Competitors & Share of Voice](visibility/competitors.md)** — See who's getting recommended instead of you, which of their pages win the citations, and which questions you're absent from.
 - **[AEO Audits](features/aeo-audits.md)** — Score a page's answer-engine readiness, see what's holding it back, and track whether changes actually move the score.
+- **[Technical Page Check](features/technical-page-check.md)** — Check whether search and AI crawlers can fetch and index one page, and list the problems in its HTML, for a live page or a preview page before launch.
 - **[Site Monitoring](site-monitoring/overview.md)** — Crawl your site, index it for semantic search, and get one digest per crawl when AEO-relevant things change.
 - **[Instant Brand Check](tools/instant-brand-check.md)** — Check a single query across five AI engines right now, without setting anything up.
 - **[Entity Graph](features/entity-graph.md)** — Map the people, products and topics your site establishes, and how they connect.

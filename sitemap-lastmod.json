@@ -2,1588 +2,1612 @@
   "version": 1,
   "pages": {
     "https://himoose.com/docs/": {
-      "hash": "8fb5d831707a3ac96555b0aab0735f694e6b380fecc86278e8dc115dc00d469d",
-      "lastmod": "2026-11-13"
+      "hash": "bfc20d0d0703be6012fce3cb25d273e9199204dc22ac6d713d58bc4e20d20a6c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/agency/white-label/": {
-      "hash": "660bb1fa21a87ff416b5c8cf8ce5757f28b28709fe96410bd068f8697b4301a8",
-      "lastmod": "2026-11-13"
+      "hash": "cf52756e8e3cd04512da2ae990a86e72729d67aaa063e41194e692be1e07d047",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/audio/analytics/": {
-      "hash": "c724d7f947d54d50a767e74f7df7c81748e05217646a1b85150589fd560e8205",
-      "lastmod": "2026-11-13"
+      "hash": "d7e8d37b20a8f1e68d1a9d7455fd9626d66f5ecb0508a1bdba941baad2bf0921",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/audio/overview/": {
-      "hash": "c0cffeafb993dd6da97f6687d18744db1243e3ab731db54f29d96459446b554e",
-      "lastmod": "2026-11-13"
+      "hash": "6b5110f076081715d7566ccf396060fec7eb15806ca37294acedfaaea91fe2e0",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/audio/player-and-embed/": {
-      "hash": "e77192018a7910e320570dcb5789d422e45c7c9d84bddf96cd2c983cfdec6f03",
-      "lastmod": "2026-11-13"
+      "hash": "c93b3e2797d1dce20e2c7d2310da7869fad18d34408e2bb85432c82c65ea8534",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/chat/chats-history/": {
-      "hash": "ffee962385d68d7419cf48fc4d5c71c35c932e2d645783ec7cc5dcee2a1d1fcc",
-      "lastmod": "2026-11-13"
+      "hash": "a51cd8e8f76a667cae3a5cba7c053dafea8ff93a41d7a6da9f1074bf81d0a809",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/chat/model-selection/": {
-      "hash": "96adc2dbb094d839326976191090df94106ffb4d7c043d2057b5417d26a9c5a1",
-      "lastmod": "2026-11-13"
+      "hash": "4a3b58b02168b0d4d3d2a1e22724a1499910a779e6e490bc3b7e42d66b365217",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/chat/overview/": {
-      "hash": "bd7b0ffff669d497b2b158dc11e2742b5d6a84e5154a6257229a6dc59b8a6334",
-      "lastmod": "2026-11-13"
+      "hash": "a89c91b10744a864364da508b85e3a0ccbc89286b6470396bfb32440e752de1a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/chat/tools-and-specialists/": {
-      "hash": "c29e7d3b8d15ed8a6785751277ab7ac02495863372d04cc7a505f2b347be3742",
-      "lastmod": "2026-11-13"
+      "hash": "d54f9eac990169328a046736783a76d72131168b99a900006b4b0c2a8c7c16dd",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/": {
-      "hash": "030390b3bfe6d96f7343e59795f6a18517b29f81b382e78e403e3e0421c6c28b",
-      "lastmod": "2026-11-13"
+      "hash": "30c054e1e8f17495e836408676be335b203ad769e9068546128866de8718bcd7",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/agency/white-label/": {
-      "hash": "47d3dfe45f6d04fd610958b357b4f7a6554a252ff9018ef26713723880e5b9b1",
-      "lastmod": "2026-11-13"
+      "hash": "28f6c7c598f449e85824b2a37e42c45e00c6f592d3f483a5d6867466f398e591",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/audio/analytics/": {
-      "hash": "92b3cbd1342bf27db02e610b2ff5aefb23356f7a140bd6a51ae4b847528de0b8",
-      "lastmod": "2026-11-13"
+      "hash": "90350bf7c6dc2eb08227298577885674831e30d329f34f2d6839b2124e2baf95",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/audio/overview/": {
-      "hash": "79f6ba4545caa382276d4789cba22a09dfa5c1ba8437528bdc46378f41b8bbd4",
-      "lastmod": "2026-11-13"
+      "hash": "4aaad48da40e06a65690e47118e9bb6951afa945e3d45f9794dd314f5c35fd2d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/audio/player-and-embed/": {
-      "hash": "b77da73c19210fcda546ceb48b4508d9fca401491a8e08f84d45f9bccea3a29b",
-      "lastmod": "2026-11-13"
+      "hash": "94378937b9679e94e1f2bac74bb59186585def609fedf4b00e07d96fea5d45da",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/chat/chats-history/": {
-      "hash": "e0ae0e61cdf3815a253bba3beead71376c5d7a91a86f9e26095652c6271974a7",
-      "lastmod": "2026-11-13"
+      "hash": "f17e8c4ea1e741f87831e06d431ef9e926c694917e74f07493b7500580bf8aeb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/chat/model-selection/": {
-      "hash": "08bc0de029e9b29ee8b8bf1ad0bd3083fb7111ca8cc2df63fceb24913e350765",
-      "lastmod": "2026-11-13"
+      "hash": "bc52cb67a963bb7057b3d95204355a59d85d4fbf6ecc1f6301146b2a1e476067",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/chat/overview/": {
-      "hash": "747ccd79c53aaf9f37aae6febba5d2ff423a4df9bcbe6ce9ef3bda6ccc7d32fd",
-      "lastmod": "2026-11-13"
+      "hash": "3f40c47ec0369ede307f6604af505ac2cfaa18278657edea82553fa665e63017",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/chat/tools-and-specialists/": {
-      "hash": "ba27ff62b078a137f0fe599521d9eb45979bb0eab8354dab071f54a471155f4e",
-      "lastmod": "2026-11-13"
+      "hash": "5b620d81df48bb1844beb85956a88d17dd9b6674a1292cff654d9f0613c68ae5",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/aeo-audits/": {
-      "hash": "2b6576ed62ac3e34329cbe6b641e2a5acfce043737bd75fb0b634481bcf92656",
-      "lastmod": "2026-11-13"
+      "hash": "068c2f54741b849b6f096c006117427f79e5e044dd34279305b71f44fa8fd475",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/blog-post-draft/": {
-      "hash": "eba7b0404860b9f2ecca1ed1ea62cd04f2a2e01f1349a17836cc747a6c1ee5e1",
-      "lastmod": "2026-11-13"
+      "hash": "9aa4bf7499de81dc9bd21755ab4b465715f9ad0c66fd7a244b283ae9664fb2cb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/content-briefs/": {
-      "hash": "bd248172f1ecb894ff80d270685e671e78fb36bb87fd3876708bb2530b7ae50a",
-      "lastmod": "2026-11-13"
+      "hash": "ffde6b40bdc206e1b439356f820270c5442860130286d62d80df710703be606d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/drafts-and-publishing/": {
-      "hash": "ac3d1b1ab479d23e7ddbbe5de4281539ec5eae3f0df56ad549d3e242e4135e1c",
-      "lastmod": "2026-11-13"
+      "hash": "4acb9d9f50f0bdbffca8c3b8494562e5f09907d7f621bf79e530cd58daef1d4c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/entity-graph/": {
-      "hash": "be008a02a475713efb20effe878af3002fa285e398634a65e9b97ef5e448108e",
-      "lastmod": "2026-11-13"
+      "hash": "2441b2dd6c621fe5dc81e9dcf15b1f73c829b1ef5ad12ab25172beede44dbc5d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/fan-out-queries/": {
-      "hash": "cd24a2841de48c53a03930a5a4ec0228a3cc10d1c832e63e82189fe23291ce51",
-      "lastmod": "2026-11-13"
+      "hash": "e810085768496dcce3b6816e6d1ffb251214e247f218a6b21daed151ab2b2d12",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/faq-generator/": {
-      "hash": "9a1a83151edd0419d54cb0e9ce289e38d21601778a9363bdd77479ea4ce7834a",
-      "lastmod": "2026-11-13"
+      "hash": "9f50fcaaaabc76f386c2bf5127f598a8eec5b6cd3d3f8bd67e3ece37e0382b5d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/glossary-post/": {
-      "hash": "4c49a2cde630f2e755905efe60e716d79b2ed7ee52e52a9a2bd55c4a06f08bb6",
-      "lastmod": "2026-11-13"
+      "hash": "b0b74e1fc5887a03b505c3ea8b585c8f158ca6170337aab1721b13afb55cf7d1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/grounding-queries/": {
-      "hash": "0e22ecc38eb15e2a1a0a22c9cc0154cca03f081a5189e7183432e2dee7f4c71a",
-      "lastmod": "2026-11-13"
+      "hash": "a445f538a720ed22e2404c2329f7d7b7c17232dd8d10dff9108f1301c01b331d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/key-points/": {
-      "hash": "8d0bb9280a7c9fe79dec6c8ec387d5dc3d62b016b67cbb70d823cacbc30bd568",
-      "lastmod": "2026-11-13"
+      "hash": "bf2e12d573e9749f13d3d81a8650905b4ebc04b4daf36ee49f3b941d8a62243c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/landing-page-content/": {
-      "hash": "108aa94233ed45a3ce9533385c84136be62f840083032f16dded81f9e41531c2",
-      "lastmod": "2026-11-13"
+      "hash": "4d962bb18876b562028779d002b7bfdc5039905beb219836a616268d23a8b480",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/features/product-page-content/": {
-      "hash": "02f7f58b7c4cbc1df07c468602c42785e34908b94e3be8c372e58045c5b5fd26",
-      "lastmod": "2026-11-13"
+      "hash": "4d3767b3e52b50fe9b49ae2dbffe986214526c5c64a6c466404a487c5d9da544",
+      "lastmod": "2026-11-25"
+    },
+    "https://himoose.com/docs/de/features/technical-page-check/": {
+      "hash": "edca4f015ebdc882f4da80812d205d28fb269d60abc47ea63297440a12e297ae",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/getting-started/account-modes/": {
-      "hash": "c301c82f98d5c8dafbb93e3011257507fd6a3454fb7e292c20e3e87098d03c81",
-      "lastmod": "2026-11-19"
+      "hash": "d1efa4d7a981afdddce5ce2405c2becb62498b72b3a43d8084d07d9d649bcb55",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/getting-started/context/about-you/": {
-      "hash": "48bf15b743c635f0c43f4100197b9dbff29f087bf1d7fe8c94dd309d7b678ff0",
-      "lastmod": "2026-11-13"
+      "hash": "7d3f4d1cd265a219314ae9f2b0752f95ddff3c4579f84d89d0de44b7639ceb84",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/getting-started/context/brand-documents/": {
-      "hash": "2bf6df4cbaa934c42abd08cf18c465c7acdcb6021165d62f87e7659901089a15",
-      "lastmod": "2026-11-13"
+      "hash": "fc5254c6710124e8c361f7d832914c8df1ec48d48bf943d611f6df484b0a993c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/getting-started/context/brand-truth-profile/": {
-      "hash": "585f656a5f69c0ed5ae0584dc147fc28913fb037e94de2a7137fde714c814225",
-      "lastmod": "2026-11-13"
+      "hash": "20a03f426e5bdab1a9d15bb875ec5c6f72783463b9be16d29ff74cef2a69100e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/getting-started/context/brand-voice/": {
-      "hash": "3c313745347ab8919384accf4eb04a2f1967ab08303284452909dc0f69aa9f8a",
-      "lastmod": "2026-11-13"
+      "hash": "bf3c8ef44e04b35e314ebed0d299b76497d70397c09ca909d2148d5e7ecf43c1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/getting-started/context/overview/": {
-      "hash": "0ca0866060fae5f1ceb512a12245bc4a30d2b322b3b40f0a6be1f6f44569b5c9",
-      "lastmod": "2026-11-13"
+      "hash": "b7ffdf84ce1e9a0818366e951299916b95f35922b2bd81ff3c69b712324cb529",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/getting-started/install-and-sign-in/": {
-      "hash": "4eb0214d6c2dcd788f7c47c0da2a4fb1989e14c6624d6629646697894623906e",
-      "lastmod": "2026-11-13"
+      "hash": "e9f7b534faecf8ae485d4f35becfa307450691e2420ebf52bb6d24ec82a5ba99",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/getting-started/projects/": {
-      "hash": "16454309e37930af3f1ffe8a274b68792b36fd237b52a57f6499890fc7866828",
-      "lastmod": "2026-11-13"
+      "hash": "ed98ed28c6b53ac467d2c1391eace0e0054aa4edf3e2ec8018d7069385a0b1d4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/getting-started/settings/": {
-      "hash": "b1be1c306ea79b679c37c0d83ce875fa3451fa17266d9753668692cd771cd432",
-      "lastmod": "2026-11-13"
+      "hash": "874e0fd535133b41caddf6961d1eaeea9199da2912743abc7fb0b3982b5f0239",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/getting-started/team-management/": {
-      "hash": "59bb5713d1133751394ccc628da11613d3f55cf412db4f05e1fe94569a0adc7f",
-      "lastmod": "2026-11-13"
+      "hash": "558924a2da2302bcc037baa4adbb2f41b0b3709e0eb026abdd8dea29b674e3c4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/inbox/notifications/": {
-      "hash": "1696c1d8a6813593ad8b39f7d75ca4df140756ade16253749ceba7322fd8e7e1",
-      "lastmod": "2026-11-13"
+      "hash": "e3a986c7d56e021e40b16e60b5cb9a4009f2a56332e4f48897f6dda7cc22013e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/inbox/overview/": {
-      "hash": "1ed33481bd5291ed089596b456fa7e0741bf539342de41ecbaa2d90ccdd64ff5",
-      "lastmod": "2026-11-13"
+      "hash": "ca728834293bdec24f32c4ea57e653b4ff1a779de922585d3c4ef849f4d0e70f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/developer-api/": {
-      "hash": "2bcdb76ae762e3eebdfef7dfc99ebd2c7aa9a56b480eea915351e7778c9ff6dd",
-      "lastmod": "2026-11-13"
+      "hash": "779dbe9a6166cca6b3c3200ede97db7ea2fb2ec4978ffd5a27abd24c464e1f3e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/developer-api/changelog/": {
-      "hash": "5e107f0864863ce7a6c46bbf42a48db0c122c43cd030905e3906ea633b1dcb55",
-      "lastmod": "2026-11-13"
+      "hash": "92d23423de1b4454a8ee514812dfb555d9d88731a4d9ae514b21dbbb9d5e2af1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/developer-api/errors-and-limits/": {
-      "hash": "80023567d6569d25c25823463fabe35cb34245df5fe2c95a6be102170368d7a7",
-      "lastmod": "2026-11-13"
+      "hash": "9f3aea952342051b01369c822c6730adab1c0f52aeb844cb59f2fd8c45ed8a10",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/developer-api/keys-and-auth/": {
-      "hash": "ab1089c716089a858b8101f104a0637a603ac4e44daf534e8bb1d9115ff513a8",
-      "lastmod": "2026-11-13"
+      "hash": "a628bd4125b370c367d6c4f1bc37e9b7580d8ec0d9d02b7bdbfbf8468b5eca15",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/developer-api/quickstart/": {
-      "hash": "c77499f55edaa2b5d464f276d5828c0a005ef00c54083985865d00e46ff5c539",
-      "lastmod": "2026-11-13"
+      "hash": "b543b5f0f79b0f8ec29e505cda7eb0cd98096a59de6550726aebdb11ea591355",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/developer-api/reading-data/": {
-      "hash": "6a73798d9a11d9c76f57aca38b6e4c1327903f4c7f58c42c10035d5d3d786b85",
-      "lastmod": "2026-11-13"
+      "hash": "32707d8e0d37e46c6ea308432cef0efb61b99f4170c0555fd8636a7e2ed4e0fe",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/developer-api/reference/": {
-      "hash": "c1aefcdd5bcc4e919e0e76048ed44a794f670a198ab73e82547f2835693328f6",
-      "lastmod": "2026-11-13"
+      "hash": "0c3fd33f1a481ee1f98245f5f68591b908edb84f8634184c3f973b2b5df19013",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/developer-api/tracking-and-runs/": {
-      "hash": "45c982a4e2e2d5bd889fe1c4cd4fc3822d878bcdb101102a8156c47191f55634",
-      "lastmod": "2026-11-13"
+      "hash": "0d2ac316f3529560ac9819a8af07d217c4743bcfc201be3fc86d10372ee7aea4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/developer-api/webhooks/": {
-      "hash": "fe3ccca623a4638f909c6550634a71332b90ff2c08e75d6c696976605035afd6",
-      "lastmod": "2026-11-13"
+      "hash": "177477ecc1992c98aa2a6559447911ea994889bd3b4d32d27467603546f513d7",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/google-search-console/": {
-      "hash": "716b681be9bdbdcfaa851ce9ebd988fcf391f9788a65b5eb31de1ce4b57d736b",
-      "lastmod": "2026-11-19"
+      "hash": "de43b18301c8126f485496c593044e18b257305baaf8762fb6edeedb3de414eb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/grav/": {
-      "hash": "fd4e6a8093e824f2208af75fc3c0463c3a9002e565baeedfc915be4764a6134b",
-      "lastmod": "2026-11-13"
+      "hash": "6b3f997a2a664eda86d364d841f881e8f48f4940828a2f3d23cb53600b2e5ec9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/hi-moose-mcp/": {
-      "hash": "1426461bd0830c4c6e39ef05f1092d7c8b2d745393df140cd928f4944ff020fd",
-      "lastmod": "2026-11-23"
+      "hash": "07886e296494cd061c98d2430b9999ad651ebc52dd1911e64c1483b9201df825",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/hi-moose-mcp/security/": {
-      "hash": "eb9d6bfd332df82c1a49f0dd71a43e58864e697aec5f8d9b38224a27ba39b7ad",
-      "lastmod": "2026-11-23"
+      "hash": "fd87f390e6eb7746f73db9f501a369fced89c6b530ae5acdf36b14ae8f840ecb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/hi-moose-mcp/tools/": {
-      "hash": "7e9a5eb85879781af17e76afe48a509bea4480db1a4d6e3b15cfb66003e81f44",
-      "lastmod": "2026-11-23"
+      "hash": "b632bcc1375d68941a27ca371425f8927add5fe4ed418f6ef8a7e874277e90b4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/hi-moose-mcp/troubleshooting/": {
-      "hash": "2f696d3eefe7080900a3d2b90ed5d44920c8ab9ca71c1a7787b161e84de95a67",
-      "lastmod": "2026-11-23"
+      "hash": "f3f2f7dceb2d74ef18e9955eaeeb504092e1bea4025931690054f68811c3e514",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/webflow/": {
-      "hash": "cb5cef614c6cfa2e3bd286840f48ee6aa405a2bcb74949bc0e03f1bc3e6397c7",
-      "lastmod": "2026-11-13"
+      "hash": "d10fb0ad7007097f28befdb86f7da242e00651c69cfdc34fc50d2b2750f6c838",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/integrations/wordpress/": {
-      "hash": "794fd291d77ff7e0be0f58ff73fa560c4adc272dd7c6358847e64a0f2d29d643",
-      "lastmod": "2026-11-13"
+      "hash": "b634e450a5ee6279e7d79a0464dd56df4bb91c744d6233df4d9d47c358b242ac",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/legacy/listen-to-this-article/": {
-      "hash": "5693044a82d6a27fef95232f8222cc642fbdc5bc0d9eb26c28c37b136b63f944",
-      "lastmod": "2026-11-13"
+      "hash": "9ae4940b52e5ed121d68b4d90f3763a9a7a6d06fb5a0d2493435a7326b868367",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/legacy/topical-authority/": {
-      "hash": "cb8cfdc56859f26a9341dcb17a93ed1ab268db01f9c7240fe4d0288e970a8af1",
-      "lastmod": "2026-11-13"
+      "hash": "b072dad6548331f5c9f79f98e3b125cce5e63a2f65f222bfd68d7f4748ff607b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/legacy/versus-pages/": {
-      "hash": "d536554323a4c1019f63c2ae259e4186b09f6527ed0f70aedb11243c2ce30071",
-      "lastmod": "2026-11-13"
+      "hash": "ecb1740a4a76d3db0585e177f644a24733e4feb537f07d3e97945c0772274d5c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/library/overview/": {
-      "hash": "bb691f231d12718cbf722f8efc948791bc5804d9e1d8a631d6150fcfba3360cc",
-      "lastmod": "2026-11-13"
+      "hash": "f79f623e35c4feb2424b8b4d99b9c02be4fc83707e9c3199080074ed3d4ba6c0",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/send-moose/overview/": {
-      "hash": "b73003e9486ce32525d672113e8c2784db4bb28b7d271ed5d8e497e456e7bf3f",
-      "lastmod": "2026-11-13"
+      "hash": "a1b62939b9cd9d6203adcb7b41c2d6dfd8c36fbbc55ac5521bb710fea6373cdf",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/site-monitoring/overview/": {
-      "hash": "25a476712c8e86a719cf22c66ec904b85f21fe3e323e28a76bf8ec8488b23b17",
-      "lastmod": "2026-11-13"
+      "hash": "793bd437329f3f3d0089a7d71e02f5ffdfb704f7dce8ff2bb08bc6d1246f1c55",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/tools/instant-brand-check/": {
-      "hash": "31471246aae55abdf333c69f6af265f885a07a885677bf0948fd67c37120d51f",
-      "lastmod": "2026-11-13"
+      "hash": "1cbe6b3ecabce343c0532345530e9f1223b1c4a039bb226d31c368d960c0bf8e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/tools/overview/": {
-      "hash": "53b6c9776cfbaebda61a93cc58554f7713170bad9df0992a98d0f4ed5ed319eb",
-      "lastmod": "2026-11-13"
+      "hash": "25a7714be9089c49ffb527823a9a02356a9e6a35265282c3fd8541a5cece7572",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/visibility/competitors/": {
-      "hash": "091c2bb1403cc9950edc83438a751ca319301fedac973f87e931d27ea0b5cf41",
-      "lastmod": "2026-11-13"
+      "hash": "a2e321f067191e8af7a14e5f6700c099b084207b88d8beac0f0fee15b440159a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/visibility/overview/": {
-      "hash": "2c07a9cde5b9783b1d01d018f9d82075f3bbceb691019ff97b116a81b12b212b",
-      "lastmod": "2026-11-13"
+      "hash": "96d3a1ed17d4b87ff28e1933ab46137df148e721f3096857241fe4481512f304",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/visibility/prompt-manager/": {
-      "hash": "ce6fd9f51b9afeb0bba02b79de02ec3fb3da8aa5bd4a45246f75dd4a190ce77b",
-      "lastmod": "2026-11-13"
+      "hash": "1f77efd1bd7ae64b5513c07d5b7fdb9971ffc1e00db13f1dbebddc70066952bf",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/visibility/second-turn-queries/": {
-      "hash": "8ffb574a4adaad847e4cf7f3c9237dcec64696e7f7322800313d0edce9085790",
-      "lastmod": "2026-11-13"
+      "hash": "658fbeb8a7539d916d75a1783041ff7e8c4d5383431321e5f59f1dca8b9b4a0b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/visibility/settings/": {
-      "hash": "ab92542f53e2e56b3a27f622d9620052cac9327ec3ad4d0bc60f635b697d6a2a",
-      "lastmod": "2026-11-13"
+      "hash": "44814265a8e1dcf59f1750113b848450a67b1bf2dc5f61df65c3eb10298fde92",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/workflows/create-new-content/": {
-      "hash": "d13d118087018f53f91e63439ca67b382e9a935c39e2c9e4c973642578e65f55",
-      "lastmod": "2026-11-13"
+      "hash": "88f6f3293348fc890523d6b4fa1a16ea00842215c37d23bcad99e6a7404baf7a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/workflows/overview/": {
-      "hash": "6a5f311a835ec0630d1f4940123e23ae84bb3853054815a86c46633f2375f821",
-      "lastmod": "2026-11-13"
+      "hash": "8cd0018eca191c4df84e25e573962811546fe2f293c38cf4d20867833391843c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/de/workflows/recover-lost-visibility/": {
-      "hash": "ddc6634537e84b224da5d4950250e71fbcb8296075f6f9e2a323471e295f0f88",
-      "lastmod": "2026-11-13"
+      "hash": "04430e31b07f33601550d34e4347ded501bb4f763c57255908b994f5902bdabc",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/": {
-      "hash": "6444d2bd115aa472d856e1d1161bf859d28f1cb22014912c4dd947eb3eedb98b",
-      "lastmod": "2026-11-13"
+      "hash": "8493b923ef05788b4bf1e1dc6fde7278a6e727544656412e7f12a7fb4dd21c51",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/agency/white-label/": {
-      "hash": "afa324a2a9e5f0dda707e15992c4e763042bf83146304499cf95bb9a54e5121e",
-      "lastmod": "2026-11-13"
+      "hash": "cc0503cc639d8a87f983c289ae2a3423bcb7b201c650c8258f20be5b34770699",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/audio/analytics/": {
-      "hash": "cf3d15c680c610df996b0dc345eb0700fe7b207282dee9d51bc683403a099cbe",
-      "lastmod": "2026-11-13"
+      "hash": "f6966fd7fe9b87f5a3c5c39f52d8fdab0b7e4c5593deb90eed094091a05fbe06",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/audio/overview/": {
-      "hash": "af03f6306da1d889fba42d05491fae63f9be9a9146c65a424ebac00def26ee51",
-      "lastmod": "2026-11-13"
+      "hash": "ddcc697a4ecab1a94175474b6b0d8070a2bb19e34a20e94e389efd43bdc27178",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/audio/player-and-embed/": {
-      "hash": "d99ad3f368159752fb0b0aaa848a63061738ffd049b5993f7650d1df871a4e49",
-      "lastmod": "2026-11-13"
+      "hash": "4a55c5c5452f0ab441c5db711d87a066532deb308fdb58bbf9fa82f1245d8c11",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/chat/chats-history/": {
-      "hash": "9bee26fb042e0cfc4c6abfb52bdecc59d4bbbcd5d87f32a3fc279d262f364ad0",
-      "lastmod": "2026-11-13"
+      "hash": "6af79a445f09e4eb5e1964c28f470dc2cd04d8a8713501826855bee190d08f8a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/chat/model-selection/": {
-      "hash": "c5ce43d529ddcc1dd7d7981a0b2beee982193cfecc279827c95dfe44b84107b9",
-      "lastmod": "2026-11-13"
+      "hash": "708554e1655219dc60ce5ecd3425fa798e5a5b2870888e8fa38c7742f8c4fb14",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/chat/overview/": {
-      "hash": "60247c37b055ba2e5eaa62668a6159f80fd0a651cc9bac71d99267d65cf1104e",
-      "lastmod": "2026-11-13"
+      "hash": "eccb94ee3a9ec21c7fa6419fca312db2f34bd87842e3dff597ba3fd66ef6dd6f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/chat/tools-and-specialists/": {
-      "hash": "f43eb7dd5d88890d84f9c29720d26048e0964a20a73ad49a969d8accb4f5f44f",
-      "lastmod": "2026-11-13"
+      "hash": "2eaf58c270bc28d46101b1a79ab37ae23382086792ab2c4f69f61557f8d9f03a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/aeo-audits/": {
-      "hash": "981193c68e412d76ce77b2d664d28e10b88a37df2f777f804412e61a2d3b8078",
-      "lastmod": "2026-11-13"
+      "hash": "c31aa9640f583fbe63d402984bec4882f865613cf37bf074436e2dc01cdeceda",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/blog-post-draft/": {
-      "hash": "3ba9abcba883d1dc38d955b9bf30e442e29f81b9a18b3c94e3acbb3b05d89978",
-      "lastmod": "2026-11-13"
+      "hash": "4331f2dda3500175ec1090ae817185f7dbc3de26d602dc39d44a65dfe9df6f83",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/content-briefs/": {
-      "hash": "f6deff629ef2d7fdfa7fc3908d2f14de7b4949a9544572a46b8b4f9fe8cbe0ca",
-      "lastmod": "2026-11-13"
+      "hash": "e26099d7047fa73ccaa00844796c6a9fba8435db0d5202e65dc4a8a4b51e58e2",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/drafts-and-publishing/": {
-      "hash": "b2d845ecc91aebe2ccd9de032bb37bd95281c862c76a5d3fc09cc808b7bf2242",
-      "lastmod": "2026-11-13"
+      "hash": "3baa7fa3e5c91cbfb77dddf64fd7724eae028e442c59c0931c4701a1f9a584f0",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/entity-graph/": {
-      "hash": "177364d017138fb0b047d8afe07672a183709cfd467eee9f160090fce9215577",
-      "lastmod": "2026-11-13"
+      "hash": "a244fa145ccd9db942de99ad2dd4752b0541db0c54e9e855643837c58ae10f5b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/fan-out-queries/": {
-      "hash": "401307d27b5d59a29839436ae92757ce7d61b693e208bdf45ddd8df7753c06b4",
-      "lastmod": "2026-11-13"
+      "hash": "e2bdf66b9c5e155fc9dfb497e0ef9cc60a47023258454c6fb8a166f7a33f2b52",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/faq-generator/": {
-      "hash": "7bb17c5cd3a83d6a420f5f5c93a1b2054157e433a93162d108581ac993868b63",
-      "lastmod": "2026-11-13"
+      "hash": "0565eeeb3fd8feea841715a2084a37a618f71b8316539ea3715300355b66c89b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/glossary-post/": {
-      "hash": "e1785ed1d3ee5816aed302c2f8f30fbb7e09056a48e4ba4296b90701077344b9",
-      "lastmod": "2026-11-13"
+      "hash": "93133ee2f270c632521c7338436c25160f3077e562ed9d044f901a054de9c863",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/grounding-queries/": {
-      "hash": "a7aa0e2b412f73708ba5331a2588b6f87cf15377044215f38fcf2b8c7bf4731f",
-      "lastmod": "2026-11-13"
+      "hash": "155be1b3502cbb08bb2770c3eb644d5fbca0b499bf3eb24dce15b844d7f1ac61",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/key-points/": {
-      "hash": "45c6e47713f67553a1b5e0feba46b3540141127b91dd50dccae3cfc3732915a2",
-      "lastmod": "2026-11-13"
+      "hash": "e04c2ce9fabecc16013efb353f185c5e0c99c506f454d91db1d9500094aa7c79",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/landing-page-content/": {
-      "hash": "e0f54d1659ab930119aa93faff1bca424b4186252cc8b2f5250c75bb1c97bf6c",
-      "lastmod": "2026-11-13"
+      "hash": "d748c833bf528202077bb1cdea933006c5de199041273a3ec6c48944306691ac",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/features/product-page-content/": {
-      "hash": "78555144cf897ebe820aa84177ee713cacb160d11a5fb18fda253f9a9fada7f9",
-      "lastmod": "2026-11-13"
+      "hash": "05961ddb4dcd25c01579b93b17f8959b31dbd0a5215d5c66836d48f03a21ad47",
+      "lastmod": "2026-11-25"
+    },
+    "https://himoose.com/docs/es/features/technical-page-check/": {
+      "hash": "4fb0a71de7dc2b2402e27355d337d21bb1770d9a00b71926e7e8a5d0b7764afc",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/getting-started/account-modes/": {
-      "hash": "d66616e7d2cc5320992ef691b67d4a5910ae54d0e83a30e20edec6479c863ce5",
-      "lastmod": "2026-11-19"
+      "hash": "ceaac498463620da73107bfd60cceb16cc30bfb77bb11963a6a95e38e14e45fb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/getting-started/context/about-you/": {
-      "hash": "d22b71d3e61ae20b2b0a9f6e22924972aefd322f85fb090028e1977ff1d9ff1e",
-      "lastmod": "2026-11-13"
+      "hash": "1c576da47bd99ae4ea9bd11c0d517d55e6a536f40ffe62940cb5a640c5fbb495",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/getting-started/context/brand-documents/": {
-      "hash": "502b0d0e8f739220c34161bc5549987d47041a7e073c27165449096b6cdb0ac8",
-      "lastmod": "2026-11-13"
+      "hash": "c436e2db3af708ed2a4c0d2521fe3903ca5da1e26d1a137ba3007e660d1164e8",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/getting-started/context/brand-truth-profile/": {
-      "hash": "79e3917c983390d7243da54639280dfed6abc09eac3ccf37dab2a716af9bd31f",
-      "lastmod": "2026-11-13"
+      "hash": "b293afc84c7973265713e177884c4d5be6b43e0f7c31c0435f3a222e7e2b04a1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/getting-started/context/brand-voice/": {
-      "hash": "4e39450d84cb6f39e95e55f54276bb28cb7d0b4f786b65a2135034b30a1684f2",
-      "lastmod": "2026-11-13"
+      "hash": "c11a448f28dab78e96b392d939c6d4955fe5310a0a15810990b99bdc1cbcc1c4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/getting-started/context/overview/": {
-      "hash": "d559e6b11fb4c30539238fcb6d5f2364aa9add21370efaafbd9015b166a11545",
-      "lastmod": "2026-11-13"
+      "hash": "2610c5ac8b0ebe56495667b309b8199f8b9c68168828fbd2cf2b3b6445a29c2f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/getting-started/install-and-sign-in/": {
-      "hash": "577eb476fbceef080c02f95bf894bd87e8c8e80108d70b99f4b74d62a15c8a7f",
-      "lastmod": "2026-11-13"
+      "hash": "2d1719689e7beda0909feaa75c6de3acea7d15e4f76f35b73a075b0e77373c92",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/getting-started/projects/": {
-      "hash": "4d0d4a9bd6dec3d46073d12d4cf171a4724aa2662b6fc1216c815fca43ba1e9a",
-      "lastmod": "2026-11-13"
+      "hash": "c724cda48204b48186e7450822e98be823ec6508a16cd6868f0c89eb430932fc",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/getting-started/settings/": {
-      "hash": "a6305a7264010dc2ededf2ca655fc0b78ec2146dc2dea970354bcf186cbf5cf5",
-      "lastmod": "2026-11-13"
+      "hash": "881e90322ad5c60506ebcc98d02eb8a292a82adf7d198d021d5a9847c9701ef7",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/getting-started/team-management/": {
-      "hash": "1c6dadb3d6df385cb7bcd3e8e77943e7d26020cfa9a527003aa20391949692f6",
-      "lastmod": "2026-11-13"
+      "hash": "ee3e392ef905e8c082e7e31028332471af413cb0ceda9530945fb56b5771893d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/inbox/notifications/": {
-      "hash": "90ec9c3727f0dd975ab816db70658816e3eef96bffe5096cad860d422e60c7d9",
-      "lastmod": "2026-11-13"
+      "hash": "6a4729f039e93668b1dd96176999151a3d00789eabacd90d310ccac1191e37cc",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/inbox/overview/": {
-      "hash": "d280d9b28eb4c31a198d1d70e0e31b5a99fd9533d49caa798baab35604d55b88",
-      "lastmod": "2026-11-13"
+      "hash": "6cf060037ed0dd1d5e5b318849ea9879015c7bd1128765063bfcea11c305a83c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/developer-api/": {
-      "hash": "d84cfd0af03b5c3e9eaeaad2c13fac2dc6504a81886f9b97d0bafdffd1d9af2b",
-      "lastmod": "2026-11-13"
+      "hash": "63a3e5ae59749a675279eab2a431f3c5e0227e6a8d5689d4299b56f8b6337770",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/developer-api/changelog/": {
-      "hash": "4b76f08b5b10d7e9be0938c57abc04e60ecf23ce6b6b8a572fcfd136b9dbc506",
-      "lastmod": "2026-11-13"
+      "hash": "93bf9d17faf27ac4d44a254cc7935f42de11f6a71907c49960c1450d35a3bf37",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/developer-api/errors-and-limits/": {
-      "hash": "47886467cc89ef3dea5d5fce2ed2d9843cf0a55f09d7fd9a9322279661cb1f97",
-      "lastmod": "2026-11-13"
+      "hash": "b3102cefd90cb5fddfbde86bf33682c54b1cc94e0aa4bedf3dca480995a1f2fd",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/developer-api/keys-and-auth/": {
-      "hash": "9af42254f3722f8711c41ffeb0d352c5978b555a68f9d82074f01e0bb3251339",
-      "lastmod": "2026-11-13"
+      "hash": "ff3979ad68f8d174214c57fca7fcef3d32239a5c8d69cf099640b1ef4bc6018f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/developer-api/quickstart/": {
-      "hash": "7454dabb035bd08df429eb9e373fe86b5675c6faa2da9bec6f65b6ca48ac7b98",
-      "lastmod": "2026-11-13"
+      "hash": "d755ee87cd855923bdaa65757282571cc95bfa45ea0cb3e772a31a32ca6d95b4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/developer-api/reading-data/": {
-      "hash": "fed3a0ba21b13ad342309aaa0cbbb173f4b7bbf6473a80660bbbfa6d88379bff",
-      "lastmod": "2026-11-13"
+      "hash": "2accbe1de15ba2378349e4f3b1de333d23ee68adfd30682120f4f32910c96ad1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/developer-api/reference/": {
-      "hash": "3d1811ddac0cd7548effdb2e53a3217038d1d6b6e7fa6d1c02b0e6d94dd8cbdf",
-      "lastmod": "2026-11-13"
+      "hash": "f75b47e100b88ad3eedf50c0dd9d975ed752512a4d400750cc9a14bd78caa8a8",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/developer-api/tracking-and-runs/": {
-      "hash": "fe78a3be42f46cbdf9c2816248f51020b7b1bd2be962a719c96c51af42e08836",
-      "lastmod": "2026-11-13"
+      "hash": "7684279d9dd5002b87dc4508e9bf1be0840be1180c741046e5132aeefb5dc521",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/developer-api/webhooks/": {
-      "hash": "26f54253198ab57e177434b2772ab735ecfdeaabc1655dfef9722df4f0a2d15a",
-      "lastmod": "2026-11-13"
+      "hash": "2376fa939c1e984b1c459020dfea41982fe6986bd1fd5036e5fe0bbf68728ca3",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/google-search-console/": {
-      "hash": "0ba76d74914646c1902fa9532e0ae65530883a3eebff3eb955c452d34c1848e8",
-      "lastmod": "2026-11-19"
+      "hash": "dad8eaad46bc4b2acc0577b07d523c5dadd7e30409e3d37b9f3f15a53b93b8eb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/grav/": {
-      "hash": "d4aec39478af41d1b66fe63f61bf131b0fd765e01572023335d6a9a8cbf60328",
-      "lastmod": "2026-11-13"
+      "hash": "c3e93ca42bb65523b81de0ebe69f54f6110187bf84047eea5cf000c30cd6d07d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/hi-moose-mcp/": {
-      "hash": "dd05b35f1c78f883a66d066714b2b6c1520aa4aff48d7b5dc32917eebab39390",
-      "lastmod": "2026-11-23"
+      "hash": "3988cdd997b77721d7a39e74ccc7253760cfe42141c42f1709736833c58e277e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/hi-moose-mcp/security/": {
-      "hash": "dba25242836640713e5cce2be17d85b5b8a8fce5f07fb4643a86f7e243d0ad2f",
-      "lastmod": "2026-11-23"
+      "hash": "70070f6c738523c9c0cdb0541abb08d9bb571b5240ebcb6bef7503481af39a11",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/hi-moose-mcp/tools/": {
-      "hash": "1246ea8d247862944d8455c5a59d57ad7f090754e227056dfda6a07c7fd0bb16",
-      "lastmod": "2026-11-23"
+      "hash": "44aa22e0be79f0549725dbc22c03eb1b71d6aefde4dbd5f925f989f5a494d6d2",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/hi-moose-mcp/troubleshooting/": {
-      "hash": "814d662b8fed7114a3e14228d1a57bc10bad391699685a194ecf4728872c7a79",
-      "lastmod": "2026-11-23"
+      "hash": "44782e2be9fc37948cecb77ecb14596e87e0946300e5eda67328ad8ee00a9225",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/webflow/": {
-      "hash": "2448721bfb7db9853bc9910c3f45a791e18c191570d5db10edd002899e5d26f3",
-      "lastmod": "2026-11-13"
+      "hash": "2273f04cb484d86225e63b3f224e7a362c4e26caec3dde22fb5d8b216e81a57f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/integrations/wordpress/": {
-      "hash": "8edec9b147d37f0bd1bfc85d32d79e8c41d02e0b7825a50127b19f0f96006c2e",
-      "lastmod": "2026-11-13"
+      "hash": "055400786c6806dd8978e2209b248317ba7678265f72f547dad01bb55fec65f9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/legacy/listen-to-this-article/": {
-      "hash": "fa0033cb505ac121026e3e55e5351165ee5f46029a3d325a8c5e03392623f7c2",
-      "lastmod": "2026-11-13"
+      "hash": "6654b49a921c7d819840598e26f25235b2f3e40aeb79c5361947eff5ac6ee44d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/legacy/topical-authority/": {
-      "hash": "f0baf47bac70145a6757ad0008feb712b3a7b8111cdb8580623c01ffc0c980c3",
-      "lastmod": "2026-11-13"
+      "hash": "8b6392cc0ff9e19e34f0c841fe82317d4a90255293350628106867471e2db0d5",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/legacy/versus-pages/": {
-      "hash": "ccaa85f4baf8e60abf6529524f5b841fb4285a52306f33608e4269f0a50d7f89",
-      "lastmod": "2026-11-13"
+      "hash": "7bdd087f53973015b3c7627aa462f85acaa8006c6cc782bc5a6c73735e8a9a38",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/library/overview/": {
-      "hash": "607ed267463c14aee35d6075efd0eab3e94a781a3ef733c300a70a6ea3f07b63",
-      "lastmod": "2026-11-13"
+      "hash": "12ba18773b4b3013cacd35f64d467ea705c209e5823a1a9b4de1ccbdf95ab39a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/send-moose/overview/": {
-      "hash": "e2985eccc4ae9820ed89d8911691846776d8e3d3452afdab4a0c5d8c352e3fb1",
-      "lastmod": "2026-11-13"
+      "hash": "495597b7a4745323962f746e384b9270b9f3b8769ceddfb514a8b81526f63ebc",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/site-monitoring/overview/": {
-      "hash": "d256973b71e119d3521fc481fe02c45fb1daf7c354de71aba754fb20c38bceff",
-      "lastmod": "2026-11-13"
+      "hash": "6f2256b5a1bfad45cc6d21a2f8f5a18b8cd08975633704b7904245324f9f5b5c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/tools/instant-brand-check/": {
-      "hash": "014f55bb12762c73a8bc809beac80aada63b4156ce20a91b2460509573c3a42c",
-      "lastmod": "2026-11-13"
+      "hash": "32cdeff56797e778c337bc8cb46e478e4f62d538cfad3d4a592fed12b5eca06f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/tools/overview/": {
-      "hash": "cea06964fb954b97e2c76c817d31097e4461be7409c82bcb73b244047c4ca375",
-      "lastmod": "2026-11-13"
+      "hash": "6470899878b195bc752a2fcd260ff7886776d6368f9b736c23408c0470f7e3e0",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/visibility/competitors/": {
-      "hash": "2482353bae3e52ca2821503ea9c06c385c959c89fb7f39a69f6f428c81330490",
-      "lastmod": "2026-11-13"
+      "hash": "797c0492c8635581a808a2162f6aacff98a482a87fd3920641f0bce2c96f0558",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/visibility/overview/": {
-      "hash": "52f73faa8cd6aa7705c5ec1650930709635c5e86f3db0bb4d64929516a0ed85c",
-      "lastmod": "2026-11-13"
+      "hash": "cea610e28ca99aa1075a673f61252022e8db2bd677abc86babd371e4cfe42424",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/visibility/prompt-manager/": {
-      "hash": "dd43390a855b9c2f91e2bfbf2cf4aa1c19b48956e6abe8365eaf904cf1cb5307",
-      "lastmod": "2026-11-13"
+      "hash": "8943af9cf498a3b0b758c694e0d027b574ed15ef325a9731bd42073a02cf057a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/visibility/second-turn-queries/": {
-      "hash": "8e45e4a36656a946396b85c83246f8217aa45a94c64c74c3a5a7a8727f774551",
-      "lastmod": "2026-11-13"
+      "hash": "b72de92adf35234d8bb9021511350bd6862a8726f6cd0f2950de7f4873967881",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/visibility/settings/": {
-      "hash": "be6a10ca34a70e222e15de6ada8b937288736b1ee5c207267f88f93445f97e66",
-      "lastmod": "2026-11-13"
+      "hash": "344329a6f41c4813c05777d04d5fd8cf8cbd212f83a8b4ccd7d4d7daae8033ce",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/workflows/create-new-content/": {
-      "hash": "c67ecb3a63f1c3f29f052ff6f148bce45b96c9f66773b20242ed0a4d5cebb919",
-      "lastmod": "2026-11-13"
+      "hash": "12ca40ad3afccc6b398050ccc42286ee29a3ffa87444bcd626f172090fc67e4d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/workflows/overview/": {
-      "hash": "498cf8c0d29ae1c0969a96c9130a17feb54b34bce6c569ba4d23c98192ada943",
-      "lastmod": "2026-11-13"
+      "hash": "894d447f3edca37ea3db2bb84809c3f670443c9c72d55967f136ffee3ddc232a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/es/workflows/recover-lost-visibility/": {
-      "hash": "c4134120dac61b9140cceec91c080d22676397ae86d5a8ac59e4a216ee20dae5",
-      "lastmod": "2026-11-13"
+      "hash": "92b7eb31305c83be248ec5300e2ea8891d3a8e462eb8c084023efb078d882bc9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/aeo-audits/": {
-      "hash": "1920102bb1f2785f0a677ca0a83d5f0979f1742c35205837ca333395730dc06b",
-      "lastmod": "2026-11-13"
+      "hash": "bccc0cea195c4c99d4d4b8d96f05a247b649018beb4acdd3cdec93791af35263",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/blog-post-draft/": {
-      "hash": "5c12367c8a2166f7b176e4f7b6464db5a8d3c524a0422fed57a9b822e9b4d16e",
-      "lastmod": "2026-11-13"
+      "hash": "0de4ce54c68ed50d92d75afbecdfcd26658c206db00be379deb1a6454175e92b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/content-briefs/": {
-      "hash": "ba6d25a228a288928daa23c5373731f7111b1508616b0a1023a582aa443800c5",
-      "lastmod": "2026-11-13"
+      "hash": "61302d1ac268cd1811c1e7c3607821bb5d71ddac1a4a1b53e937acc885de2cb0",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/drafts-and-publishing/": {
-      "hash": "efa4e93428c38bda63ac257d7a83a737bf2031ad66c7db6ba4770dd49cbc296f",
-      "lastmod": "2026-11-13"
+      "hash": "1e5dbe4be15c75ac42db41f8066b68790886661e7c5868082c97256c3b8f9f4e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/entity-graph/": {
-      "hash": "8245fecfb8dc1801bd977cd007895ce1531e657acd5f21d71cca93e6ae183500",
-      "lastmod": "2026-11-13"
+      "hash": "1e67daf4df1afc2bc6aa647f12d0fba41777a8a423df3c69cb59d1caf8de8798",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/fan-out-queries/": {
-      "hash": "d65f485ebfb1b39f95c4f400a6fe2c27cd9c76e9fe30d2472d69c837f27bd3f9",
-      "lastmod": "2026-11-13"
+      "hash": "c0f65ce6e5cfab201a10577c67b4dd24eccc1587d7029ef784dba951a2fbdfba",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/faq-generator/": {
-      "hash": "fec3d3269065fa2034d57126d995038be63b337e927a5019e2106d9a321e7a4a",
-      "lastmod": "2026-11-13"
+      "hash": "3d5a1e1518c796d1b0c67ed5f675f7fa510c4595476d65bc8d6f2fc1f329cd1a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/glossary-post/": {
-      "hash": "ffb7a4c71a09015dbc67a28aa48399574c7a411f5270588a9f7858d869384404",
-      "lastmod": "2026-11-13"
+      "hash": "899d8e970f79dea2c9fe098d790bf9bba3e587585fc75f3bfad885be91ce75b0",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/grounding-queries/": {
-      "hash": "6ee3b7e2351a344d05cae4e747d26139f25fd10382ab56c8f58c6e0d2babb6a2",
-      "lastmod": "2026-11-13"
+      "hash": "6e9f8acf7dd368ddc18c0c0acf332857542de634474387d11a284470bc70e96f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/key-points/": {
-      "hash": "d7096ef7edaad6fdf988aa017a2ba61c1aeb9751d049824635f24a9c875e291e",
-      "lastmod": "2026-11-13"
+      "hash": "f17213c5dcc8d2ac653fb5c573fd546291220c0e572dc71a14814703127f4424",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/landing-page-content/": {
-      "hash": "a0c81984f623556c30955a3c12e32bd42932d9f618d7db8154534d2fef8c3834",
-      "lastmod": "2026-11-13"
+      "hash": "8937e75efbe51fa915bfb8adda74c26041339403636fe996b200c48cd12f5e63",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/features/product-page-content/": {
-      "hash": "b2562dde732dfefc0c8baec7c0d5c3f55705dfae64bebd2fabf2555c158e6261",
-      "lastmod": "2026-11-13"
+      "hash": "010a1cb9fda24a15a4a6dc4837517342165d2e229589dbac8978d0a9996e9154",
+      "lastmod": "2026-11-25"
+    },
+    "https://himoose.com/docs/features/technical-page-check/": {
+      "hash": "f2ce42fab0b96d4bca5011c7094713e8d423b055418014e2d9bdd27b84ca0758",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/": {
-      "hash": "294676a7d207ddc62cece38918c572e3c916614c7c4aed57044a05f66a534ba4",
-      "lastmod": "2026-11-13"
+      "hash": "a1d5fb623c664303f7c0c0bd89311fa48081f630f6c24f1b67f9bd08c684ca11",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/agency/white-label/": {
-      "hash": "fd5c2df78d8c121dab27cff4e887f9d52e612d61002123f91fbc858e60083399",
-      "lastmod": "2026-11-13"
+      "hash": "f23aab0d0bdbb9a64bf66ffc42a322082844248e27dc62ce3366074b1f57dfe2",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/audio/analytics/": {
-      "hash": "24d271943ce9b9e744c55376b0abbebac06a220ea98d84a57af37476298129f2",
-      "lastmod": "2026-11-13"
+      "hash": "425b2802e96e2df2ee37d08207c0f0014331f763c5eabdb19867634a0defa177",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/audio/overview/": {
-      "hash": "d229bde553c3e50e15835017f7ee1dbb935b1716641e9f158b2f454b164808a4",
-      "lastmod": "2026-11-13"
+      "hash": "908fb08f849de648f763ce7573f5db0fffdf4b268f6bf83f343f99725b2ce638",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/audio/player-and-embed/": {
-      "hash": "ff8424a13f1397a86333c2caeb3f3fdc7e66e68b1739dc2ceaa914742800df16",
-      "lastmod": "2026-11-13"
+      "hash": "79655034ed41674f11eb8ec4dc739b0b1e32b6cc8fac6630e900f7f3ad1b6129",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/chat/chats-history/": {
-      "hash": "f44201cb76a485822356a14034f0b8405d659bde30e66c872fdf5b3b6be4a1a1",
-      "lastmod": "2026-11-13"
+      "hash": "6147dce4a703592a151319c65886d4cf7ce4999f9c9cf5cf85ff596fb0d1bf33",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/chat/model-selection/": {
-      "hash": "a1047d0596158fed35f2c4e6196ca11c54bcf5136695a8d2f5b85a2f2b535ca2",
-      "lastmod": "2026-11-13"
+      "hash": "bec8fe57f4cca13ccfffa97bbf4dafd50a165f34af8fd2ce84ffd355fb858696",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/chat/overview/": {
-      "hash": "6291b3d0886ae4a3057147c9dbdf7bd6b25f32061bcadbe192bb93cfe3d8e05f",
-      "lastmod": "2026-11-13"
+      "hash": "4a81fec07a1e7909f0051f9b72b2f900e3e31dd5a7cc8483e26b446d03f580be",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/chat/tools-and-specialists/": {
-      "hash": "52e798df3874a247892964d938d9ac82487207307fd0ea3f467d5e232ff03f7f",
-      "lastmod": "2026-11-13"
+      "hash": "9916d644f87f4b22fa56299ce002a03b5fcb1165483e7183e1d9a4319d699cae",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/aeo-audits/": {
-      "hash": "da703cc821e1ea68b29225bfa2e43d089db6456b489af3b198e8f32ebe39d06d",
-      "lastmod": "2026-11-13"
+      "hash": "3c64d1d4f087f5b518c207b8a014b68bab376dff47555735320237581fd55b7d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/blog-post-draft/": {
-      "hash": "4aa5804722cfa64bad5dbe0e5e4f90ca99ec87712d64c6a4877effefb0b69f15",
-      "lastmod": "2026-11-13"
+      "hash": "8a0ad7f8cba6316b9235ec6f839956a110abbb99ca4d5acf51f36ad8f2d4ef08",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/content-briefs/": {
-      "hash": "93e7572c8f8c514384a29a8f0aedeb3ba77efb0e5b573ef7e3555ccd36081606",
-      "lastmod": "2026-11-13"
+      "hash": "0fa1051263ae57b1a2986cec3850d1681832909d5e70f888f89e9f4a0d3ef19b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/drafts-and-publishing/": {
-      "hash": "1e6ce0b9e036dabec548ee51fef0fcd3c42b1cc549e9ebef2ffbeb9c9e590c5d",
-      "lastmod": "2026-11-13"
+      "hash": "e4e08e195803a73bf449da408b1ce2bf583278b0c439787a251f33eb5bbedd4d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/entity-graph/": {
-      "hash": "574523b621f1ad74250e95de0198848ea84afdc5e24a163ab9dd784d37e722b5",
-      "lastmod": "2026-11-13"
+      "hash": "a1b404ba714c7c4b3360a2e3bbee2a46216fe2d37e024f7775395b259bf3395d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/fan-out-queries/": {
-      "hash": "2bf4ccd5c777afacf96a947b7d54e176a0d8051e8d9420b455b120319b568507",
-      "lastmod": "2026-11-13"
+      "hash": "6c556b05108c503eea8f8178860ed8e29912e88da23557ac1b0fb69dc93b1063",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/faq-generator/": {
-      "hash": "d41d7432e335f4aa0eb857b816a580633101149a5a89742d24aa83df035060c0",
-      "lastmod": "2026-11-13"
+      "hash": "c89d0dfa07ead86ba386cc8841e35da38121d2dc1fe93abfd80e98fce79da35d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/glossary-post/": {
-      "hash": "3a6da34627faa799b2a032aea3105111e19c889d15cf24a2528162ad92b1d648",
-      "lastmod": "2026-11-13"
+      "hash": "735f969fee948e1d627a0f5fa117ce2bc8e86e297fe3de4c228a34a99b285903",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/grounding-queries/": {
-      "hash": "7e0c5e972c3ac2ddf92340afd3cfc620c71c865aa291941659c27310cebd7dfc",
-      "lastmod": "2026-11-13"
+      "hash": "954b29aaa234361bd0e02b5c5ff2e15a2e68b7e87efb6e066e36ce444bd8e647",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/key-points/": {
-      "hash": "3186fa39863334671f4d2382da9d3395ab52c5e2b1ea0568d698c8f82d31671b",
-      "lastmod": "2026-11-13"
+      "hash": "d3adac82e1351b7681cfea2d40f8b386d13f350bfe708f7830604c66857ca4e0",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/landing-page-content/": {
-      "hash": "053b5d14131c90c3ffc37d7d18bfdc569f5767f5a31de0da08c7ec9be578dabf",
-      "lastmod": "2026-11-13"
+      "hash": "0cd88f42bd0f1a5feb323429e09fcbed640c39deaad7c07509a8ae6d56f75bf8",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/features/product-page-content/": {
-      "hash": "16a76df850ff958d0c78c736279a1efb9adec796c001779c8b75c129b2ffaca5",
-      "lastmod": "2026-11-13"
+      "hash": "fae79f17a271d38ed33000b21393f57bd18e104618c1a357e8287f51d91127ab",
+      "lastmod": "2026-11-25"
+    },
+    "https://himoose.com/docs/fr/features/technical-page-check/": {
+      "hash": "9537658c5dc9891022d60b7fd4a5f45052ef7ac6240807e92accde9e39fa73af",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/getting-started/account-modes/": {
-      "hash": "2c9bc736a604204e2bdf5ba1a7942277e44a49120d284fe686584cba67ef9de8",
-      "lastmod": "2026-11-19"
+      "hash": "79e8f6f9155075c915bd0e2de4834ff46460bf73e52ecb1074ff99e7ac59a171",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/getting-started/context/about-you/": {
-      "hash": "4087f6c34252267c2153a7957a18a9e4e9904dd26f89f3e0a08adb2342eb85c1",
-      "lastmod": "2026-11-13"
+      "hash": "8904ac574545a92fd3d3cab3fb517147ab4271d62367ab328939f58192d2c2c7",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/getting-started/context/brand-documents/": {
-      "hash": "0f5de959cf884a2e19d98db8a4f3141a6d686ed34dbc868bae1941e546a88359",
-      "lastmod": "2026-11-13"
+      "hash": "8850fb4b6787415f72db3cc624a44e23ccd113dfd33b8947460947ace50f286d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/getting-started/context/brand-truth-profile/": {
-      "hash": "6425502896a5e4c5333fd712d23dc8b90e113dc59e297a93b91f191f4de19016",
-      "lastmod": "2026-11-13"
+      "hash": "5f0d45c840f8461b985881c64e3e6011fae01f051ac3b6527fdcf761c1f3fde5",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/getting-started/context/brand-voice/": {
-      "hash": "77300fba2131a78d68f589e59e1af7188f455ca77d5c13b07e6ba7e8f09b6a4c",
-      "lastmod": "2026-11-13"
+      "hash": "af760e2923d427b8c7227a97d51633f2da1fd3a74fb4b03a2ffcc46e5fa53d16",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/getting-started/context/overview/": {
-      "hash": "5699bc0f8845400267f37f9f69ba86fdfe2082e96a9389ee3f636fd665a58dd1",
-      "lastmod": "2026-11-13"
+      "hash": "8768324e05ce8f69e9eb5f3ab34b6a725389c3d40a627fcd94090f7b3f7536d1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/getting-started/install-and-sign-in/": {
-      "hash": "f0aa8e56d6a9a417386e9e9a5297f87abbd14eb69be42b2db0fdf0ad2aaee243",
-      "lastmod": "2026-11-13"
+      "hash": "583ce308ac8f85849e9ac39d9b0da9279632a8a9da46b2d4ab0edd0f4b88dc2c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/getting-started/projects/": {
-      "hash": "db242c431249afc42fa37f3a1fa9d6bcb4e85b92beb3f0410a40355e4169fd6a",
-      "lastmod": "2026-11-13"
+      "hash": "1f10f5aba56c5334e641167c0d591228c63d38e3c097c9c5734eee42e487a325",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/getting-started/settings/": {
-      "hash": "3551628e6fc058a3b272c97f2b1ed73dc0c5aa6cc2f327e160b172b6a57c485b",
-      "lastmod": "2026-11-13"
+      "hash": "a680b50408f07f7cebd02ee4e82ac680a7b4d086aac02f3840b8ca7c10924fe7",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/getting-started/team-management/": {
-      "hash": "d6664998221be3bbce16479768d14c1bc6a73da04d444c09f3a2c5a0cc6b60f8",
-      "lastmod": "2026-11-13"
+      "hash": "71baba819fe5a7ac4ebf83638e18464e532f5bff77f48eec6c1163dd46bbdbee",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/inbox/notifications/": {
-      "hash": "e61f9760bb40c335c982d3a497a5530a6287021617095307943180757619bed0",
-      "lastmod": "2026-11-13"
+      "hash": "dc605e3757212417bc869e8ad24d850732e62911c437a43865f2fdb0e4f0d701",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/inbox/overview/": {
-      "hash": "4f9565b27d2ce941aa2e23894fafc6a28009f5bfb83b6b20e2b18dbd3abac6dc",
-      "lastmod": "2026-11-13"
+      "hash": "0a74a4e0a6c0046deaf954bf53bcb611c5ed7a8e367b3affa867bf6938872fd9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/developer-api/": {
-      "hash": "ab3f8313f4d62510dd38efcc5cef023615abe0bd5e649a7ff3513bc239048b73",
-      "lastmod": "2026-11-13"
+      "hash": "e0b9bf81786f98fe16849b31fcf452a81b5543c1faad86570cf3406a0af14d63",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/developer-api/changelog/": {
-      "hash": "f1dc368143104183809691b827b166cc319acc09de1151691110c492abc1bd20",
-      "lastmod": "2026-11-13"
+      "hash": "eb67ff71da77fbe4ceff5cfb865bab04e3cfc271ad14ee267dbff641bdc57c3a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/developer-api/errors-and-limits/": {
-      "hash": "073a1f96ee21af9f21d9a8b48903ea24acf882a3cc7fa85a0983617a049f50dc",
-      "lastmod": "2026-11-13"
+      "hash": "3dffa9f635c69c7ebc097c60768d33b753881955191cd751c518e40e4c8fc31a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/developer-api/keys-and-auth/": {
-      "hash": "1a30092c7402d24c8d3e4d610537117ffbbff1fbe2cdb35e1423a88e2232eef1",
-      "lastmod": "2026-11-13"
+      "hash": "e06df53fa11dd4d818947af17b61fcbc5c4f837b82635d029da06be6bf74aad4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/developer-api/quickstart/": {
-      "hash": "953b742b356369b1af8c6cdf017628e4e7576969101fad6bef6fd77a628b0d20",
-      "lastmod": "2026-11-13"
+      "hash": "3f572d419a3f8b672d49ff91a608faaf54cfe627b34c4b3fb2260635ad644209",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/developer-api/reading-data/": {
-      "hash": "9896d37dcccc8afc53acb145d76dc2a14730c0c62be4cbb505ac872499829504",
-      "lastmod": "2026-11-13"
+      "hash": "a4e1df7314500041fbfd04691ee21a5e88eb9df6debda388e8131aa50c1e7f6e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/developer-api/reference/": {
-      "hash": "7875da237c35bf7db191e0e3bddbaf648742f02e51156e5371b39e01639c9283",
-      "lastmod": "2026-11-13"
+      "hash": "6cbbf815cc1690aa9597065cd9d9db0c9d493240aeb3a6e950a4de4ea549c7aa",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/developer-api/tracking-and-runs/": {
-      "hash": "3f3b1d2018ab31a3296219699a9b9ae1bcd8254aab9ee30ce8359c908a301bf2",
-      "lastmod": "2026-11-13"
+      "hash": "21a3f04651de4ecdcca968ff7190c1f4090eb608b594dd782be1b45570a75177",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/developer-api/webhooks/": {
-      "hash": "9256d111075463cf55f15f4d2907fc59a435cd2242a0f1179efe833ae019e67c",
-      "lastmod": "2026-11-13"
+      "hash": "1a456dfb91336463ce92dd44b14ef593cba58eafb156d4e4198236a612628599",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/google-search-console/": {
-      "hash": "8817d5b8b870d8158ba8da3e453a18f87185cc684581595e9b3f8ca377f058d8",
-      "lastmod": "2026-11-19"
+      "hash": "ec7d5d0019567dd3bf39eb8eb6d60abb82fc3e273b2e9d8d393ffe97fc44eb24",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/grav/": {
-      "hash": "480bacee32433f12d72d66188eaf609d584af8754136762d9aabaa43427cf1f4",
-      "lastmod": "2026-11-13"
+      "hash": "b1d517efa85b4030339a3594bc5cb0cc316a9bd63d8ef72727014a9e628886ad",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/hi-moose-mcp/": {
-      "hash": "91ca598c6d17db841a19372165b047b0eedf51892db4e55066f8db5313ffc3f8",
-      "lastmod": "2026-11-23"
+      "hash": "6b526f9ff59bfe5077fcd21bf3b514163f4f4b7ce448997038d677101e55db1e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/hi-moose-mcp/security/": {
-      "hash": "b686eb8c848a0735b7c20b0f0d430f8824ab4cd905ce796033fe5e3873775cb0",
-      "lastmod": "2026-11-23"
+      "hash": "7c27f49c69a88424f7464b7aad6325cd3fdf1eb5ad39b96c71b2b1a08702d02c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/hi-moose-mcp/tools/": {
-      "hash": "d0c7292f5207a75a16e3728b8235ac6bad27f052c414ff64459dcb9189bff8f1",
-      "lastmod": "2026-11-23"
+      "hash": "1d59ede1ec2a6123926e55a656956b3321f972e9d0f0c67770b84e3c47617673",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/hi-moose-mcp/troubleshooting/": {
-      "hash": "a8430c462ed6101a714ba288a187848124c1ffc9adb59588ef6609afc5925477",
-      "lastmod": "2026-11-23"
+      "hash": "a7852849e3adeefd69d95a6918c8a81c3d12cd52617063f1c27ca6957efc0231",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/webflow/": {
-      "hash": "3cb6445adb727500616cf34c8917baa18dadc0baf673a5463889f2d2dfb36dc4",
-      "lastmod": "2026-11-13"
+      "hash": "c9165966625c76b3ebcdbc1d065e92156027b386252fccb7facd9340831ab156",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/integrations/wordpress/": {
-      "hash": "f2bf1f725182edd9540f95f5f93b779363b349a1183b51e17a52042bf5e58981",
-      "lastmod": "2026-11-13"
+      "hash": "7c8d8eba3243ba30beb4b15c5ddf89057e1e211c117299bc92160393ab23c532",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/legacy/listen-to-this-article/": {
-      "hash": "c3989cdb126bfa4e9d6e77b5828654c4fbe3ec680d1a03504048334bf6fe319c",
-      "lastmod": "2026-11-13"
+      "hash": "4ba376160ec0951c7ba8d82a12ce44e4715bafb0f20197381aeb24c1907084d9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/legacy/topical-authority/": {
-      "hash": "9d6d48677e13013077688028ef820d2d6697dcd36a14c0f3c7fcf178a6271a42",
-      "lastmod": "2026-11-13"
+      "hash": "d494936cc32e1106cbab2286e419cfa750df20528aed520a89d41fc1b40d78fd",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/legacy/versus-pages/": {
-      "hash": "8a4298ccb09b43711669794ea8522065bb6bb98895198683bcccbb5551c5cca7",
-      "lastmod": "2026-11-13"
+      "hash": "a226ace97b9fed70e6ca2fffab5aada9b1f690cb2b1ccfbb9c5a0ae0cfde07cc",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/library/overview/": {
-      "hash": "39248a456f4f4c533e96ee6ae8c9140e4db55bbc97dfc929effff9d7b6d88c23",
-      "lastmod": "2026-11-13"
+      "hash": "c4edf27c98a3880f6957afab456b77bddc2c8cea14450af17a00b30fa3f402cb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/send-moose/overview/": {
-      "hash": "3c5aec23240bdeb73e44475882730753fe6859d2eb10de7ac4edff7907330475",
-      "lastmod": "2026-11-13"
+      "hash": "49b167e1eac3e567d73683ac902af21e62ec7418d2121a0e498074b9954679d0",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/site-monitoring/overview/": {
-      "hash": "b6072ad4fe0b57b52fcfa3231ae4638d7845ec656f4e745104cd701f06d76815",
-      "lastmod": "2026-11-13"
+      "hash": "effde26291790fa61a35d1235dacf633ad054a74ff6f19a3e162ed166314630d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/tools/instant-brand-check/": {
-      "hash": "e1f64ad0d8fc2449cf7c0758746d9bd9f3a505677d17c0d0152f8cb0dacfaa42",
-      "lastmod": "2026-11-13"
+      "hash": "169903ba725f1c022943f39d5be47c635616aa908c02903e2f3858b019228005",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/tools/overview/": {
-      "hash": "8c349a890782fb8d51766fb2cc372fb7b4332a0f3882157b14a3b9361f021963",
-      "lastmod": "2026-11-13"
+      "hash": "b540b04451c80d21febc627cb8b2c6271c7865bf151f6c44f62fbb01a470c659",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/visibility/competitors/": {
-      "hash": "249f8d5187e8fc445dd21cad1a5c51628661a10f098eaaf7cb9f1fed1661c40a",
-      "lastmod": "2026-11-13"
+      "hash": "9854dbb99d55a7d14d374a200acdf045af7f7038eec59137698a912ec552d939",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/visibility/overview/": {
-      "hash": "c256fed7b4f725e52f6a20385fdf8c5a5ac1223acdac4b3756a58281228eef5e",
-      "lastmod": "2026-11-13"
+      "hash": "52fb12a6221d54dd53b4052311dd50ab85d79d8d35edbf41dce570fee789750f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/visibility/prompt-manager/": {
-      "hash": "40c7cda7a8393018ac03b19183e468f73bc93665c780b0ca475d7bb532a80ff8",
-      "lastmod": "2026-11-13"
+      "hash": "9077e49f387919b9306ef2c33d3b615245c75cfec68fd0d1ef336af9c7e742ba",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/visibility/second-turn-queries/": {
-      "hash": "4a6f4a332ebc53709231867eb0a0b64711d3634d9b12096050beaea347568926",
-      "lastmod": "2026-11-13"
+      "hash": "dd5391163c4dd0607ce88bd286b6e0733a8173300603ce249e36531bad098510",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/visibility/settings/": {
-      "hash": "e82c8d7b3a04565752df2711edb2e2742817c33cd1fbb4b46a5d3beb55fa22e6",
-      "lastmod": "2026-11-13"
+      "hash": "136016e824bd76e831d16b6bb4784308f8ad63b85fb1ae16da2628044be4951e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/workflows/create-new-content/": {
-      "hash": "3941783dd70bfe3b22fc59651553a0444ae735e2dc426a0b995a90d33229152b",
-      "lastmod": "2026-11-13"
+      "hash": "d49ceeed76260c832dc61eec157cba01cd400a17e67a9c2aaffce721ae373bcf",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/workflows/overview/": {
-      "hash": "fb140a6c1ab7616336511fcc5bb0230e6dadf165d2f40b09241aa0c3167fe024",
-      "lastmod": "2026-11-13"
+      "hash": "30f136c346f4e4732d8edb005d23b2bad491a146a681089c2c8f7158a8249101",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/fr/workflows/recover-lost-visibility/": {
-      "hash": "d3581783948bdeda32f955323a6041150b6678c63560308307ce6a87d97a3cc7",
-      "lastmod": "2026-11-13"
+      "hash": "b37b04fff472ab70727205d9ee9d3e471013202dc4df9783e90bf198bd4310cf",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/getting-started/account-modes/": {
-      "hash": "a7c1c1ef3550cb63f6792e8fda2b62d89265c754dbfab61c648715dc2343da04",
-      "lastmod": "2026-11-19"
+      "hash": "f38790b974dbc03a76fdf694759b702524395666213a0f75c12c7c3e73d1e1f9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/getting-started/context/about-you/": {
-      "hash": "428a451e78367ec908905d9a0787eeb16b72eff1265073aac7328e585b814bd3",
-      "lastmod": "2026-11-13"
+      "hash": "7339ee6e1f8ad6d9bad1033c3d5633d4b8ca10e025140d1caee43936a37d4b57",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/getting-started/context/brand-documents/": {
-      "hash": "44994051344465dc94802cf0cd39dd7bf5fb9a06c476e7d72345f8b3238c9fa8",
-      "lastmod": "2026-11-13"
+      "hash": "d1e0ed70b690f3034adcd541ef8891f8d7dfe46b897abd4e1da1349246663db8",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/getting-started/context/brand-truth-profile/": {
-      "hash": "88b8ce147ff8d0a86f3bd9bdc1c5925c816c64580f51593ce4e18b3385f585f7",
-      "lastmod": "2026-11-13"
+      "hash": "af9b972e6eb40a68d2f7cc815c973625407b88a7b59ee73730ea822c4e4383ee",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/getting-started/context/brand-voice/": {
-      "hash": "20c67b572e3fc735f251783f2371a4eb41d9542c98ccabeeedd7310988aff9bb",
-      "lastmod": "2026-11-13"
+      "hash": "eaa6b485bacd593958cd4e073e402c1a11c54c6ed5a0dc1e1ccf474869a13d6b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/getting-started/context/overview/": {
-      "hash": "861c3e08035eaac76ef0eb5a27f277e5780c81002d142e93fbc9e46be7d84276",
-      "lastmod": "2026-11-13"
+      "hash": "1211f0d0840173e1b4f2fe18867f5e68c4a57d5f5365bd9f87c58a5986a5c9b1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/getting-started/install-and-sign-in/": {
-      "hash": "a8d79a94e685a096264d23539d481e5d88856186c96519a8f9c7c1c340cd8521",
-      "lastmod": "2026-11-13"
+      "hash": "75b7e1e78ef47c2ebc79c365b6f8b1ee3d76fca4f4c841fe0e76bbf03f69192e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/getting-started/projects/": {
-      "hash": "f7ded9e4e55aaab772399fab53eec5ba69de6f14ad37d81ab4423e0d5f61ca18",
-      "lastmod": "2026-11-13"
+      "hash": "4708c9ea6e95d9521b5f5f686bc9670b9a376e667048e05f033be95e897a098e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/getting-started/settings/": {
-      "hash": "bf976dffc3c897a52d29a29d65e2216e6980dacb77a0157143a75f7592d1bb89",
-      "lastmod": "2026-11-13"
+      "hash": "ab0d7831e621ac4b97c7b78c461c41c68f3790d650927eb07ba6f2b8d8f5cd7a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/getting-started/team-management/": {
-      "hash": "e3842c387e4e3f5fcecb92fa837267b6b2821ce1c5174f3d93e10d6e5e26d1ca",
-      "lastmod": "2026-11-13"
+      "hash": "48befd1784a130475045f43f9f04c840a79a3f279a7fb4645d943ee457539728",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/inbox/notifications/": {
-      "hash": "c6b497cc87951e10f9a6d712d18634a372c8b87f2083870885611a2f0dd078f8",
-      "lastmod": "2026-11-13"
+      "hash": "28ec85b93091c61dc6aa4b23f20da2960ffbb43a7189e8f58f507a6c24d45083",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/inbox/overview/": {
-      "hash": "df8f67f0a09b2acc3a238c12e5dda178f3d2a6be65c63778fcc836ce973a7a78",
-      "lastmod": "2026-11-13"
+      "hash": "ca5e3adcc86cbbd4666b0ceb7153bfa73a9584ce5709b347f92c1d604299a518",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/developer-api/": {
-      "hash": "f74494ba1c619d9b5010b8069c20f71d07daf859cbfbbcd1f46ec076c6daa29c",
-      "lastmod": "2026-11-13"
+      "hash": "f7a7b1d5ef266a832e214ac2a1528a59057ca8b1878b491ed04937eff083a9db",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/developer-api/changelog/": {
-      "hash": "faba64f68d4bbd0059fd1d0b05fd7c5dbe82b93654041d50cf7ed821923ac00c",
-      "lastmod": "2026-11-13"
+      "hash": "072ecab717f9a1798afda1ad1055aa35f00d5ea051a57ab560142b12cc7e2032",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/developer-api/errors-and-limits/": {
-      "hash": "ee1577f6e8b40390c7706219fb9e917a33884519eb0fcd49bda30dacaacbebc2",
-      "lastmod": "2026-11-13"
+      "hash": "fab27851c4e57d2b4cea178acc53fdefbb8c6cdee0e1a9b2bfaf33bb37eeb08e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/developer-api/keys-and-auth/": {
-      "hash": "fddd3b899c6ff07554116c1406a48e7f2dff81eaf6cc0a4aa3939aef5048b9a4",
-      "lastmod": "2026-11-13"
+      "hash": "a09f4101282bf64822a30940ff15a8340dfc43788311e164150350b6236b2a2e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/developer-api/quickstart/": {
-      "hash": "60793aba508adc13422dfc205ef6e2b2364039dccfb1c98735c64e92410b38b6",
-      "lastmod": "2026-11-13"
+      "hash": "b4c714a0d9a11203b001e6d6f9f6cad4ab9495c96a7c69aa622ac8fc6a48d99e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/developer-api/reading-data/": {
-      "hash": "0dcab8665855b8afec966a5fdaa2c16e437357a7806ab04e397dccead5da8668",
-      "lastmod": "2026-11-13"
+      "hash": "9fc38c370e1e913e5fb16a0ed6ef7683cb02a992d952416436cd19207914137f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/developer-api/reference/": {
-      "hash": "a52731e42bc96524d91f056cff141aeda0f9f5e39bc1f6bf4540adab10ba50de",
-      "lastmod": "2026-11-13"
+      "hash": "d85f1da73da89b2912333bb2dd7d7a1e9bac7b0c21c1b6c52ff952e520d64d35",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/developer-api/tracking-and-runs/": {
-      "hash": "ffea8328e973d85a3d8b5c4af4b8f6ec39ef2e128f092c9460f7d78bad8e82ae",
-      "lastmod": "2026-11-13"
+      "hash": "0c3f295e028d6ca8c4bf445d78fc8173ae41c1773ab6177c97114e105e0f6fb7",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/developer-api/webhooks/": {
-      "hash": "1d48ad60082aa1ed7786190b37c88939a77f34504263729cc1f1c824675dcc70",
-      "lastmod": "2026-11-13"
+      "hash": "3034182d78f021ae69f3401a760e7d27eea956eea651662b6f92645247a9664a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/google-search-console/": {
-      "hash": "9b7d07818909bfcb0d2e905aee8c690eb663a55aaf20bec2b2ed3dfd2c7e4c43",
-      "lastmod": "2026-11-19"
+      "hash": "5e5fb999f687ba9dd3ea1fbff35008dad4f2c47cd6bfe8a89868a7d9192df985",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/grav/": {
-      "hash": "8d80b77b4c5c5bc433369d3c8c86ff4afb5cfd384b327ed4dfea126d3e5b6f1c",
-      "lastmod": "2026-11-13"
+      "hash": "f507cfcc3a37aaf39278b7964dc3536d928a861ffa04083c95c044391decdbc0",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/hi-moose-mcp/": {
-      "hash": "1cd342da760bf02958321b0b0fc979e7cba83c7acdbb495b5a0242fc7e15e267",
-      "lastmod": "2026-11-23"
+      "hash": "652c8562d7f0c2d12c72f5eef6bc9e9cb7a21fcc6e1ab9b2271b9acf68920e6a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/hi-moose-mcp/security/": {
-      "hash": "a5a3e75305d1e1a7a9b5b568b14252827b2ce0093d7efeb854a2b6d0113715fa",
-      "lastmod": "2026-11-23"
+      "hash": "36ff08101d453b319973ef57ec2ed3b3e1aa033054b2963bd0e63be46eb0f376",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/hi-moose-mcp/tools/": {
-      "hash": "ead6099e39cb324e8356fe68879452830eb5bfa2e4c3f92b9bd5552cc921aa38",
-      "lastmod": "2026-11-23"
+      "hash": "4a20ef72d95fbf65801685cdfedd739745a751dc28d015b17abd096ead831277",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/hi-moose-mcp/troubleshooting/": {
-      "hash": "20bcd3600a7663706d560f661ffe95ca1df3c470155ebe7962e29f742b29b6c9",
-      "lastmod": "2026-11-23"
+      "hash": "6da543dcbc5c284c6e073e37ecb5ec5f38732fcd8a78b74a705c9803a953c502",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/webflow/": {
-      "hash": "6b6dbc83c3bc5adf4b8c9fae26bf5be6c09cd4f7d0406b6309eebcb6c9aa478a",
-      "lastmod": "2026-11-13"
+      "hash": "a55e4f034676dd2a1d5fc88114085d76696152b4e8ab95a22af8a8d6d5bef76a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/integrations/wordpress/": {
-      "hash": "fb331a0d9a6ddf02151957e3ef29bebe15c6b9b5f6f8e5c485927ed823fc0afa",
-      "lastmod": "2026-11-13"
+      "hash": "f136de210e391ce82e5a95f79f6ceb26f161fa827d80c634364b0f7afa4d6c5b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/": {
-      "hash": "2981a1b1906cf82e2f9a6e226df14b0b4e90a28baabf648e16a75ba5a9ad268f",
-      "lastmod": "2026-11-13"
+      "hash": "0d005992fd167d582e614787048d368633607049edffd6492db59199e63d2012",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/agency/white-label/": {
-      "hash": "590f366f92e640d517d488ea07533df11101d6b3def37f7b03263901c2e5e542",
-      "lastmod": "2026-11-13"
+      "hash": "ec4456ef54ba63931ecec4314f4e42fab3aaca48db0dce0610a8cc4137895848",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/audio/analytics/": {
-      "hash": "b7d76e52a88344e6cd6ae25ad9d342b5acb1b09713972eb54ce22693a862e129",
-      "lastmod": "2026-11-13"
+      "hash": "230355e6ab6b0ca7416397bf267bc25134b10a148bfa8762cdae6f907c70bed4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/audio/overview/": {
-      "hash": "cdda096870aec41da8feeb5c20ffbafc3626d1b76c2a30f3f29bd321e65b5e9e",
-      "lastmod": "2026-11-13"
+      "hash": "c31d27c6c3f34a38d0b037a3ce4873b372943ff467f412c674363baa046d8493",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/audio/player-and-embed/": {
-      "hash": "532898db5d08b4c9b3fd8da704ad16cddc6b33fdeab1cc1b8a3304014642522d",
-      "lastmod": "2026-11-13"
+      "hash": "cf97a4d8daf1bd15cf77ee6a54bb35014be010418e3ad54c6935eb8a3c936768",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/chat/chats-history/": {
-      "hash": "e83082b5e31a47cf7b72122365e1462d94e2ffaa9909cbf72b03a9bca6f078b7",
-      "lastmod": "2026-11-13"
+      "hash": "ff479372e7481ae1a5ca05cc1f51b0dd9a9bebd5b87d7cf84ccf824955676609",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/chat/model-selection/": {
-      "hash": "bd42d0134673a7d10286ef3787bcafd3d1c2e4415ea805b8f29ff496646298e9",
-      "lastmod": "2026-11-13"
+      "hash": "f9199e6f9ed23d83370d6d8a0ed6b339164ae2d8c1bc7752171ade4315989031",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/chat/overview/": {
-      "hash": "b4f6ee3eba744e6989fd98b1f60d30ceb457ef73ceda8c89bb682b16c187162f",
-      "lastmod": "2026-11-13"
+      "hash": "075fa6e1fa15f0909de746e5ffe6a3e13fb58471cd80e09acb9d6de33643b1dc",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/chat/tools-and-specialists/": {
-      "hash": "7e2ae486b4c37252044f411dcf36a931e4dabe65ca5328c4d325aadeaabb31b0",
-      "lastmod": "2026-11-13"
+      "hash": "9bcb138d6278cf7230214bcaf62fddf40b37a4e1d1be1718781af69c8b8414f1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/aeo-audits/": {
-      "hash": "1d7a7bf3596412b571ff48e8985bc55bcf1f887afa2590a64471aa35fd1d8fff",
-      "lastmod": "2026-11-13"
+      "hash": "529054d619fc1a966d783291a8da3d7a2c8d0024909a1a119ae371061a9aacd9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/blog-post-draft/": {
-      "hash": "882be1f56af071c450bc27130b6c5133f28418c7ececfb563dd65989a5484669",
-      "lastmod": "2026-11-13"
+      "hash": "dea97a1c4d215f906a473b7e6afd6af2a8775e144da3ee7697256664e3fde66f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/content-briefs/": {
-      "hash": "5e1298424b1b8669e1b97385ac891b17b0e10ba9e4fdebd8f6c6986d4ee9dff1",
-      "lastmod": "2026-11-13"
+      "hash": "326a276fff2c2b9f89842f88843ed39a6443c6d6f49a7c74dcdd987b8587bed8",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/drafts-and-publishing/": {
-      "hash": "ed82cc01940da9a2d274914a80c70ad3e72013f8ca21575314636b572c760a71",
-      "lastmod": "2026-11-13"
+      "hash": "2599d3fc70d7c12f06df6b76afbcc74c3600e75e3711ff2657d9bf819a660728",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/entity-graph/": {
-      "hash": "cff0ebd94964962762a8d1ca8875e01df770d1a01f3896dbba81d2cb422e7505",
-      "lastmod": "2026-11-13"
+      "hash": "2c3dc67b2d52ae092c4d4e31b0688dacf15f049c6671e82b24a7f8838c40ddd4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/fan-out-queries/": {
-      "hash": "1690aadbd044b8e8215c93dd1fe6dc5a7d69a80dd62a0c3698e864178e9aa7d2",
-      "lastmod": "2026-11-13"
+      "hash": "6642e5439f8288cfef0f31655f889da0aaf07090ae84d82edf316c0d76631c0c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/faq-generator/": {
-      "hash": "06deaa9784411989c6e06388e897150d6232d378539127f42ecd91bdcb5a599d",
-      "lastmod": "2026-11-13"
+      "hash": "7de742a23021a1342ae1337fe14539c4e98c3b0bea0e7d42a4dc557e6bddd5cd",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/glossary-post/": {
-      "hash": "c4638522cb4eb4e960480479ccb95d6bd3847d5a9d12827a9d2dbb2004c43ebf",
-      "lastmod": "2026-11-13"
+      "hash": "efd816b81a9978d573e5f1423b647f5c402b7c2355d5d395087e837260946acf",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/grounding-queries/": {
-      "hash": "d0fdc8185f7ad06ad0e0c2c545b4265f90a7db900cbd4df3a892973ccf41c01e",
-      "lastmod": "2026-11-13"
+      "hash": "96fbfd24ddca6efc56aa33332ca69144a7d12ab50045fe16eaf1c9c696d92bd6",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/key-points/": {
-      "hash": "a3a5b445c84384308c490abbe578f7e5096d9d053da49423b5448e7b8b9ffccd",
-      "lastmod": "2026-11-13"
+      "hash": "3fa761994417e820c33cd67467704e0debefd077ce50f8d58fe77df43893b90b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/landing-page-content/": {
-      "hash": "5071a48ff37d0aca423640660475f5e92dfe82f2d653b715d367e2c86e393bd1",
-      "lastmod": "2026-11-13"
+      "hash": "3741e4c25ae74df7dd590b009730a299f773d361e4856c0526f7fa849488865d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/features/product-page-content/": {
-      "hash": "15c44cf12c9e5117636c106756493e69081360505d44c3e407b94159d12020de",
-      "lastmod": "2026-11-13"
+      "hash": "01a2f8bb5a09cdb6e1816620c92f253bd5796fbbef8b5bc82c67becee7f0ef8f",
+      "lastmod": "2026-11-25"
+    },
+    "https://himoose.com/docs/it/features/technical-page-check/": {
+      "hash": "cfb49f46bff38a545d8104dc531e7272d1b5c04a4d33d8585d18d1782d25e40f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/getting-started/account-modes/": {
-      "hash": "da50ed89937240692334697b2031fd9eed19e6c6313273afbf105d5479898708",
-      "lastmod": "2026-11-19"
+      "hash": "a6d8f71da5cdff862a49db60cc671ac1cc3d868f3459944b20da7b0446cd1e23",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/getting-started/context/about-you/": {
-      "hash": "c4bb099fd43c1e10e4c98128eee9c6a3e5d2d16e0dd66e11fb5e6d47e3733b77",
-      "lastmod": "2026-11-13"
+      "hash": "5c714b6a2b2eaf3efd6d0a85e425821b6843f0f0aad081ac2b73b202fe7a5625",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/getting-started/context/brand-documents/": {
-      "hash": "67fc266ddec4142b8ccff063f269fe6571defa11c7b9220eb4e15b4b26833014",
-      "lastmod": "2026-11-13"
+      "hash": "e72b6a5e149d11b348e5d182f1b2334a4ba0cdbb6282f4eb20afe18d8a52537a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/getting-started/context/brand-truth-profile/": {
-      "hash": "8e8247545302bda87d8170217e61fe4f0372891e0a8ad1454928084c305562a3",
-      "lastmod": "2026-11-13"
+      "hash": "cb0141286f916315d654d98f3550300a2b19b3f75cf2c4fcf0ad0dce92cf2bfe",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/getting-started/context/brand-voice/": {
-      "hash": "2a58d45dbc0c68a150077e0bcc8ba85a82acf7e519edcf97014eebd9f0596fb2",
-      "lastmod": "2026-11-13"
+      "hash": "aa4e71d82cf8394b65423f9a8c15e6b3a7b70e1e498f64a653fba148a2014a71",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/getting-started/context/overview/": {
-      "hash": "cfd966cd6d8a7232433d985f0ad6e6bc5149fdb0a0ff6105b530992e39cb1e4c",
-      "lastmod": "2026-11-13"
+      "hash": "e5893c1b666e024d00f1b97667b049dc14bb9184e8bf779ea9949f98f3742ab7",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/getting-started/install-and-sign-in/": {
-      "hash": "6c3974c10ad6758a16930c4fa62eb43d41d4ece6f6d293b651c8ff4095b4aa40",
-      "lastmod": "2026-11-13"
+      "hash": "8e434fea1b467804377d7c15b72ba7456b6d2148d383af9842eb4d0aaa1abd12",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/getting-started/projects/": {
-      "hash": "a94787660d2846491720d264a43250fc947837ed5bae4c4fc3c83fa481c25840",
-      "lastmod": "2026-11-13"
+      "hash": "820f7363b9030dded843358615c1a41cba6514e2e268ab64973ee47222badd1c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/getting-started/settings/": {
-      "hash": "004ab430d3fd666e409f4f0378c8c7bbb0c61e02936104a86b3d59f632175661",
-      "lastmod": "2026-11-13"
+      "hash": "67621b99608db65fc8757630d8d626d54ab391caca15787562679448fb47e4fb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/getting-started/team-management/": {
-      "hash": "81cdfac1c4b75ebe695f2271829fb286f1d2c04a71df322a792a4c0f3333b45b",
-      "lastmod": "2026-11-13"
+      "hash": "f169fe729eb76b63b28e73e2cc2b0611f2560f04f747b038869c318e7aef62c5",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/inbox/notifications/": {
-      "hash": "b5e416b9d6db33c992364c0ea37a556bca371da9615cf8d9884b18323241b8d2",
-      "lastmod": "2026-11-13"
+      "hash": "d411ec25be4e3ada4a52719b731a61f9f7c278fb968538fe02e73e0edb788cf9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/inbox/overview/": {
-      "hash": "f5e35189736aa24d5745deab0a4b664fae239e3e0e169412a14e07abc841fa15",
-      "lastmod": "2026-11-13"
+      "hash": "114ffa551fb60cd0839382f2f64da0a1c1922644f71d67c7ae35bded38916c1f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/developer-api/": {
-      "hash": "fd22cf3f8c93bb07c2f852b920220b5dd2cc155eca0dbf5261b1510e4454087b",
-      "lastmod": "2026-11-13"
+      "hash": "3074f2d10da401e87ae69bbf07af805ef18c1d26d06fb30747ebfacd4def76e8",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/developer-api/changelog/": {
-      "hash": "7e06b9b6f454b6fe6834080d12a43e3129f327997c4813de85f4b2add29ef046",
-      "lastmod": "2026-11-13"
+      "hash": "f309776a54f93077e2b939d0c88035670e3c1e52748b1665ec32349812a7edfd",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/developer-api/errors-and-limits/": {
-      "hash": "8931b9e47cdd019f2de6c2cb4b75e62691a77fa55cbae0b9534073a91d883ba6",
-      "lastmod": "2026-11-13"
+      "hash": "c200c6f53dad189a75522b9729749953d90ab4e0c1db126e8c2058f78787e255",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/developer-api/keys-and-auth/": {
-      "hash": "06160f180cb8b510b92838b6ce284e7333efa8a51631c37dcb45f3ac046a0c5a",
-      "lastmod": "2026-11-13"
+      "hash": "19b154e9436c47341f9d2ac992c105bc8b0a8077c724abe0762ad11aab2937fb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/developer-api/quickstart/": {
-      "hash": "702becbbabe2da12d544142f9b2f7910b8a123a62e5251433027701dc4e357c8",
-      "lastmod": "2026-11-13"
+      "hash": "092d7fc13e73d822386b3079c4a11f32e02c9084aa89e9d6e97d85f05cc41d8d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/developer-api/reading-data/": {
-      "hash": "2b15cc28093435dbf4b538a9efac534c811730920f8a825496a350970aa303ab",
-      "lastmod": "2026-11-13"
+      "hash": "efdf60792ea08d9b36b5524530d648ea6696f9410d8e7ba02463884acdc12d2b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/developer-api/reference/": {
-      "hash": "b33282e92a69c03e4b5ae07c0faf93cc727e607d6d4bfa393ca935e974decb95",
-      "lastmod": "2026-11-13"
+      "hash": "bd6216e7add5872d06b2ccf5efd4d87426a614903e24498e005c81b61c06582f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/developer-api/tracking-and-runs/": {
-      "hash": "f03fc31abfc1efba3dc1bdef3ece9b053c855946361a75f76d9961cd7f167439",
-      "lastmod": "2026-11-13"
+      "hash": "d01eeb09967c69d244ee34449e9008b5b5755dbd5a367a368d003d9e01f64054",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/developer-api/webhooks/": {
-      "hash": "27ab4b8928f86bd58acc963c51fb1604074178d0dfceb2a465f31db37b2673a6",
-      "lastmod": "2026-11-13"
+      "hash": "7be1b4f75c3651848039a77a8c370ab5d5a27ed21801e830259841e069e82a83",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/google-search-console/": {
-      "hash": "90de521769f52ccd3eac63a922df9b7aa72129ff2e2e568444d1edde38e9142d",
-      "lastmod": "2026-11-19"
+      "hash": "388ed45c70307aa3d3dbe5d640388f2260e84e6f5a5178a69bcf6e58f2cc89a3",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/grav/": {
-      "hash": "a2f4f90f6d7f76c98ad9d03d33b9fea8f0b1197b0969546e7a6a6b4a56455ec8",
-      "lastmod": "2026-11-13"
+      "hash": "73688411b6c46edfc46a3984425a33874b9af72a93e1fc0bc44e322bcf2d108c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/hi-moose-mcp/": {
-      "hash": "d61df5c0eadeabdb3001338b097df5b81d7fba2bda3742f3ba4c9ad54f3c2e15",
-      "lastmod": "2026-11-23"
+      "hash": "397fccd8d433ba67315ae1ccabe19ae0febc8304766a8e8d0432c67daf41afca",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/hi-moose-mcp/security/": {
-      "hash": "bb8a44443888a465e1cfd1546989ac8f46310a6b4eea113107ad9f6f93b17e05",
-      "lastmod": "2026-11-23"
+      "hash": "207ae813b98cb79798b0d05dac6adc79bd71e5ff40ac218f0421dccfe9f7077b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/hi-moose-mcp/tools/": {
-      "hash": "3e04f2c4e2f4194fc2caeb94b2415d9725dc6cf10255338505a5ae246bdca50b",
-      "lastmod": "2026-11-23"
+      "hash": "a671d31bf569c7807030fa65c358a70dbdfa9d155da8ff404e646c61b6708ef2",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/hi-moose-mcp/troubleshooting/": {
-      "hash": "be8bf70176d15dd7768b48cc81906176e9df4f981571ae830326582430d205a4",
-      "lastmod": "2026-11-23"
+      "hash": "c75db6a69b3e4c0923d91fbb8683055a051135ae726cf0277e924aa12ce16cb1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/webflow/": {
-      "hash": "48f3914db76d3b67714ce61ff73d0b132f93ed5dd82c0fada9f56d25f1686ee0",
-      "lastmod": "2026-11-13"
+      "hash": "156cc336ec01f1d4daa99bc4d1dca94fd7c24968ed136a48a9d4fa3e7595b0cf",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/integrations/wordpress/": {
-      "hash": "c53ff73d941d0e1127182ae76d3782c2b98df98ea7e167af93b3eda45a9526ad",
-      "lastmod": "2026-11-13"
+      "hash": "f4ad84ff8a958f19493705d58bb26aa84a2c8ecf03bd36e3906efca474c6cc37",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/legacy/listen-to-this-article/": {
-      "hash": "5e412a2e1c15dc1b9923cd85498353a898a7fd22132ee3ef0fa20f21ca4b2e9b",
-      "lastmod": "2026-11-13"
+      "hash": "8aa2dc85395c85739a1d1d3150d50b6c0e4c81000c9d455638c3193e8f06c35e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/legacy/topical-authority/": {
-      "hash": "c7c60d2f4e5b6b3c30c6622951bfd580d83eebbbd956c84277612587e01615b3",
-      "lastmod": "2026-11-13"
+      "hash": "6b6d4391b90d0a12a1e4cdb6e29f42b08043783558814143b1677961fb38c863",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/legacy/versus-pages/": {
-      "hash": "45b65d12dba60cebeddab32277adcab6f938b47cae0bbb174c17abb7590b6937",
-      "lastmod": "2026-11-13"
+      "hash": "29cab29e92cdf6c9a92beacac1233c3503404a92c362e2aa2cafc5654c92ba83",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/library/overview/": {
-      "hash": "ab85c5cb02f5fec6473c8d534325e8c72616d2e94b9e70e651c5f3df7ee3f66c",
-      "lastmod": "2026-11-13"
+      "hash": "7c00972a12be8b94d6d3c7f66c8a35499c64ad5ab34b0533f0e983fea130cce8",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/send-moose/overview/": {
-      "hash": "ec34ccfeaf51e72691c7b7579b6686bff8abbb8dcf8766c8d1246771a098cc70",
-      "lastmod": "2026-11-13"
+      "hash": "e7d76c53b8ca26f5f9acf6dc7c04993abd34ec60a88f0631a0681d6793511e57",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/site-monitoring/overview/": {
-      "hash": "7e8f51e0ac8bdbeed2d298db2b03f48440cb320f7a25f98b40c5a88c39246232",
-      "lastmod": "2026-11-13"
+      "hash": "a1f45688e151c7b09d2cddebefd9f875139aabb73b7496685df9650b2543e828",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/tools/instant-brand-check/": {
-      "hash": "cbd6bcb43f348e66086cb6d8f4c50e4ee337f3df8e95b26629ad20794b216f0f",
-      "lastmod": "2026-11-13"
+      "hash": "2366c20b0361835e7e2775fb77a472456a5e11694424640f50c18b0d7ec9a032",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/tools/overview/": {
-      "hash": "b6ee08312fa3a40bcc3413197fadc82f80727cbd3c439db9887c09fe1e69684b",
-      "lastmod": "2026-11-13"
+      "hash": "c03381d1b81e71339fe793813653fbdbfd22e686549018f9d02e0c8668ac3a55",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/visibility/competitors/": {
-      "hash": "37d6b86cd4e7f9766fa07e0e68f37b0b121dca558dae929d18360cb1a0d6a193",
-      "lastmod": "2026-11-13"
+      "hash": "2ea76d321ca994705a8aae0781a06a359278d2353ae9e3c1c103652354fb5918",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/visibility/overview/": {
-      "hash": "62f27afe8d2bf227ae6405ee44596a72d8a46beb001f2c426b2ccb4b3e3cb33f",
-      "lastmod": "2026-11-13"
+      "hash": "82c136a5af6729b41598df46222ec947866e44b9776b43d98490672a1abb9dd2",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/visibility/prompt-manager/": {
-      "hash": "21056c6aa1b3d0d39f6079d2b125e1e902f9c63c598b322973217148729a76b2",
-      "lastmod": "2026-11-13"
+      "hash": "49542e6bc6d5348b2b34bc60f1b4a5fe62150e8f62817f6faeb12a8dac9f0e32",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/visibility/second-turn-queries/": {
-      "hash": "456d60e5d081862bfd1ef1d99412b006aacdc9f78cb72d57913e622a4b25e9b7",
-      "lastmod": "2026-11-13"
+      "hash": "ce711bf55a7df6fad599cbdaa8a4a57bf781dfa6fd0beb7d1d32a9c7d4b366fe",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/visibility/settings/": {
-      "hash": "ac40979721b74a5ca665204eebcde5aa577123eba766067d120178040d6cc02f",
-      "lastmod": "2026-11-13"
+      "hash": "ee7c32a63b84642433c9376b0dbb142909872336b22894539699c56bb7d0009b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/workflows/create-new-content/": {
-      "hash": "cd03a2e97f23f985964789d7611bf021b137bc0223cabb027ada6e0c31bd619f",
-      "lastmod": "2026-11-13"
+      "hash": "b37dc1b4b5d6b6526bcff43a34079d6034fc5633c24b89dccc20642c915e6e99",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/workflows/overview/": {
-      "hash": "6722f872824e0b6c8bcf9039ad878e9c94c0c6eed73dd4229090996eb2796283",
-      "lastmod": "2026-11-13"
+      "hash": "031cf5e4305a61e7e507649211e2e1982c4c0bb80216a336ac10c4cf6fe3a201",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/it/workflows/recover-lost-visibility/": {
-      "hash": "d18f05e1c1eeb742927a6c08d8bb61709483659226e5a5d3880edb7ca25840c5",
-      "lastmod": "2026-11-13"
+      "hash": "c4b5fd4534abd91937141d4f9537ea13ebbdd376ce9f738c2ec9b267a330a05c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/legacy/listen-to-this-article/": {
-      "hash": "3daeb30fac02fdff3acfac5ae6041a5b072b92c55903961f8fdc2caade546b7f",
-      "lastmod": "2026-11-13"
+      "hash": "c51890ec40b6f7db91d04c149915427703cdb1f0ae1c41081032a6d9bced0343",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/legacy/topical-authority/": {
-      "hash": "8cde4763dd3ee2695585ca2aa7c7aaacf3e89f69dd96e5e3b9bbc4c5a912924f",
-      "lastmod": "2026-11-13"
+      "hash": "0ad968b63cf86b91ae96c56f56e71f7c5c9c77b489ecfbc5f0988d5a335f7556",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/legacy/versus-pages/": {
-      "hash": "43a94b42248ffc1e8138646c2b0962c2ca588cff04fd8fffca2312e869d5103b",
-      "lastmod": "2026-11-13"
+      "hash": "c98e43722a234d5bb4ab247c1dc5be44e19bbac66285ccdd6e57101bf6419bd9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/library/overview/": {
-      "hash": "0398e83bf457003bccc98952f3159915073c696bae9326bc83f63500fe50447a",
-      "lastmod": "2026-11-13"
+      "hash": "8904e9f02fcc3c4ca96e54f373caa0286f9c7a83c65a39c2f97cb46333f5608b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/": {
-      "hash": "0b5ebadf711f105f01659231cc4ba74155711e74ed242d061e44e49db446201d",
-      "lastmod": "2026-11-13"
+      "hash": "59ce157942a631e258be17d549f1ae8cb8b0c389dbb3d8c1b63b1a1341070ced",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/agency/white-label/": {
-      "hash": "311109bd7246701b486818ce160b9efd4f3a291e4b38ffc6e78bc6cd5685adb2",
-      "lastmod": "2026-11-13"
+      "hash": "e15a9db7e55a1cfc6bdce48475efa10b0d196dcbef0c1b5ec28df51ed33b6f86",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/audio/analytics/": {
-      "hash": "5d58b0eff5a7c1829db80dec1d48a5b2a8de6087aa858b16be8667e0d9647db1",
-      "lastmod": "2026-11-13"
+      "hash": "016042132636edc9ffa79d9780e78cb7ad31055c0de24fbe0f8e35df7b9c4a0f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/audio/overview/": {
-      "hash": "51547ca7db45a0306edc8845793cd134eab5efab50941c70bc9ca8894713e46b",
-      "lastmod": "2026-11-13"
+      "hash": "437d1007adce25a4e7c8efa4442d769cd59c4006e40b9f9b19304c7dee7aee04",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/audio/player-and-embed/": {
-      "hash": "28c0877d8caa480b16ccd28e38442beccc5c7bedbff3f1f2a53a6115b9a517da",
-      "lastmod": "2026-11-13"
+      "hash": "cee5a37a7e54b82c4da1d8f87dec6857599ba82a493b84767dc8bf8122600b60",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/chat/chats-history/": {
-      "hash": "8e52788fa354f25c2bc15f546582b92482cec4b088ecd5bbd21bcf5fa1e9f914",
-      "lastmod": "2026-11-13"
+      "hash": "6708b0e28904ef05da599376bbc6a1394b6d481a647a192403b5d3586ddc1f63",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/chat/model-selection/": {
-      "hash": "03f87d50e40b684c20eb6cf79155ec66a23a1802113cd217e4902a68d20f87e8",
-      "lastmod": "2026-11-13"
+      "hash": "0a9b5c6159437db0d0a04ed1b8ad2bd58bf9647ccf27d0a52e705ed17dc10238",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/chat/overview/": {
-      "hash": "dc03572d4792282d3272684b584be49971f79fc71328d96756f7a965d6bdf696",
-      "lastmod": "2026-11-13"
+      "hash": "ea40a94ee92092ed7dc4b1d8ebd9195a5d4af17d67c4b360996ee46459a90b6f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/chat/tools-and-specialists/": {
-      "hash": "823920fa56ce05507c6c3d643da2156a89fd7acbac58226b50811ae319da49ef",
-      "lastmod": "2026-11-13"
+      "hash": "8eea1225c46b0d0425279fb05e7d37dfcd17d3d6f22622030237d2f93822692b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/aeo-audits/": {
-      "hash": "d436dfa8a70b510c6755e3a1dad0160d07e7389c28cf1ec040c8119ebea74b66",
-      "lastmod": "2026-11-13"
+      "hash": "751a9682dce2cb0cb493924e591499e01af2d5b84ae09910bcbfd9ea001140b9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/blog-post-draft/": {
-      "hash": "b480f16614078cf5aeaadc633eaad10361c5863e36a12741ad03eaacead520bc",
-      "lastmod": "2026-11-13"
+      "hash": "0074e74b86ed9d6eae0cc1e0ac0dd5815ceb99c8df4106bd1d98b38ef85952d4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/content-briefs/": {
-      "hash": "bca75a93e7fcbeb1308c1577ef0b01f8e78b69fdefce6c507a9bd6bd78402669",
-      "lastmod": "2026-11-13"
+      "hash": "5789a34525aaa89a5ab07e4422ab3b20aabd244fdf96a20cadb5022ec8fd7ada",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/drafts-and-publishing/": {
-      "hash": "03f97e43a755a84cf5838474303ab16a1bc9bc9a055d81388338a58ed7816a28",
-      "lastmod": "2026-11-13"
+      "hash": "73dcd0db4ed9fad1592cfb168ce5442783dca895a317ee152a9b2cb5f44a884a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/entity-graph/": {
-      "hash": "f73014e64d74a3867e88fbdcc8b77bc0d891159dbed052de1a5b0a7f63ceefc9",
-      "lastmod": "2026-11-13"
+      "hash": "a7b51eea6656b2f16934f49102589836f1928b0edef335afdf37f20580d5450d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/fan-out-queries/": {
-      "hash": "0346d966686bb376f14e6a250f5af442bda6f8a76a0662643dc548e729138545",
-      "lastmod": "2026-11-13"
+      "hash": "5db63c16d23bc3e359e8881c682e39d6e51f9e8b08fa3b106ec7d75973b4da2d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/faq-generator/": {
-      "hash": "3b2c2c01143fbb326512962fa9c566ff115daa188f5ea89f7b2e9e240f487f61",
-      "lastmod": "2026-11-13"
+      "hash": "bef52f65c70869313198ede40987d3a1bc8af8b9462452fa940d94b30826a412",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/glossary-post/": {
-      "hash": "8a6aad9d5bc8ef2b2bbd27d59112a99e2fae84052c1f1b8ad8683f09ef82e211",
-      "lastmod": "2026-11-13"
+      "hash": "41ec5448e2262027782aa0d83f9f27755e8040ea0acf0b60f143c9efb43b4849",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/grounding-queries/": {
-      "hash": "be11073de2a658cf93464dc6b8bc0e7f6fadf60ad6fd65a8f0a7c875e0e695e2",
-      "lastmod": "2026-11-13"
+      "hash": "239e17e07d0887445c8b7d32b2fe62955d67cf4ab9b06929c344a399c77836bb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/key-points/": {
-      "hash": "a393889865d71ca04e631f7d71910826962761cd64f4a702d9868eb36d0dc053",
-      "lastmod": "2026-11-13"
+      "hash": "77ed406726819914097093b19bb77fdfb41778ea92942e3f656fa9bbbb0b9df6",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/landing-page-content/": {
-      "hash": "937e54d6797295679d89eef7d14d20bfa1928429bdbc40e029225867e43537e4",
-      "lastmod": "2026-11-13"
+      "hash": "019ce29c244c9cc3f30e70c853597eee3cc4aa3e13bc0b52397cde7ccdcd01b4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/features/product-page-content/": {
-      "hash": "9b6358bd67954573df3f89c2ddd7f74d0b6a5b49654313a05887e5905d5db6b5",
-      "lastmod": "2026-11-13"
+      "hash": "9b1066959b3ba3c179cf7a5f68d03ed3d38497fa5f3fb9d2a0e5566047180afb",
+      "lastmod": "2026-11-25"
+    },
+    "https://himoose.com/docs/pt/features/technical-page-check/": {
+      "hash": "3573849043480f9331cdf940c539b62c73047f7f6f4def0370a66424d00f009b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/getting-started/account-modes/": {
-      "hash": "ae6316f9e2092bb94efc3b007f5bd100150e5bf30bab22c904516ea7dd93d14b",
-      "lastmod": "2026-11-19"
+      "hash": "103ee21bfabf330b3440218fc1332eabe6d859cb374c2c65df9b3e9781fea0ea",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/getting-started/context/about-you/": {
-      "hash": "538a2161f9d948ce2b9050698c3c4b4554a1112c90689f90633104f330bfd51a",
-      "lastmod": "2026-11-13"
+      "hash": "fe052bf43a93e8d3ef515c70507d510a14cf14a2c43dd82c9ac8f14654ed2af3",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/getting-started/context/brand-documents/": {
-      "hash": "4581628dda4f3e85339cd479c69994066d07145fa209c1e7b10a3ad1ab3e9c1d",
-      "lastmod": "2026-11-13"
+      "hash": "1779d7e551eadc477b61491af3cb793a70cc660daf4961669e3bfbe968aa4822",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/getting-started/context/brand-truth-profile/": {
-      "hash": "0edf6b88d486f2d0940f4ac97cf924acc587cbac15a31e23538cd04cb121fc1f",
-      "lastmod": "2026-11-13"
+      "hash": "9c0ee84655b613b641189ec19cea73f5046a354c7ec13f02797d51b1466d3786",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/getting-started/context/brand-voice/": {
-      "hash": "45225cab918bd95e17567c1e75edcca886c98cc54f4edbe28b33f78ef422ebc5",
-      "lastmod": "2026-11-13"
+      "hash": "273633fa880e6d2189ba1cfd6d0b53ed2847ff58d4fb2ecfb1605a1b334a1b95",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/getting-started/context/overview/": {
-      "hash": "beae3a04f9f295b878c34ca53ed67343520489e5f970d7fe2ca1b7231f006d2a",
-      "lastmod": "2026-11-13"
+      "hash": "4875064a43c6adcbf0114b4eb59ad2f16441c53dbfe3e6d3e16ee36883a93093",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/getting-started/install-and-sign-in/": {
-      "hash": "9fb19e76ae3670ccdee97afdfb3ce3853fdc5db5033f07ad1411ed0b4329e97a",
-      "lastmod": "2026-11-13"
+      "hash": "065826452ea9901e2c06f6f3ca2a2724f90afb9c3f60a4c6ff91d46ceb173b65",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/getting-started/projects/": {
-      "hash": "37470b7a8dd28a48a1462e0bf767662ce0fa1557ef1557b2ea4cf07e24d440cf",
-      "lastmod": "2026-11-13"
+      "hash": "48b1a7411437448815a4add79784a325670b4af7d16b87d6479edda6a162932b",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/getting-started/settings/": {
-      "hash": "74895452753b3e73568ea5da80d74dd7e928a402a393bfa1b9bb46b7fec71647",
-      "lastmod": "2026-11-13"
+      "hash": "69a31ecd12405d2b08ed324a364799c8343afd872c21833ce240196024ff8bf3",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/getting-started/team-management/": {
-      "hash": "01033201a6c59f413cb6cecea5975470d96f51b094d5cb84bed5cb2af7370bc7",
-      "lastmod": "2026-11-13"
+      "hash": "89cc217c6e152b92598e44f3c4c9ff799ce554c11cd0b4adb8936481945efd40",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/inbox/notifications/": {
-      "hash": "e3f7a023f0675100a187af01bf64e75df62f521c268aff418b89fa2134cc93b9",
-      "lastmod": "2026-11-13"
+      "hash": "e295454e8abdcb39181c5abde37050f3651a1134fbbbbda82496b61061e1bc49",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/inbox/overview/": {
-      "hash": "688d93de21ded5f8aed83d2b64261ac29eca5cd690a02e4c75206c0b0921bffe",
-      "lastmod": "2026-11-13"
+      "hash": "5a5d5210183fadfb5b3fefa1b1fecd1bcc48e6766fd4abe5c45c4a73601f6879",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/developer-api/": {
-      "hash": "ad97ab91bf69cbd987564d17a1c207928929b739f19f3d0a40e6fa95db9f944b",
-      "lastmod": "2026-11-13"
+      "hash": "13798f4e9aba479533310dc3447f0a4c60e95623a7ca99da3d732b9196066ebe",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/developer-api/changelog/": {
-      "hash": "98a3cc709251d2a97a3076b7962e778a19a710cff7d24b6281a59b6afeaf6c2a",
-      "lastmod": "2026-11-13"
+      "hash": "a72a4e331a2e1d467189923839c4afef194eae59351119f3a789ce62900f5763",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/developer-api/errors-and-limits/": {
-      "hash": "b79d76944fe3e895ce82849f62c9fe8f4ffffc8158859eaace18db9f239040c6",
-      "lastmod": "2026-11-13"
+      "hash": "92b053e62e07026495bdb015fbac285b7820e5b60d2161d92d01505507705b49",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/developer-api/keys-and-auth/": {
-      "hash": "0cead44c6a5453456f6f3b9c9a510a453ba71598c0b2fa183b2f1bab48bf53b7",
-      "lastmod": "2026-11-13"
+      "hash": "155e68721b5c5217584294fe889a1607d37a52c6c6735152e5ee33d8c6932064",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/developer-api/quickstart/": {
-      "hash": "c5299e4bab734bf7b61eac267e1707cf76de4042b17e32fc86c451c5e42dba34",
-      "lastmod": "2026-11-13"
+      "hash": "68d4ce3f0c78210cd56c081a08c04c322f73952502a58f6483b26cc6be53b9d1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/developer-api/reading-data/": {
-      "hash": "118a0db45c84e3823dfd8d8776a7d9922c644ba700d188c0cb1b078c9980d7c9",
-      "lastmod": "2026-11-13"
+      "hash": "596c9e47b4faf240517d0858f4c7476956f7a29af3abfb820347fcdc6b172b52",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/developer-api/reference/": {
-      "hash": "7bd98c0c88bee9dfe0c6498f204e1f0863acd049a8c02462f78bfa05dec03f2b",
-      "lastmod": "2026-11-13"
+      "hash": "c5aa84942cc2fb4223eec9089a8366f820e615a51c1d094c0642f3228946f97f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/developer-api/tracking-and-runs/": {
-      "hash": "575c45e79ac4a397a1c36e57f139abc7b7a4145c23efc716291f9e1370b79210",
-      "lastmod": "2026-11-13"
+      "hash": "df0c4170375222addb82994ea257f408d36536994e33eb996584ff52f814f7fe",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/developer-api/webhooks/": {
-      "hash": "cda600804bd76e6940e1cbf59cb181e7767fb4fbafeea28ffbad67df2b074532",
-      "lastmod": "2026-11-13"
+      "hash": "6ac9e597386687b52f67a120c2f63c98b5e09ed5ffcf76cfc1129db8e10a2977",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/google-search-console/": {
-      "hash": "5fab17bec5270c47703a564c11213e1aff2c23feec42977e4500b893c29b880c",
-      "lastmod": "2026-11-19"
+      "hash": "defff5ac874db6db310ae3b2f2f0389f74f7beb913801e80b59c2703328a20c8",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/grav/": {
-      "hash": "805ed2116b12f5258044e80055d959fbcac12f3d4f4ce96eaacb5f005f4c64c0",
-      "lastmod": "2026-11-13"
+      "hash": "50c73354f73ac8dfe51d34d21d0e57789a097ea0c0042e9f2b689b8cfac3c8ce",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/hi-moose-mcp/": {
-      "hash": "20d99a8d6f4c36883c51915471ccd6240a5aacffbe396e5ea87ec4a9058beccb",
-      "lastmod": "2026-11-23"
+      "hash": "4586cdd8fcd8887568cba06b54e810f0d9622af27bd5b51401e5d19e5fd7069c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/hi-moose-mcp/security/": {
-      "hash": "2fe13e06c65092d9f7b218631ddab97bb5e8084af83162eff8c83fa1d88760d5",
-      "lastmod": "2026-11-23"
+      "hash": "1057bbee4f0f00dc534872c1baf588df14d79808ed0576410ed731771e312268",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/hi-moose-mcp/tools/": {
-      "hash": "686161db98ee53a8a13e3653fada8a4ab8a467958fdcccd66ef944ec8999ddee",
-      "lastmod": "2026-11-23"
+      "hash": "b1d6761c6ceb7666d36e446e029606e99fe7cca157d3e1ab939fe1122b29f7da",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/hi-moose-mcp/troubleshooting/": {
-      "hash": "0306f4702b3bbca1aaad51a82781a9c4ce503a88b3b9e5c0e0e1f069da04e75f",
-      "lastmod": "2026-11-23"
+      "hash": "2312028d063dd967bd5ed398502c19d4f4eb53273468e98c19033ee5f2f86882",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/webflow/": {
-      "hash": "1a76ef5c592143b80e1d8c739d85274f9806bd0743443b0223a495858a674228",
-      "lastmod": "2026-11-13"
+      "hash": "15a0f9a5e4c5136bd3a17506e680466605e62f8030ed0aa91a0b6c304e1c98f6",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/integrations/wordpress/": {
-      "hash": "798155a4011ec17dd95750e92de1cdcd798bfcfe5dee37bf46dd2c30402df310",
-      "lastmod": "2026-11-13"
+      "hash": "00a0163afff52e96a1950a5bc4acfd3e5c2dafee95761a9f2c52fad686982f1d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/legacy/listen-to-this-article/": {
-      "hash": "b4bfc75446d8407c7130be6cd4161038384289807b622c338b6fc5ae15f76a30",
-      "lastmod": "2026-11-13"
+      "hash": "141f240eac1d4d97a3487b8e664bd46c43277cf2a1f3165656232b7176bb3b1a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/legacy/topical-authority/": {
-      "hash": "2d4d6841bfb5d36a2d05bc67252a0d29de05325f3fcbb81780284bfec39dbd32",
-      "lastmod": "2026-11-13"
+      "hash": "73055a420d0187349fedb69d5c33d6430a676e2f5a8f33c56df2c1a37a1e500f",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/legacy/versus-pages/": {
-      "hash": "b45150b82fcb588149c57470bb0f91675113c957b6a5a4b8fc0674d9fe7a6efe",
-      "lastmod": "2026-11-13"
+      "hash": "3a47df2331bc73b3e493807fb214497534a99ee013318dae7919897b10c4f44d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/library/overview/": {
-      "hash": "d1c9dd55a3bad23dccbc8da427d97add105f0d30acca6586f773c704a3882245",
-      "lastmod": "2026-11-13"
+      "hash": "8a528a5d125d26c44bc29fd394fb42a40ba37c0f26524aed864ebc178aa7cbd0",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/send-moose/overview/": {
-      "hash": "23efee22f01b9cfb8d4e159cbc201aef37849a4093ab6ad28d1a1596b208f651",
-      "lastmod": "2026-11-13"
+      "hash": "333621a2526118f7d9fc637233c127b0274886354b0380315ba63487f0932521",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/site-monitoring/overview/": {
-      "hash": "7a1af34bfbe8cacc4ef1721cc1fbef44b715b05e374d1897580bfadb148fc228",
-      "lastmod": "2026-11-13"
+      "hash": "fe9c38ffbccca012fe9ce76425ac662a0f47212b83001425e6afdfc6e8fa907c",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/tools/instant-brand-check/": {
-      "hash": "6e863bece5f7c65167d6c2f02a51a19d7378e03759c075d8c27db967e5de65b4",
-      "lastmod": "2026-11-13"
+      "hash": "86b2e6620c1942b120ea6f9c842bb0d071c1c73846c6733cc8c87380b5f2918d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/tools/overview/": {
-      "hash": "c118f463b126ef42a3a0ac5ab2773d0229725a813e11420cdc1eeb9b62a047d1",
-      "lastmod": "2026-11-13"
+      "hash": "5c22ac556dccdbb9b958dcf9c1ac1a758ee1e4500266036154fe64395ba767c8",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/visibility/competitors/": {
-      "hash": "a75a332611a02c9e8d51655254f454bda8ee95520be5ef043fd0fc5774b88168",
-      "lastmod": "2026-11-13"
+      "hash": "87213383dd36d0a49fb1cf4f9bf91a58131c5ea1cd6e4e7051f20282738a7450",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/visibility/overview/": {
-      "hash": "bc8d4e332413aada4fa112a4c050f2e0dcee9fef8683d22b8279a2391c2dfa9f",
-      "lastmod": "2026-11-13"
+      "hash": "83745144e1b226ed8cdf8c21741f904bf93fce93e49bc1f556b50a06b03ce4bb",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/visibility/prompt-manager/": {
-      "hash": "199b13f0db415c6c8ac320687a3b9054f1a4900ad6017b66952e20f2befdce7d",
-      "lastmod": "2026-11-13"
+      "hash": "94d1e4240c25885e01210d37fe7538ebf71552e7b201b78ef0d138bd3f286a4e",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/visibility/second-turn-queries/": {
-      "hash": "2308aff9e33de7440ef4dab8ee084042039d2987006e9b60bee84bd2f1ab296e",
-      "lastmod": "2026-11-13"
+      "hash": "601afabc21cf8aa98ae896300db6892b4812c7dfca9c9a0f3e6c6fda56dddf99",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/visibility/settings/": {
-      "hash": "ec2d68109a0da5b7ef6d5d423e4668daba61f017c831250c0d3e2c566cd460fc",
-      "lastmod": "2026-11-13"
+      "hash": "7ffcfd840dc77f445fdda510fe14d98de0b22154d092e03f6b22c056c3b408f3",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/workflows/create-new-content/": {
-      "hash": "aaa5c1dd533cfc9b847451991d4d046bb602f5c5452bde7d904be5093595c2c5",
-      "lastmod": "2026-11-13"
+      "hash": "5611b61e97adecaaf35ad8888f2e4c62886c2a5fb331b914b302c12b70f48cf9",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/workflows/overview/": {
-      "hash": "72358b6e7653c7ae696b53f66dba166d0b70e627759a45071b3d1e38094f5a0f",
-      "lastmod": "2026-11-13"
+      "hash": "91a993e656ee611f10664d976aceb61ad45e316efc421b531e814b263655317a",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/pt/workflows/recover-lost-visibility/": {
-      "hash": "fd31097b66e4850bbccbf6fe62cc76b5d432ce88258ded07419aa258fc33de29",
-      "lastmod": "2026-11-13"
+      "hash": "eaaafe17c4d35f6820a826532230a17387274e4ac87693365570c5d2e930d891",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/send-moose/overview/": {
-      "hash": "22abc391d3c440736f4119c26f27248cb92556d850c9c0ed8a9374df07697c1a",
-      "lastmod": "2026-11-13"
+      "hash": "77d9a4428021c1badf9e8ee0a7d784f4a58b1b0368d168024e0bc4f9d78629f4",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/site-monitoring/overview/": {
-      "hash": "a98605bfd222ddbdcdfddb0603ce82812d0e2c1c9dc71d045202270af3b5526c",
-      "lastmod": "2026-11-13"
+      "hash": "7b20c73b8ccfb34700b0bc25ae0e75e32432fa78155d8f8f3257dd2d46480a87",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/tools/instant-brand-check/": {
-      "hash": "f283db77b08e758d6464c5b30b8997256ae31d097a6f18c02a70ba55a3f61597",
-      "lastmod": "2026-11-13"
+      "hash": "768c771a71e14dd03b5c5b10a108a51ad76e0667e8f7ee10cf9afc9d21a0c2ce",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/tools/overview/": {
-      "hash": "5c87ae9a6eb08fd683b42ac204a4c9718391423aa389f54f548b8875c08f6688",
-      "lastmod": "2026-11-13"
+      "hash": "0e91f1c3c75855931c97eb64a973ff3becb0578356ae38ac2ee711ae6520f40d",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/visibility/competitors/": {
-      "hash": "8a92c09c3aee19fdcd54322152797c0c69890c422af7239bab0132f007bbdc70",
-      "lastmod": "2026-11-13"
+      "hash": "c6f74a148a655e6585f89ed1e70df4e420bb7cdfeb158dd9969b44053abae7ec",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/visibility/overview/": {
-      "hash": "bc5fa7f93decbba7a1b8a992d1ee98d1e6bf5ceeef7c53d028467c07fd7d5e89",
-      "lastmod": "2026-11-13"
+      "hash": "0853fd0416967fad0906cc0d1ebb4bd3eca33d40aaac95c18a978c90dcb59969",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/visibility/prompt-manager/": {
-      "hash": "a2487c90e1e46706f9ef4e67e526d431b414b2954fd3852305b3adff0d537a78",
-      "lastmod": "2026-11-13"
+      "hash": "7fc20c9b807011afaef2505852f24152207e50e100f815483ad765a70f23be34",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/visibility/second-turn-queries/": {
-      "hash": "648818586bfbaa0f67ab6446f4b601c435d8e52b81da9050d590308bc4423277",
-      "lastmod": "2026-11-13"
+      "hash": "617ba2ec69b51c351dd243dd8f80277015d784f0a8c6f104bf6ea86a37fb7ed1",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/visibility/settings/": {
-      "hash": "ed5e23d1d8740aebbed05a71a90b21b280fc4cdbc354b28d5f66b7c0a89292d5",
-      "lastmod": "2026-11-13"
+      "hash": "21c8ed2d67539d3fc99db65b2d16e62cc60abc038fe6f7dbd4a95448d5f8cfcc",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/workflows/create-new-content/": {
-      "hash": "16bb7a51f9a6dd114985c17cea5d5767874396e08c4491ff6e4b971a188a1d74",
-      "lastmod": "2026-11-13"
+      "hash": "3c9d9675e94f0698b360f7ceb225e91fa50fb38168efd1fa0cf0fd5e6f23a198",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/workflows/overview/": {
-      "hash": "0bf258dc45b8684a847b5766db06a75a46112375e35bdd8ac321e1a30be45ba5",
-      "lastmod": "2026-11-13"
+      "hash": "423c89273dde4c6ed3d591caaa9a9a8b20835689441d3297dfee6800ade94f53",
+      "lastmod": "2026-11-25"
     },
     "https://himoose.com/docs/workflows/recover-lost-visibility/": {
-      "hash": "d5d51acc29389570991c24e242210b6dee067aa6c51a91389ba142eba7efe146",
-      "lastmod": "2026-11-13"
+      "hash": "99df3f6dc780172a977b4cb23d1e311171c4b929a3e7934f8a45f00b0fce33b2",
+      "lastmod": "2026-11-25"
     }
   }
 }

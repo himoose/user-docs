@@ -1,5 +1,5 @@
 ---
-source_hash: 2d1bf6877ec0fc5cb052d23d897a752a11e54f2f83a7f8d1fb0cd5fd4ec2c3ac
+source_hash: e9a262a2cc5adda9e2afc8318999cb7652d21a84341ac88af6243d74304484a8
 ---
 
 # Risoluzione dei problemi
@@ -28,7 +28,14 @@ L'audio è il più lungo: circa 5 minuti per un episodio short, 9 per standard e
 
 ## «Questa versione di Hi, Moose non può ancora eseguire ...»
 
-Il dispositivo host esegue una versione di Hi, Moose più vecchia di quella che serve allo strumento. Aggiorna Hi, Moose sul dispositivo host e chiedi di nuovo. Una rilettura della bozza (`review_draft`) richiede la versione 0.9.240 o successiva.
+Il dispositivo host esegue una versione di Hi, Moose più vecchia di quella che serve allo strumento. Aggiorna Hi, Moose sul dispositivo host e chiedi di nuovo. Una rilettura della bozza (`review_draft`) richiede la versione 0.9.240 o successiva. Una verifica tecnica della pagina (`technical_page_check`) richiede la versione 0.9.246 o successiva, e il suo confronto con ciò che ottiene la vecchia pagina richiede la versione 0.9.251 o successiva.
+
+## Risultati inattesi di una verifica tecnica della pagina
+
+- **Una pagina di anteprima viene segnalata come non indicizzabile.** I siti di anteprima e di staging sono di solito bloccati per la ricerca di proposito. La verifica riporta ciò che vede un crawler. Metti da parte il rilievo se il blocco è voluto, e verifica di nuovo la pagina dopo il lancio.
+- **Manca il confronto con ciò che ottiene la vecchia pagina.** Quella parte richiede l'indirizzo della vecchia pagina, un dispositivo host online e Search Console collegato per il progetto oppure risultati di visibilità salvati. Una verifica eseguita nel cloud la salta. L'elenco «Not checked» nel risultato ne indica il motivo.
+- **L'app dice che il limite delle verifiche tecniche della pagina nel cloud è stato raggiunto.** Le esecuzioni nel cloud sono limitate a 5 al minuto per ogni account, e a 20 al giorno nel piano gratuito o 200 al giorno nei piani a pagamento. Le esecuzioni su un dispositivo host non vengono contate, quindi apri Hi, Moose sul dispositivo host e chiedi di nuovo.
+- **Un crawler risulta bloccato, ma il tuo firewall lo consente.** La verifica invia le sue richieste da Hi, Moose con il nome del crawler. Un firewall che controlla l'indirizzo di rete del crawler può rifiutare queste richieste e lasciare comunque entrare il vero crawler.
 
 ## L'app ha scelto il progetto sbagliato
 

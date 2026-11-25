@@ -1,5 +1,5 @@
 ---
-source_hash: a85cf6e7bae4e5f6f1e42809519e08b2b1fce05c59eac51a0ca80daa3b20e0a3
+source_hash: 2d25ad3fbd0fd6b831404ff246ffec0a7c1b1ab2b6d4fcff1dde060c5e302404
 ---
 # Ferramentas e especialistas do chat
 
@@ -36,7 +36,7 @@ O chat não se limita a gerar texto. No decorrer de uma conversa, o Moose pode u
 | Geração de imagens | Produzir uma imagem para um rascunho, com texto alternativo |
 | Ajuda sobre o aplicativo | Apontar a documentação certa ou o suporte |
 
-O Moose também pode abrir o formulário de uma [auditoria de AEO](../features/aeo-audits.md), um [briefing de conteúdo](../features/content-briefs.md), [FAQs](../features/faq-generator.md), [pontos principais](../features/key-points.md) ou um entity graph, e executá-lo a partir da conversa.
+O Moose também pode abrir o formulário de uma [auditoria de AEO](../features/aeo-audits.md), uma [verificação técnica de página](../features/technical-page-check.md), um [briefing de conteúdo](../features/content-briefs.md), [FAQs](../features/faq-generator.md), [pontos principais](../features/key-points.md) ou um entity graph, e executá-lo a partir da conversa.
 
 Toda imagem gerada vem com um **texto alternativo** escrito a partir da imagem pronta: ele descreve a imagem primeiro e cita uma vez o tema do artigo, no idioma do artigo. Ele aparece abaixo da imagem no chat, na Library e no editor de rascunhos com um botão **Copiar**, e você pode editá-lo ali.
 

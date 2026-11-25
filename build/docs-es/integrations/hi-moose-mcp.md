@@ -1,5 +1,5 @@
 ---
-source_hash: 8a7e715b8fcedced82331d82d70418c6fa7e58115cae2cc36f1e6916dc35898f
+source_hash: 1c3ea01cdb1839a62f54440d1a1a57cc7a9c3b8dee74b90677174841371680a4
 ---
 !!! note "Traducción automática"
     Esta página fue traducida por IA. La versión en inglés es la versión autorizada.
@@ -30,6 +30,7 @@ Con las herramientas actuales, una app conectada puede:
 - Escribir preguntas frecuentes con esquema FAQPage para un borrador guardado o una página de tu sitio
 - Escribir los puntos clave de un borrador guardado o de una página de tu sitio
 - Revisar un borrador escrito en cualquier sitio antes de que se publique: hasta cinco hallazgos comprobados, cada uno con el pasaje exacto y la corrección, en una forma fija que una persona puede leer o un agente puede aplicar
+- Comprobar la parte técnica de una página, publicada o en un sitio de vista previa antes del lanzamiento: si los rastreadores de búsqueda y de IA pueden obtenerla, si se puede indexar y qué falla en su HTML, con una comparación con la página a la que sustituye si se pide
 - Ejecutar una auditoría AEO de una página publicada, un borrador guardado o un texto pegado, con puntuaciones, problemas y correcciones propuestas
 - Planificar enlaces internos para una página, un borrador guardado o un texto pegado: a qué páginas rastreadas debería enlazar, con el texto de anclaje, y qué páginas deberían enlazar a ella
 - Responder a "¿aparecemos en la búsqueda con IA para este tema?" a partir de los resultados de visibilidad guardados: por motor, si tu marca fue mencionada o citada en la última ejecución y antes, con un breve extracto de la última respuesta
@@ -54,7 +55,7 @@ https://mcp.himoose.com/mcp
 
 ### Modelo para tareas de redacción
 
-En **Ajustes → Hi, Moose MCP** el propietario de la cuenta también elige el **modelo para tareas de redacción**: el modelo que escribe los briefs, borradores, preguntas frecuentes, puntos clave, actualizaciones de contenido y auditorías AEO que pide una app MCP. Las imágenes destacadas usan el modelo de imágenes. El predeterminado es Claude Sonnet 5.5. La lista coincide con el selector de modelos del chat, con los modelos fuera de tu plan atenuados; si un modelo guardado deja de estar en tu plan más adelante, las tareas de redacción vuelven al predeterminado hasta que elijas otro. Los miembros del equipo ven qué modelo se usa, pero no pueden cambiarlo.
+En **Ajustes → Hi, Moose MCP** el propietario de la cuenta también elige el **modelo para tareas de redacción**: el modelo que escribe los briefs, borradores, preguntas frecuentes, puntos clave, actualizaciones de contenido y auditorías AEO que pide una app MCP. Las imágenes destacadas usan el modelo de imágenes. El predeterminado es Claude Sonnet 5.5. La lista coincide con el selector de modelos del chat, con los modelos fuera de tu plan atenuados; si un modelo guardado deja de estar en tu plan más adelante, las tareas de redacción vuelven al predeterminado hasta que elijas otro. Los miembros del equipo ven qué modelo se usa, pero no pueden cambiarlo. Una comprobación técnica de página usa este modelo solo para una parte: la comparación con lo que la página antigua obtiene en la búsqueda de Google y en las respuestas de IA.
 
 ## Conectar en Claude
 
@@ -157,9 +158,9 @@ Las skills solo están disponibles en algunos planes de ChatGPT; OpenAI indica l
 2. Hi, Moose MCP la pasa al dispositivo anfitrión, que ejecuta el trabajo con el rastreo, el Brand Truth y la investigación del proyecto.
 3. El resultado vuelve a la app y se guarda en tu Library.
 
-Un brief, un borrador, una imagen, un conjunto de preguntas frecuentes o una lista de puntos clave tardan de uno a tres minutos; una revisión de borrador, de uno a dos; una auditoría AEO, de dos a cuatro; una actualización de contenido, de tres a seis. Una pregunta de visibilidad se responde en unos segundos y la lista de oportunidades, en menos de un minuto. Si la app dice que el trabajo sigue en curso, pídele que vuelva a comprobarlo; recoge el resultado cuando está listo.
+Un brief, un borrador, una imagen, un conjunto de preguntas frecuentes o una lista de puntos clave tardan de uno a tres minutos; una revisión de borrador, de uno a dos; una comprobación técnica de página, de uno a tres; una auditoría AEO, de dos a cuatro; una actualización de contenido, de tres a seis. Una pregunta de visibilidad se responde en unos segundos y la lista de oportunidades, en menos de un minuto. Si la app dice que el trabajo sigue en curso, pídele que vuelva a comprobarlo; recoge el resultado cuando está listo.
 
-En los planes gestionados, los briefs, los borradores, las preguntas frecuentes, los puntos clave, las imágenes destacadas, las auditorías AEO y las revisiones de borrador se ejecutan en la nube de Hi, Moose cuando el proyecto no tiene dispositivo anfitrión o el anfitrión no está en línea. Una ejecución en la nube usa el Brand Truth y la voz de marca guardados para el proyecto. No puede leer el rastreo del sitio ni las guías de marca, que se quedan en el dispositivo anfitrión. Para todas las demás herramientas, y en los planes BYOK, la app recibe un mensaje que indica que el dispositivo anfitrión está apagado o sin sesión.
+En los planes gestionados, los briefs, los borradores, las preguntas frecuentes, los puntos clave, las imágenes destacadas, las auditorías AEO y las revisiones de borrador se ejecutan en la nube de Hi, Moose cuando el proyecto no tiene dispositivo anfitrión o el anfitrión no está en línea. Una ejecución en la nube usa el Brand Truth y la voz de marca guardados para el proyecto. No puede leer el rastreo del sitio ni las guías de marca, que se quedan en el dispositivo anfitrión. Para todas las demás herramientas, y en los planes BYOK, la app recibe un mensaje que indica que el dispositivo anfitrión está apagado o sin sesión. Una comprobación técnica de página es la única excepción: se ejecuta en la nube en todos los planes, incluidos los planes BYOK, con un límite de ejecuciones en la nube para cada cuenta.
 
 Los trabajos que se ejecutan en el dispositivo anfitrión se ejecutan con la cuenta con sesión iniciada ahí, así que la Library que leen y escriben es la de esa cuenta. La tabla **Trabajos recientes de agentes** en Ajustes muestra qué se pidió, desde qué app y si terminó.
 

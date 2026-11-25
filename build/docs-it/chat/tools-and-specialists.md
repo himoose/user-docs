@@ -1,5 +1,5 @@
 ---
-source_hash: a85cf6e7bae4e5f6f1e42809519e08b2b1fce05c59eac51a0ca80daa3b20e0a3
+source_hash: 2d25ad3fbd0fd6b831404ff246ffec0a7c1b1ab2b6d4fcff1dde060c5e302404
 ---
 !!! note "Traduzione automatica"
     Questa pagina è stata tradotta da un'IA. La versione inglese è quella di riferimento.
@@ -41,7 +41,7 @@ La chat non si limita a generare testo. Nel corso di una conversazione Moose pu�
 | Generazione di immagini | Produrre un'immagine per una bozza, con testo alternativo |
 | Aiuto sull'app | Indirizzarla alla documentazione giusta o al supporto |
 
-Moose può anche aprire il modulo di un [audit AEO](../features/aeo-audits.md), di un [content brief](../features/content-briefs.md), di alcune [FAQ](../features/faq-generator.md), di alcuni [key points](../features/key-points.md) o di un entity graph, ed eseguirlo dalla conversazione.
+Moose può anche aprire il modulo di un [audit AEO](../features/aeo-audits.md), di una [verifica tecnica della pagina](../features/technical-page-check.md), di un [content brief](../features/content-briefs.md), di alcune [FAQ](../features/faq-generator.md), di alcuni [key points](../features/key-points.md) o di un entity graph, ed eseguirlo dalla conversazione.
 
 Ogni immagine generata arriva con un **testo alternativo** scritto a partire dall'immagine finita: descrive prima l'immagine e nomina una volta l'argomento dell'articolo, nella lingua dell'articolo. Compare sotto l'immagine nella chat, nella Library e nell'editor delle bozze con un pulsante **Copia**, e lì può modificarlo.
 

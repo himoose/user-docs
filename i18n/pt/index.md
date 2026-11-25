@@ -1,5 +1,5 @@
 ---
-source_hash: e210d975308d249ca85fbc082df3530556d7488da877af76fedd12f88555930f
+source_hash: 28d53dc61b0c56ab955efd5acada983d64183f92e6c0f15cd941278ddc43c4e0
 ---
 # Bem-vindo à documentação do Hi, Moose
 
@@ -37,6 +37,7 @@ Uma sessão de trabalho no Hi, Moose deve conseguir responder ao seguinte:
 - **[Visibilidade](visibility/overview.md)**: acompanhe como sua marca aparece no Google AI Overviews, Google AI Mode, ChatGPT, Claude, Perplexity, Gemini, Grok, Bing Copilot, DeepSeek e Meta AI, e seja avisado quando algo relevante mudar.
 - **[Concorrentes e Share of Voice](visibility/competitors.md)**: veja quem é recomendado no seu lugar, quais páginas dos concorrentes ganham as citações e em quais perguntas você está ausente.
 - **[Auditorias de AEO](features/aeo-audits.md)**: avalie o quanto uma página está pronta para os mecanismos de resposta, identifique o que a está travando e verifique se as alterações realmente movem a pontuação.
+- **[Verificação técnica de página](features/technical-page-check.md)**: verifique se os rastreadores de busca e de IA conseguem buscar e indexar uma página e liste os problemas no HTML dela, para uma página publicada ou uma página de prévia antes do lançamento.
 - **[Monitoramento do site](site-monitoring/overview.md)**: rastreie seu site, indexe-o para busca semântica e receba um resumo por rastreamento quando algo relevante para AEO mudar.
 - **[Verificação instantânea da marca](tools/instant-brand-check.md)**: consulte uma única query em cinco mecanismos de IA agora mesmo, sem configurar nada.
 - **[Entity Graph](features/entity-graph.md)**: mapeie as pessoas, os produtos e os temas que seu site estabelece, e como eles se conectam.

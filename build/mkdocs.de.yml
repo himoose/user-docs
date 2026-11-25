@@ -198,6 +198,7 @@ nav:
   - Das Tools-Menü: tools/overview.md
   - Sofortprüfung der Marke in der KI-Suche: tools/instant-brand-check.md
   - AEO Audits: features/aeo-audits.md
+  - Technische Seitenprüfung: features/technical-page-check.md
   - Entity Graph: features/entity-graph.md
   - Content Briefs: features/content-briefs.md
   - FAQ-Generator: features/faq-generator.md

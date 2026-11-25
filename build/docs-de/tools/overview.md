@@ -1,5 +1,5 @@
 ---
-source_hash: e7e6f1bb4dadb22b857f73036d7b32d3fbaf18126ab7439d1d47d861e62269af
+source_hash: 0eafdd7ce65f3539a89eda9cb375c04b789e5ce88badf07de51812b84befcb80
 ---
 !!! note "Maschinell übersetzt"
     Diese Seite wurde von einer KI übersetzt. Maßgeblich ist die englische Fassung.
@@ -23,6 +23,7 @@ Die Werkzeuge sind danach gruppiert, was Sie erreichen möchten.
 | Werkzeug | Funktion |
 |---|---|
 | [Eine URL per AEO auditieren](../features/aeo-audits.md) | Bewertet jede Seite für Antwortmaschinen |
+| [Technische Seitenprüfung](../features/technical-page-check.md) | Den Code einer Seite auf Probleme mit Crawling, Indexierung, JavaScript, Bildern und Links prüfen |
 | [Fan-out-Suchanfragen von ChatGPT erfassen](../features/fan-out-queries.md) | Zeigt die Teilfragen hinter einem Prompt |
 | [Grounding-Suchanfragen von Google AI Mode erfassen](../features/grounding-queries.md) | Protokolliert die Suchen, mit denen AI Mode eine Antwort fundiert |
 | [Entity Graph erstellen](../features/entity-graph.md) | Kartieren, worum es auf Ihrer Website geht und wie es zusammenhängt |

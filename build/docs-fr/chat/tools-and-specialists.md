@@ -1,5 +1,5 @@
 ---
-source_hash: a85cf6e7bae4e5f6f1e42809519e08b2b1fce05c59eac51a0ca80daa3b20e0a3
+source_hash: 2d25ad3fbd0fd6b831404ff246ffec0a7c1b1ab2b6d4fcff1dde060c5e302404
 ---
 !!! note "Traduction automatique"
     Cette page a été traduite par IA. La version anglaise fait foi.
@@ -41,7 +41,7 @@ Le chat ne se limite pas à générer du texte. Au cours d'une conversation, Moo
 | Génération d'images | Produire une image pour un brouillon, avec texte alternatif |
 | Aide sur l'application | Vous orienter vers la bonne documentation ou vers le support |
 
-Moose peut aussi ouvrir le formulaire d'un [audit AEO](../features/aeo-audits.md), d'un [content brief](../features/content-briefs.md), de [FAQ](../features/faq-generator.md), de [key points](../features/key-points.md) ou d'un entity graph, et le lancer depuis la conversation.
+Moose peut aussi ouvrir le formulaire d'un [audit AEO](../features/aeo-audits.md), d'une [vérification technique de page](../features/technical-page-check.md), d'un [content brief](../features/content-briefs.md), de [FAQ](../features/faq-generator.md), de [key points](../features/key-points.md) ou d'un entity graph, et le lancer depuis la conversation.
 
 Chaque image générée s'accompagne d'un **texte alternatif** rédigé à partir de l'image terminée : il décrit d'abord l'image, puis nomme une fois le sujet de l'article, dans la langue de l'article. Il apparaît sous l'image dans le chat, dans la Library et dans l'éditeur de brouillons avec un bouton **Copier**, et vous pouvez le modifier à cet endroit.
 

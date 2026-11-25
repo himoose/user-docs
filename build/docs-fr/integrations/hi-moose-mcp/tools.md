@@ -1,5 +1,5 @@
 ---
-source_hash: 22c2f348bf32b9505e851bb5587d0646d617edd32122835f0193bc57aa10132a
+source_hash: 723aeeb938523997c4657fa066cdd2d3750ab24500628df41a5032c35ce2340d
 ---
 !!! note "Traduction automatique"
     Cette page a été traduite par IA. La version anglaise fait foi.
@@ -27,6 +27,7 @@ Chaque outil sauf `list_projects` et `get_result` prend un **projet**, par le no
 | Vérification de la connexion Search Console, requête Search Console | Quelques secondes |
 | Brief de contenu, brouillon, FAQ, points clés, image à la une | Une à trois minutes |
 | Relecture de brouillon | Une à deux minutes |
+| Vérification technique de page | Une à trois minutes |
 | Audit AEO | Deux à quatre minutes |
 | Actualisation de contenu | Trois à six minutes |
 | Liens internes | Environ une minute |
@@ -298,6 +299,77 @@ Le résultat commence par une ligne « Received » : le nombre de mots, puis le 
 Les marques laissées par Google Docs ou Word, comme une barre oblique inverse devant certains caractères ou une première ligne vide dans un tableau, sont ignorées.
 
 Demandez : « Relis ce brouillon avant que je le publie : ... » ou « Relis mon Google Doc "Guide SBOM" pour la requête "outils de génération de SBOM". » ou « Relis ce brouillon de page produit et applique les corrections : ... »
+
+### technical_page_check
+
+Vérifie le côté technique d'une page : si les robots des moteurs de recherche et des IA peuvent la récupérer, si elle peut être indexée, et ce qui ne va pas dans son HTML. Il fonctionne sur une page en ligne et sur une page de prévisualisation ou de préproduction avant le lancement. La page n'a pas besoin d'appartenir au site du projet.
+
+| Entrée | Obligatoire | Signification |
+|---|---|---|
+| url | oui | L'adresse complète de la seule page à vérifier, commençant par `https://`. Jusqu'à 2 000 caractères. |
+| oldUrl | non | La page existante que cette page remplace, par exemple la page en ligne qu'une page de prévisualisation refaite va remplacer. Le résultat compare alors aussi les deux pages. |
+
+Les vérifications de la page sont des règles fixes, sans aucun modèle : la même page donne donc le même résultat. Une page sans problème ne renvoie aucun constat, et c'est un résultat normal.
+
+Le résultat commence par deux réponses :
+
+- **Les robots d'exploration peuvent-ils récupérer la page ?** Une ligne pour chacun de ces robots : Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot et Perplexity-User. Chaque ligne vient des règles `robots.txt` pour ce robot et d'une requête qui porte son nom.
+- **La page peut-elle être indexée ?** Oui ou non, avec la raison exacte : le code de statut, une balise ou un en-tête `noindex`, `robots.txt`, ou une URL canonique qui pointe vers une autre page.
+
+Une page de prévisualisation bloquée pour la recherche est signalée comme non indexable, parce que c'est ce que voit un robot d'exploration. Écartez ce constat quand le blocage est voulu.
+
+Il vérifie ensuite :
+
+- les redirections et le temps de réponse
+- l'URL canonique et le sitemap
+- ce qui n'existe qu'après l'exécution de JavaScript (texte, titres de section, liens, titre, URL canonique, données structurées), en comparant le HTML envoyé par le serveur avec la page chargée dans un navigateur
+- le titre, la méta-description, les balises de partage, la balise de langue et la balise viewport
+- le nombre de H1, l'ordre des titres de section, les données structurées qui ne peuvent pas être analysées, et le texte de remplissage
+- les images : un attribut alt manquant, le poids du fichier, un fichier bien plus grand que sa taille d'affichage, une largeur et une hauteur manquantes, une image du haut de page réglée pour se charger tard, et les images qui ne se chargent pas
+- les liens : cassés, redirigés, écrits en entier avec une adresse de prévisualisation, sans texte, ou qui ne fonctionnent qu'avec JavaScript
+- le poids de la page pour les IA qui la récupèrent : les tokens dans le HTML brut, les tokens après conversion en texte, et les tokens avant le début du contenu principal
+
+Chaque constat a les mêmes champs :
+
+| Champ | Signification |
+|---|---|
+| id | La règle qui l'a signalé, par exemple `h1_multiple` |
+| severity | `problem` ou `minor` |
+| area | `crawlable`, `indexable`, `javascript`, `head_tags`, `structure`, `images`, `links`, `page_weight` ou `old_page` |
+| issue | Ce qui ne va pas |
+| where | L'élément, l'URL ou la valeur exacts |
+| why | Ce que coûte le problème |
+| next | L'étape à suivre |
+| examples | D'autres endroits où le même problème apparaît |
+
+Le résultat liste aussi ce qui a été vérifié, ce qui n'a pas pu l'être et pourquoi, et les faits de la page : titre, méta-description, URL canonique, H1, nombre de mots, temps de réponse, redirections, si le site a un fichier `llms.txt`, et les types de données structurées trouvés. Il revient en texte lisible et en JSON structuré avec un schéma de sortie publié, qui fait partie de la liste des outils à `https://mcp.himoose.com/tools.json`.
+
+#### Comparaison avec la page qu'elle remplace
+
+Avec `oldUrl`, le résultat liste aussi ce que l'ancienne page contient et que la nouvelle a perdu : titre, méta-description, H1, titres de section, longueur du texte, liens internes, données structurées et URL canonique, et si le chemin a changé et demande une redirection.
+
+Quand la vérification s'exécute sur un appareil hôte, elle indique aussi ce que l'ancienne page obtient aujourd'hui, sur les 90 derniers jours :
+
+- ses clics, ses impressions et sa position moyenne dans Google, et les recherches à protéger, quand Search Console est connecté pour le projet
+- combien de réponses d'IA enregistrées la citent, et pour quels prompts, quand le projet a des résultats de visibilité enregistrés
+
+Une recherche est à protéger à partir de 10 clics, ou avec une position moyenne dans les 10 premières et au moins 100 impressions. Un prompt est à protéger quand l'ancienne page a été citée dans au moins 3 de ses réponses enregistrées et dans au moins 10 % d'entre elles.
+
+Un modèle compare ensuite les deux pages et n'avertit que là où la nouvelle page ne répond plus à l'une de ces recherches ou à l'un de ces prompts, quelle que soit la formulation. Un second passage du modèle vérifie chaque avertissement par rapport aux deux pages. Les chiffres d'un avertissement viennent des données, jamais du modèle. Ces avertissements ont `old_page` dans le champ area et un id qui se termine par `_at_risk`. L'absence d'avertissement est un résultat normal.
+
+Cette partie utilise le [modèle pour les tâches de rédaction](../hi-moose-mcp.md#modele-pour-les-taches-de-redaction) et compte dans l'utilisation des modèles de votre forfait. Sur un forfait géré gratuit, elle ne s'exécute que quand un modèle local est chargé sur l'appareil hôte. Une vérification qui s'exécute dans le cloud saute cette partie et l'indique dans le résultat.
+
+#### Où elle s'exécute et ses limites
+
+Une vérification technique de page s'exécute sur l'appareil hôte. Quand le projet n'a pas d'appareil hôte ou que l'hôte n'est pas en ligne, elle s'exécute dans le cloud de Hi, Moose. Cela vaut pour tous les forfaits : gratuits, payants et BYOK. Une exécution dans le cloud saute deux vérifications d'images qui ont besoin de l'application de bureau (un fichier bien plus grand que sa taille d'affichage, et une image du haut de page réglée pour se charger tard) ainsi que la comparaison avec ce que l'ancienne page obtient. Le résultat nomme chaque vérification qui a été sautée.
+
+Les exécutions dans le cloud sont limitées pour chaque compte : 5 par minute, et 20 par jour sur l'offre gratuite ou 200 par jour sur les offres payantes. Les exécutions sur un appareil hôte ne sont pas comptées. Une exécution envoie au plus 1 000 requêtes pour les images et les liens, et au plus 300 vers un même site.
+
+Les requêtes portent le nom de chaque robot d'exploration, mais elles partent de Hi, Moose : de l'appareil hôte, ou du cloud quand aucun appareil hôte n'est en ligne. Une règle du site qui autorise ou bloque un robot selon son adresse réseau n'est donc pas visible pour la vérification. Une adresse qui contient un nom d'utilisateur ou un mot de passe est refusée. Une page protégée par un mot de passe est signalée comme telle, et les autres vérifications décrivent alors le formulaire de mot de passe.
+
+L'outil vérifie une page par appel. Il ne juge pas la rédaction, ne note pas la page et ne lance pas de recherche en direct. Utilisez `review_draft` pour le texte et `run_aeo_audit` pour l'audit de contenu noté. Le résultat n'est pas enregistré dans la Library.
+
+Demandez : « Lance une vérification technique de page sur https://preview.acme.example/pricing. » ou « Vérifie https://preview.acme.example/pricing par rapport à la page qu'elle remplace, https://acme.example/pricing. »
 
 ### run_aeo_audit
 

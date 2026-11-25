@@ -1,5 +1,5 @@
 ---
-source_hash: 22c2f348bf32b9505e851bb5587d0646d617edd32122835f0193bc57aa10132a
+source_hash: 723aeeb938523997c4657fa066cdd2d3750ab24500628df41a5032c35ce2340d
 ---
 !!! note "Tradução automática"
     Esta página foi traduzida por IA. A versão em inglês é a versão oficial.
@@ -27,6 +27,7 @@ Todas as ferramentas, exceto `list_projects` e `get_result`, recebem um **projet
 | Verificação da conexão com o Search Console, consulta ao Search Console | Alguns segundos |
 | Brief de conteúdo, rascunho, perguntas frequentes, pontos-chave, imagem destacada | De um a três minutos |
 | Revisão de rascunho | De um a dois minutos |
+| Verificação técnica de página | De um a três minutos |
 | Auditoria AEO | De dois a quatro minutos |
 | Atualização de conteúdo | De três a seis minutos |
 | Links internos | Cerca de um minuto |
@@ -298,6 +299,77 @@ O resultado começa com uma linha "Received": a contagem de palavras e o primeir
 Marcas deixadas pelo Google Docs ou pelo Word, como uma barra invertida antes de alguns caracteres ou uma primeira linha vazia em uma tabela, são ignoradas.
 
 Peça: "Revise este rascunho antes de eu publicar: ..." ou "Revise meu Google Doc 'Guia de SBOM' para a consulta 'ferramentas de geração de SBOM'." ou "Revise este rascunho de página de produto e aplique as correções: ..."
+
+### technical_page_check
+
+Verifica o lado técnico de uma página: se os rastreadores de busca e de IA conseguem buscá-la, se ela pode ser indexada e o que está errado no HTML dela. Funciona em uma página publicada e em uma página de prévia ou de homologação antes do lançamento. A página não precisa pertencer ao site do projeto.
+
+| Entrada | Obrigatório | Significado |
+|---|---|---|
+| url | sim | O endereço completo da única página a verificar, começando com `https://`. Até 2.000 caracteres. |
+| oldUrl | não | A página existente que esta página substitui, por exemplo a página publicada que uma página de prévia redesenhada vai substituir. O resultado então também compara as duas páginas. |
+
+As verificações da página são regras fixas, sem nenhum modelo envolvido, então a mesma página dá o mesmo resultado. Uma página sem nada de errado não devolve achados, e esse é um resultado normal.
+
+O resultado começa com duas respostas:
+
+- **Os rastreadores conseguem buscar a página?** Uma linha para cada um: Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot e Perplexity-User. Cada linha vem das regras do `robots.txt` para esse rastreador e de uma requisição que leva o nome dele.
+- **A página pode ser indexada?** Sim ou não, com o motivo exato: o código de status, uma tag ou um cabeçalho `noindex`, o `robots.txt` ou um URL canônico que aponta para outra página.
+
+Uma página de prévia que está bloqueada para a busca é informada como não indexável, porque é isso que um rastreador vê. Desconsidere esse achado quando o bloqueio for proposital.
+
+Depois ela verifica:
+
+- os redirecionamentos e o tempo de resposta
+- o URL canônico e o sitemap
+- o que só existe depois que o JavaScript roda (texto, títulos de seção, links, título, URL canônico, dados estruturados), comparando o HTML que o servidor envia com a página carregada em um navegador
+- o título, a meta descrição, as tags de compartilhamento, a tag de idioma e a tag viewport
+- a quantidade de H1, a ordem dos títulos de seção, dados estruturados que não podem ser interpretados e texto de preenchimento
+- imagens: um atributo alt ausente, o tamanho do arquivo, um arquivo muito maior do que o tamanho em que é exibido, largura e altura ausentes, uma imagem do topo da página configurada para carregar depois e imagens que não carregam
+- links: quebrados, que redirecionam, escritos com um endereço de prévia, sem texto ou que só funcionam com JavaScript
+- o peso da página para os rastreadores de IA: tokens no HTML bruto, tokens depois da conversão para texto e tokens antes de o conteúdo principal começar
+
+Todo achado tem os mesmos campos:
+
+| Campo | Significado |
+|---|---|
+| id | A regra que o informou, por exemplo `h1_multiple` |
+| severity | `problem` ou `minor` |
+| area | `crawlable`, `indexable`, `javascript`, `head_tags`, `structure`, `images`, `links`, `page_weight` ou `old_page` |
+| issue | O que está errado |
+| where | O elemento, o URL ou o valor exato |
+| why | O que o problema custa |
+| next | O passo a dar |
+| examples | Outros lugares onde o mesmo problema aparece |
+
+O resultado também lista o que foi verificado, o que não pôde ser verificado e por quê, e as informações da página: título, meta descrição, URL canônico, H1, contagem de palavras, tempo de resposta, redirecionamentos, se o site tem um arquivo `llms.txt` e os tipos de dados estruturados encontrados. Ele volta como texto legível e como JSON estruturado com um esquema de saída publicado, que faz parte da lista de ferramentas em `https://mcp.himoose.com/tools.json`.
+
+#### Comparação com a página que ela substitui
+
+Com `oldUrl`, o resultado também lista o que a página antiga tem e a página nova perdeu: título, meta descrição, H1, títulos de seção, tamanho do texto, links internos, dados estruturados e URL canônico, e se o caminho mudou e precisa de um redirecionamento.
+
+Quando a verificação roda em um dispositivo host, ela também diz o que a página antiga obtém hoje, nos últimos 90 dias:
+
+- os cliques, as impressões e a posição média dela no Google, e as pesquisas que vale a pena proteger, quando o Search Console está conectado para o projeto
+- quantas respostas de IA guardadas a citam, e para quais prompts, quando o projeto tem resultados de visibilidade guardados
+
+Vale a pena proteger uma pesquisa com 10 cliques ou mais, ou com posição média entre as 10 primeiras e 100 impressões ou mais. Vale a pena proteger um prompt quando a página antiga foi citada em 3 ou mais das respostas guardadas dele e em pelo menos 10% delas.
+
+Um modelo então compara as duas páginas e avisa só onde a página nova não responde mais, com quaisquer palavras, a uma dessas pesquisas ou prompts. Uma segunda passagem de modelo verifica cada aviso em relação às duas páginas. Os números de um aviso vêm dos dados, nunca do modelo. Esses avisos têm a área `old_page` e um id que termina em `_at_risk`. Nenhum aviso é um resultado normal.
+
+Esta parte usa o [modelo para tarefas de escrita](../hi-moose-mcp.md#modelo-para-tarefas-de-escrita) e conta no uso de modelos do seu plano. Em um plano gerenciado gratuito, ela só roda quando há um modelo local carregado no dispositivo host. Uma verificação que roda na nuvem pula esta parte e informa isso no resultado.
+
+#### Onde ela roda e quais são os limites
+
+Uma verificação técnica de página roda no dispositivo host. Quando o projeto não tem dispositivo host ou o host não está online, ela roda na nuvem do Hi, Moose. Isso vale para todos os planos: gratuito, pagos e BYOK. Uma execução na nuvem pula duas verificações de imagem que precisam do app de desktop (um arquivo muito maior do que o tamanho em que é exibido e uma imagem do topo da página configurada para carregar depois) e a comparação com o que a página antiga obtém. O resultado indica cada verificação que foi pulada.
+
+As execuções na nuvem têm um limite por conta: 5 por minuto, e 20 por dia no plano gratuito ou 200 por dia nos planos pagos. As execuções em um dispositivo host não são contadas. Uma execução envia no máximo 1.000 requisições para imagens e links, e no máximo 300 para um mesmo site.
+
+As requisições levam o nome de cada rastreador, mas partem do Hi, Moose: do dispositivo host, ou da nuvem quando nenhum dispositivo host está online. Por isso, uma regra do site que permite ou bloqueia um rastreador pelo endereço de rede dele não é visível para a verificação. Um endereço que contém um nome de usuário ou uma senha é recusado. Uma página protegida por senha é informada como tal, e as outras verificações descrevem então o formulário de senha.
+
+A ferramenta verifica uma página por chamada. Ela não avalia o texto, não dá pontuação à página nem faz pesquisa ao vivo. Use `review_draft` para o texto e `run_aeo_audit` para a auditoria de conteúdo com pontuação. O resultado não é salvo na Library.
+
+Peça: "Faça uma verificação técnica de página em https://preview.acme.example/pricing." ou "Verifique https://preview.acme.example/pricing em comparação com a página que ela substitui, https://acme.example/pricing."
 
 ### run_aeo_audit
 

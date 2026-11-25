@@ -1,5 +1,5 @@
 ---
-source_hash: 8a7e715b8fcedced82331d82d70418c6fa7e58115cae2cc36f1e6916dc35898f
+source_hash: 1c3ea01cdb1839a62f54440d1a1a57cc7a9c3b8dee74b90677174841371680a4
 ---
 !!! note "Maschinell übersetzt"
     Diese Seite wurde von einer KI übersetzt. Maßgeblich ist die englische Fassung.
@@ -30,6 +30,7 @@ Mit den aktuellen Werkzeugen kann eine verbundene App:
 - FAQs mit FAQPage-Schema für einen gespeicherten Entwurf oder eine Seite Ihrer Website schreiben
 - Kernaussagen für einen gespeicherten Entwurf oder eine Seite Ihrer Website schreiben
 - Einen Entwurf, der irgendwo geschrieben wurde, vor der Veröffentlichung durchsehen: bis zu fünf geprüfte Befunde, jeweils mit der genauen Passage und der Korrektur, in einer festen Form, die eine Person lesen oder ein Agent umsetzen kann
+- Eine einzelne Seite technisch prüfen, live oder auf einer Vorschau-Website vor dem Livegang: ob Such- und KI-Crawler sie abrufen können, ob sie indexiert werden kann und was in ihrem HTML nicht stimmt, auf Wunsch mit einem Vergleich mit der Seite, die sie ersetzt
 - Ein AEO-Audit für eine Live-Seite, einen gespeicherten Entwurf oder eingefügten Text ausführen, mit Bewertungen, Problemen und Korrekturvorschlägen
 - Interne Links für eine Seite, einen gespeicherten Entwurf oder eingefügten Text planen: auf welche gecrawlten Seiten sie verlinken sollte, mit Ankertext, und welche Seiten auf sie verlinken sollten
 - Die Frage „Erscheinen wir in der KI-Suche zu diesem Thema?“ aus den gespeicherten Sichtbarkeitsergebnissen beantworten: je Engine, ob Ihre Marke im letzten Lauf und davor erwähnt oder zitiert wurde, mit einem kurzen Auszug aus der letzten Antwort
@@ -54,7 +55,7 @@ https://mcp.himoose.com/mcp
 
 ### Modell für Schreibaufgaben
 
-Unter **Einstellungen → Hi, Moose MCP** wählt der Kontoinhaber auch das **Modell für Schreibaufgaben**: das Modell, das die Briefs, Entwürfe, FAQs, Kernaussagen, Inhaltsaktualisierungen und AEO-Audits schreibt, die eine MCP-App anfordert. Beitragsbilder nutzen das Bildmodell. Standard ist Claude Sonnet 5.5. Die Liste entspricht der Modellauswahl im Chat, Modelle außerhalb Ihres Tarifs sind ausgegraut; verlässt ein gespeichertes Modell später Ihren Tarif, fallen Schreibaufgaben auf den Standard zurück, bis Sie ein anderes wählen. Teammitglieder sehen, welches Modell verwendet wird, können es aber nicht ändern.
+Unter **Einstellungen → Hi, Moose MCP** wählt der Kontoinhaber auch das **Modell für Schreibaufgaben**: das Modell, das die Briefs, Entwürfe, FAQs, Kernaussagen, Inhaltsaktualisierungen und AEO-Audits schreibt, die eine MCP-App anfordert. Beitragsbilder nutzen das Bildmodell. Standard ist Claude Sonnet 5.5. Die Liste entspricht der Modellauswahl im Chat, Modelle außerhalb Ihres Tarifs sind ausgegraut; verlässt ein gespeichertes Modell später Ihren Tarif, fallen Schreibaufgaben auf den Standard zurück, bis Sie ein anderes wählen. Teammitglieder sehen, welches Modell verwendet wird, können es aber nicht ändern. Eine technische Seitenprüfung nutzt dieses Modell nur für einen Teil: den Vergleich mit dem, was die alte Seite in der Google Suche und in KI-Antworten erzielt.
 
 ## In Claude verbinden
 
@@ -157,9 +158,9 @@ Skills gibt es nur in einigen ChatGPT-Plänen; OpenAI nennt Business-, Enterpris
 2. Hi, Moose MCP übergibt sie an das Host-Gerät, das die Arbeit mit dem Crawl, Brand Truth und der Recherche des Projekts ausführt.
 3. Das Ergebnis geht an die App zurück und wird in Ihrer Library gespeichert.
 
-Ein Briefing, ein Entwurf, ein Bild, ein FAQ-Satz oder eine Liste von Kernaussagen dauert ein bis drei Minuten, eine Entwurfsdurchsicht ein bis zwei, ein AEO-Audit zwei bis vier, eine Inhaltsaktualisierung drei bis sechs. Eine Sichtbarkeitsfrage wird in wenigen Sekunden beantwortet, die Chancenliste in unter einer Minute. Sagt die App, die Arbeit laufe noch, bitten Sie sie, erneut nachzusehen; sie holt das Ergebnis ab, sobald es fertig ist.
+Ein Briefing, ein Entwurf, ein Bild, ein FAQ-Satz oder eine Liste von Kernaussagen dauert ein bis drei Minuten, eine Entwurfsdurchsicht ein bis zwei, eine technische Seitenprüfung ein bis drei, ein AEO-Audit zwei bis vier, eine Inhaltsaktualisierung drei bis sechs. Eine Sichtbarkeitsfrage wird in wenigen Sekunden beantwortet, die Chancenliste in unter einer Minute. Sagt die App, die Arbeit laufe noch, bitten Sie sie, erneut nachzusehen; sie holt das Ergebnis ab, sobald es fertig ist.
 
-In verwalteten Tarifen laufen Briefings, Entwürfe, FAQs, Kernaussagen, Beitragsbilder, AEO-Audits und Entwurfsdurchsichten in der Cloud von Hi, Moose, wenn das Projekt kein Host-Gerät hat oder der Host nicht online ist. Ein Lauf in der Cloud nutzt Brand Truth und Markenstimme, die für das Projekt gespeichert sind. Er kann den Site-Crawl und die Markenrichtlinien nicht lesen, die auf dem Host-Gerät bleiben. Bei jedem anderen Werkzeug und in BYOK-Tarifen erhält die App eine Meldung, dass das Host-Gerät aus oder abgemeldet ist.
+In verwalteten Tarifen laufen Briefings, Entwürfe, FAQs, Kernaussagen, Beitragsbilder, AEO-Audits und Entwurfsdurchsichten in der Cloud von Hi, Moose, wenn das Projekt kein Host-Gerät hat oder der Host nicht online ist. Ein Lauf in der Cloud nutzt Brand Truth und Markenstimme, die für das Projekt gespeichert sind. Er kann den Site-Crawl und die Markenrichtlinien nicht lesen, die auf dem Host-Gerät bleiben. Bei jedem anderen Werkzeug und in BYOK-Tarifen erhält die App eine Meldung, dass das Host-Gerät aus oder abgemeldet ist. Eine technische Seitenprüfung ist die einzige Ausnahme: Sie läuft in jedem Tarif in der Cloud, auch in BYOK-Tarifen, mit einer Grenze für Läufe in der Cloud je Konto.
 
 Aufträge, die auf dem Host-Gerät laufen, laufen unter dem Konto, das dort angemeldet ist. Die Library, die sie lesen und beschreiben, ist also die Library dieses Kontos. Die Tabelle **Letzte Agenten-Aufträge** in den Einstellungen zeigt, was angefragt wurde, von welcher App, und ob es fertig wurde.
 

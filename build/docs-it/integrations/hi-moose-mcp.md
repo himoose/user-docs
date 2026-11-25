@@ -1,5 +1,5 @@
 ---
-source_hash: 8a7e715b8fcedced82331d82d70418c6fa7e58115cae2cc36f1e6916dc35898f
+source_hash: 1c3ea01cdb1839a62f54440d1a1a57cc7a9c3b8dee74b90677174841371680a4
 ---
 !!! note "Traduzione automatica"
     Questa pagina è stata tradotta da un'IA. La versione inglese è quella di riferimento.
@@ -30,6 +30,7 @@ Con gli strumenti attuali, un'app collegata può:
 - Scrivere le FAQ con schema FAQPage per una bozza salvata o una pagina del tuo sito
 - Scrivere i punti chiave di una bozza salvata o di una pagina del tuo sito
 - Rileggere una bozza scritta ovunque prima che venga pubblicata: fino a cinque rilievi verificati, ognuno con il passaggio esatto e la correzione, in una forma fissa che una persona può leggere o un agente può applicare
+- Controllare il lato tecnico di una pagina, pubblicata o su un sito di anteprima prima del lancio: se i crawler dei motori di ricerca e dell'IA possono recuperarla, se può essere indicizzata e cosa non va nel suo HTML, con un confronto con la pagina che sostituisce su richiesta
 - Eseguire un audit AEO di una pagina pubblicata, una bozza salvata o un testo incollato, con punteggi, problemi e correzioni proposte
 - Pianificare i link interni per una pagina, una bozza salvata o un testo incollato: a quali pagine scansionate dovrebbe rimandare, con il testo di ancoraggio, e quali pagine dovrebbero rimandare a essa
 - Rispondere a "compariamo nella ricerca IA per questo argomento?" dai risultati di visibilità salvati: per motore, se il tuo brand è stato menzionato o citato nell'ultima esecuzione e in precedenza, con un breve estratto dell'ultima risposta
@@ -54,7 +55,7 @@ https://mcp.himoose.com/mcp
 
 ### Modello per le attività di scrittura
 
-In **Impostazioni → Hi, Moose MCP** il proprietario dell'account sceglie anche il **modello per le attività di scrittura**: il modello che scrive i brief, le bozze, le FAQ, i punti chiave, gli aggiornamenti di contenuto e gli audit AEO richiesti da un'app MCP. Le immagini in evidenza usano il modello per le immagini. Il predefinito è Claude Sonnet 5.5. L'elenco corrisponde al selettore dei modelli della chat, con i modelli fuori dal tuo piano in grigio; se un modello salvato esce dal tuo piano in seguito, le attività di scrittura tornano al predefinito finché non ne scegli un altro. I membri del team vedono quale modello è in uso ma non possono cambiarlo.
+In **Impostazioni → Hi, Moose MCP** il proprietario dell'account sceglie anche il **modello per le attività di scrittura**: il modello che scrive i brief, le bozze, le FAQ, i punti chiave, gli aggiornamenti di contenuto e gli audit AEO richiesti da un'app MCP. Le immagini in evidenza usano il modello per le immagini. Il predefinito è Claude Sonnet 5.5. L'elenco corrisponde al selettore dei modelli della chat, con i modelli fuori dal tuo piano in grigio; se un modello salvato esce dal tuo piano in seguito, le attività di scrittura tornano al predefinito finché non ne scegli un altro. I membri del team vedono quale modello è in uso ma non possono cambiarlo. Una verifica tecnica della pagina usa questo modello per una sola parte: il confronto con ciò che la vecchia pagina ottiene nella ricerca di Google e nelle risposte IA.
 
 ## Collegare in Claude
 
@@ -157,9 +158,9 @@ Le skill sono disponibili solo su alcuni piani di ChatGPT; OpenAI indica gli spa
 2. Hi, Moose MCP la passa al dispositivo host, che esegue il lavoro con la scansione, il Brand Truth e la ricerca del progetto.
 3. Il risultato torna all'app e viene salvato nella tua Library.
 
-Un brief, una bozza, un'immagine, una serie di FAQ o un elenco di punti chiave richiedono da uno a tre minuti; una rilettura della bozza da uno a due; un audit AEO da due a quattro; un aggiornamento di contenuto da tre a sei. Una domanda di visibilità riceve risposta in pochi secondi e l'elenco delle opportunità in meno di un minuto. Se l'app dice che il lavoro è ancora in corso, chiedile di controllare di nuovo; ritira il risultato quando è pronto.
+Un brief, una bozza, un'immagine, una serie di FAQ o un elenco di punti chiave richiedono da uno a tre minuti; una rilettura della bozza da uno a due; una verifica tecnica della pagina da uno a tre; un audit AEO da due a quattro; un aggiornamento di contenuto da tre a sei. Una domanda di visibilità riceve risposta in pochi secondi e l'elenco delle opportunità in meno di un minuto. Se l'app dice che il lavoro è ancora in corso, chiedile di controllare di nuovo; ritira il risultato quando è pronto.
 
-Nei piani gestiti, brief, bozze, FAQ, punti chiave, immagini in evidenza, audit AEO e riletture delle bozze vengono eseguiti nel cloud di Hi, Moose quando il progetto non ha un dispositivo host o l'host non è online. Un'esecuzione nel cloud usa il Brand Truth e la voce del brand salvati per il progetto. Non può leggere la scansione del sito né le linee guida del brand, che restano sul dispositivo host. Per ogni altro strumento, e nei piani BYOK, l'app riceve un messaggio che segnala che il dispositivo host è spento o disconnesso.
+Nei piani gestiti, brief, bozze, FAQ, punti chiave, immagini in evidenza, audit AEO e riletture delle bozze vengono eseguiti nel cloud di Hi, Moose quando il progetto non ha un dispositivo host o l'host non è online. Un'esecuzione nel cloud usa il Brand Truth e la voce del brand salvati per il progetto. Non può leggere la scansione del sito né le linee guida del brand, che restano sul dispositivo host. Per ogni altro strumento, e nei piani BYOK, l'app riceve un messaggio che segnala che il dispositivo host è spento o disconnesso. Una verifica tecnica della pagina è l'unica eccezione: viene eseguita nel cloud in ogni piano, compresi i piani BYOK, con un limite alle esecuzioni nel cloud per ogni account.
 
 I lavori eseguiti sul dispositivo host vengono eseguiti con l'account connesso lì, quindi la Library che leggono e scrivono è quella di quell'account. La tabella **Lavori recenti degli agenti** nelle Impostazioni mostra cosa è stato chiesto, da quale app e se è terminato.
 

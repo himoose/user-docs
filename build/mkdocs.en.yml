@@ -195,6 +195,7 @@ nav:
   - The Tools Menu: tools/overview.md
   - Instant AI Search Brand Check: tools/instant-brand-check.md
   - AEO Audits: features/aeo-audits.md
+  - Technical Page Check: features/technical-page-check.md
   - Entity Graph: features/entity-graph.md
   - Content Briefs: features/content-briefs.md
   - FAQ Generator: features/faq-generator.md

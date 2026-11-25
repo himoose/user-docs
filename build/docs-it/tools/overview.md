@@ -1,5 +1,5 @@
 ---
-source_hash: e7e6f1bb4dadb22b857f73036d7b32d3fbaf18126ab7439d1d47d861e62269af
+source_hash: 0eafdd7ce65f3539a89eda9cb375c04b789e5ce88badf07de51812b84befcb80
 ---
 !!! note "Traduzione automatica"
     Questa pagina è stata tradotta da un'IA. La versione inglese è quella di riferimento.
@@ -23,6 +23,7 @@ Gli strumenti sono raggruppati in base a ciò che sta cercando di fare.
 | Strumento | Funzione |
 |---|---|
 | [Analizzare una URL con AEO](../features/aeo-audits.md) | Valuta qualsiasi pagina per i motori di risposta |
+| [Verifica tecnica della pagina](../features/technical-page-check.md) | Verifica il codice di una pagina: scansione, indicizzazione, JavaScript, immagini e link |
 | [Acquisire le query fan-out di ChatGPT](../features/fan-out-queries.md) | Mostra le sotto-domande dietro un prompt |
 | [Acquisire le query di grounding di Google AI Mode](../features/grounding-queries.md) | Registra le ricerche che AI Mode esegue per fondare una risposta |
 | [Creare un entity graph](../features/entity-graph.md) | Mappare di che cosa parla il suo sito e come si collega |

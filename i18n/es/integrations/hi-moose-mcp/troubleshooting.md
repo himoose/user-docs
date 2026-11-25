@@ -1,5 +1,5 @@
 ---
-source_hash: 2d1bf6877ec0fc5cb052d23d897a752a11e54f2f83a7f8d1fb0cd5fd4ec2c3ac
+source_hash: e9a262a2cc5adda9e2afc8318999cb7652d21a84341ac88af6243d74304484a8
 ---
 
 # Resolución de problemas
@@ -28,7 +28,14 @@ El audio es lo que más tarda: unos 5 minutos un episodio corto, 9 el estándar 
 
 ## «Esta versión de Hi, Moose todavía no puede ejecutar ...»
 
-El dispositivo anfitrión ejecuta una versión de Hi, Moose más antigua que la que necesita la herramienta. Actualiza Hi, Moose en el dispositivo anfitrión y vuelve a pedirlo. Una revisión de borrador (`review_draft`) necesita la versión 0.9.240 o posterior.
+El dispositivo anfitrión ejecuta una versión de Hi, Moose más antigua que la que necesita la herramienta. Actualiza Hi, Moose en el dispositivo anfitrión y vuelve a pedirlo. Una revisión de borrador (`review_draft`) necesita la versión 0.9.240 o posterior. Una comprobación técnica de página (`technical_page_check`) necesita la versión 0.9.246 o posterior, y su comparación con lo que obtiene la página antigua necesita la versión 0.9.251 o posterior.
+
+## Resultados inesperados de una comprobación técnica de página
+
+- **Una página de vista previa se indica como no indexable.** Los sitios de vista previa y de pruebas suelen estar bloqueados para la búsqueda a propósito. La comprobación indica lo que ve un rastreador. Deja el hallazgo de lado si el bloqueo debe estar ahí, y vuelve a comprobar la página después del lanzamiento.
+- **Falta la comparación con lo que obtiene la página antigua.** Esa parte necesita la dirección de la página antigua, un dispositivo anfitrión que esté en línea y, además, Search Console conectado para el proyecto o resultados de visibilidad guardados. Una comprobación que se ejecutó en la nube la omite. La lista «Not checked» del resultado indica el motivo.
+- **La app dice que se alcanzó el límite de comprobaciones técnicas de página en la nube.** Las ejecuciones en la nube están limitadas a 5 por minuto para cada cuenta, y a 20 al día en el plan gratuito o 200 al día en los planes de pago. Las ejecuciones en un dispositivo anfitrión no se cuentan, así que abre Hi, Moose en el dispositivo anfitrión y vuelve a pedirlo.
+- **Un rastreador aparece como bloqueado, pero tu firewall lo permite.** La comprobación envía sus solicitudes desde Hi, Moose con el nombre del rastreador. Un firewall que comprueba la dirección de red del rastreador puede rechazar estas solicitudes y aun así dejar pasar al rastreador real.
 
 ## La app eligió el proyecto equivocado
 

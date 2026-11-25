@@ -197,6 +197,7 @@ nav:
   - El menú Herramientas: tools/overview.md
   - Comprobación instantánea de marca en búsqueda con IA: tools/instant-brand-check.md
   - AEO Audits: features/aeo-audits.md
+  - Comprobación técnica de página: features/technical-page-check.md
   - Entity Graph: features/entity-graph.md
   - Content Briefs: features/content-briefs.md
   - Generador de FAQ: features/faq-generator.md

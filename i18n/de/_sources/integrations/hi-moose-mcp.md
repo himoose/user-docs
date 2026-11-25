@@ -22,6 +22,7 @@ With the current tools, a connected app can:
 - Write FAQs with FAQPage schema for a saved draft or a page on your site
 - Write key points for a saved draft or a page on your site
 - Review a draft written anywhere before it is published: up to five checked findings, each with the exact passage and the fix, in a fixed shape a person can read or an agent can apply
+- Check the technical side of one page, live or on a preview site before launch: whether search and AI crawlers can fetch it, whether it can be indexed, and what is wrong in its HTML, with a comparison against the page it replaces on request
 - Run an AEO audit on a live page, a saved draft or pasted content, with scores, issues and proposed fixes
 - Plan internal links for a page, a saved draft or pasted content: which crawled pages it should link to, with the anchor text, and which pages should link back to it
 - Answer "are we showing up in AI search for this topic" from the stored visibility results: per engine, whether your brand was mentioned or cited in the latest run and earlier, with a short excerpt from the latest answer
@@ -46,7 +47,7 @@ https://mcp.himoose.com/mcp
 
 ### Model for writing tasks
 
-Under **Settings → Hi, Moose MCP** the account owner also picks the **model for writing tasks**: the model that writes the briefs, drafts, FAQs, key points, content refreshes and AEO audits an MCP app asks for. Featured images use the image model. The default is Claude Sonnet 5.5. The list matches the chat model picker, with models outside your plan greyed out; if a saved model later leaves your plan, writing tasks fall back to the default until you pick another. Team members see which model is in use but cannot change it.
+Under **Settings → Hi, Moose MCP** the account owner also picks the **model for writing tasks**: the model that writes the briefs, drafts, FAQs, key points, content refreshes and AEO audits an MCP app asks for. Featured images use the image model. The default is Claude Sonnet 5.5. The list matches the chat model picker, with models outside your plan greyed out; if a saved model later leaves your plan, writing tasks fall back to the default until you pick another. Team members see which model is in use but cannot change it. A technical page check uses this model for one part only: the comparison with what the old page earns in Google search and AI answers.
 
 ## Connect in Claude
 
@@ -149,9 +150,9 @@ Skills are available on some ChatGPT plans only; OpenAI lists Business, Enterpri
 2. Hi, Moose MCP hands it to the host device, which runs the work with the project's crawl, Brand Truth and research.
 3. The result goes back to the app and is saved in your Library.
 
-A brief, draft, image, FAQ set or key points list takes one to three minutes, a draft review one to two, an AEO audit two to four, and a content refresh three to six. A visibility question answers in a few seconds, and the opportunities list in under a minute. If the app says the work is still running, ask it to check again; it picks the result up when it is ready.
+A brief, draft, image, FAQ set or key points list takes one to three minutes, a draft review one to two, a technical page check one to three, an AEO audit two to four, and a content refresh three to six. A visibility question answers in a few seconds, and the opportunities list in under a minute. If the app says the work is still running, ask it to check again; it picks the result up when it is ready.
 
-On managed plans, briefs, drafts, FAQs, key points, featured images, AEO audits and draft reviews run in Hi, Moose's cloud when the project has no host device or the host is not online. A cloud run uses the Brand Truth and brand voice saved for the project. It cannot read the site crawl or the brand guidelines, which stay on the host device. For every other tool, and on BYOK plans, the app gets a message saying the host device is off or signed out.
+On managed plans, briefs, drafts, FAQs, key points, featured images, AEO audits and draft reviews run in Hi, Moose's cloud when the project has no host device or the host is not online. A cloud run uses the Brand Truth and brand voice saved for the project. It cannot read the site crawl or the brand guidelines, which stay on the host device. For every other tool, and on BYOK plans, the app gets a message saying the host device is off or signed out. A technical page check is the one exception: it runs in the cloud on every plan, BYOK plans included, with a limit on cloud runs for each account.
 
 Jobs that run on the host device run as the account signed in there, so the Library they read and write is that account's Library. The **Recent agent jobs** table in Settings shows what was asked, by which app, and whether it finished.
 

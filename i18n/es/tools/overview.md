@@ -1,5 +1,5 @@
 ---
-source_hash: e7e6f1bb4dadb22b857f73036d7b32d3fbaf18126ab7439d1d47d861e62269af
+source_hash: 0eafdd7ce65f3539a89eda9cb375c04b789e5ce88badf07de51812b84befcb80
 ---
 # El menú Herramientas
 
@@ -18,6 +18,7 @@ Las herramientas se agrupan según lo que usted intenta hacer.
 | Herramienta | Qué hace |
 |---|---|
 | [Auditar una URL con AEO](../features/aeo-audits.md) | Puntúa cualquier página según su preparación para los motores de respuesta |
+| [Comprobación técnica de página](../features/technical-page-check.md) | Comprueba el código de una página en busca de problemas de rastreo, indexación, JavaScript, imágenes y enlaces |
 | [Capturar consultas fan-out de ChatGPT](../features/fan-out-queries.md) | Muestra las subpreguntas que hay detrás de un prompt |
 | [Capturar consultas de grounding de Google AI Mode](../features/grounding-queries.md) | Registra las búsquedas que ejecuta AI Mode para fundamentar una respuesta |
 | [Crear un entity graph](../features/entity-graph.md) | Mapear de qué habla su sitio y cómo se conecta |

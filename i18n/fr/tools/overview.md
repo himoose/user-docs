@@ -1,5 +1,5 @@
 ---
-source_hash: e7e6f1bb4dadb22b857f73036d7b32d3fbaf18126ab7439d1d47d861e62269af
+source_hash: 0eafdd7ce65f3539a89eda9cb375c04b789e5ce88badf07de51812b84befcb80
 ---
 # Le menu Outils
 
@@ -18,6 +18,7 @@ Les outils sont regroupés selon ce que vous cherchez à faire.
 | Outil | Fonction |
 |---|---|
 | [Auditer une URL en AEO](../features/aeo-audits.md) | Évalue n'importe quelle page pour les moteurs de réponse |
+| [Vérification technique de page](../features/technical-page-check.md) | Vérifiez le code d'une page : exploration, indexation, JavaScript, images et liens |
 | [Capturer les requêtes fan-out de ChatGPT](../features/fan-out-queries.md) | Révèle les sous-questions derrière un prompt |
 | [Capturer les requêtes de grounding de Google AI Mode](../features/grounding-queries.md) | Consigne les recherches lancées par AI Mode pour fonder une réponse |
 | [Créer un entity graph](../features/entity-graph.md) | Cartographier ce que votre site établit et comment cela se relie |

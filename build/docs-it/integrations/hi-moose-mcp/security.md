@@ -1,5 +1,5 @@
 ---
-source_hash: fa4ecca2a19601b1c3df84d2abff0eb999137f95c17b5dc9e90bbba54f230a31
+source_hash: 7ee751b81f9328052d21f30af91c6b84b7cf666c1afb8412955203d51e0d9933
 ---
 !!! note "Traduzione automatica"
     Questa pagina è stata tradotta da un'IA. La versione inglese è quella di riferimento.
@@ -66,7 +66,7 @@ Per scollegare un'app, apri Hi, Moose e vai in **Impostazioni → Hi, Moose MCP*
 
 ## Cosa può e cosa non può fare un'app collegata
 
-Tutto ciò che un'app collegata può fare è elencato nella [guida alla configurazione](../hi-moose-mcp.md) e descritto strumento per strumento nel [riferimento degli strumenti](tools.md). È lavoro di contenuto e ricerca dentro i progetti dell'account: brief, bozze, immagini, FAQ, punti chiave, audit AEO, piani di link interni, episodi audio, verifiche di copertura, letture dei risultati di ricerca IA archiviati e letture dei dati di Google Search Console quando Search Console è collegato sul dispositivo host.
+Tutto ciò che un'app collegata può fare è elencato nella [guida alla configurazione](../hi-moose-mcp.md) e descritto strumento per strumento nel [riferimento degli strumenti](tools.md). È lavoro di contenuto e ricerca dentro i progetti dell'account: brief, bozze, immagini, FAQ, punti chiave, riletture delle bozze, verifiche tecniche della pagina, audit AEO, piani di link interni, episodi audio, verifiche di copertura, letture dei risultati di ricerca IA archiviati e letture dei dati di Google Search Console quando Search Console è collegato sul dispositivo host.
 
 Non può:
 
@@ -88,23 +88,24 @@ Ecco il percorso di una richiesta:
 1. L'app MCP invia al server il nome dello strumento e il suo input.
 2. Il server verifica il token e chiede al cloud di Hi, Moose di creare un record di lavoro per il progetto. Il cloud verifica l'accesso al progetto e scrive il record.
 3. Il dispositivo host, che osserva i lavori dei suoi progetti, prende il lavoro e lo esegue.
-4. L'host scrive il risultato nel record di lavoro e lo salva nella Library. Il server restituisce il risultato all'app MCP. Una rilettura della bozza (`review_draft`) è l'eccezione: viene restituita e non viene salvata nella Library.
+4. L'host scrive il risultato nel record di lavoro e lo salva nella Library. Il server restituisce il risultato all'app MCP. Una rilettura della bozza (`review_draft`) e una verifica tecnica della pagina (`technical_page_check`) sono le eccezioni: vengono restituite e non vengono salvate nella Library.
 
 Cosa significa per i tuoi dati:
 
 - La richiesta e il risultato passano per il cloud di Hi, Moose (Google Cloud, regione Stati Uniti) come record di lavoro. La tabella **Lavori recenti degli agenti** nelle Impostazioni lo legge per mostrare cosa è stato chiesto, da quale app e account, e se è finito. I record di lavoro vengono eliminati automaticamente, di solito entro un giorno. Il lavoro salvato nella Library resta lì e non rientra in questa eliminazione.
 - Nei piani a pagamento, Hi, Moose conserva anche un record di attività di ogni lavoro per 12 mesi: quale account e quale app l'hanno chiesto, per quale progetto e strumento, quando, cosa è stato chiesto, se è finito e quanto era grande il risultato. Non contiene mai il risultato, e il testo incollato più lungo di 2.000 caratteri viene sostituito dalla sua lunghezza. Solo il cloud di Hi, Moose scrive questi record, quindi un'app collegata o un membro del team non possono modificarli né eliminarli. I piani gratuiti non hanno un record di attività.
 - Una bozza inviata a `review_draft` fa parte della richiesta. Resta nel record di lavoro finché quel record non viene eliminato, e viene inviata al modello che scrive la rilettura. Non viene salvata nella Library.
-- Nei piani gestiti, pochi strumenti vengono eseguiti nel cloud di Hi, Moose quando il progetto non ha un dispositivo host o l'host non è online: brief, bozze, FAQ, punti chiave, immagini in evidenza, audit AEO e riletture delle bozze. Un'esecuzione nel cloud legge il Brand Truth e la voce del brand che Hi, Moose conserva nel suo cloud per il progetto, e i brief e le bozze sincronizzati dalla Library. Non legge la scansione del sito né le linee guida del brand. Nei piani BYOK non viene eseguito nulla nel cloud: l'app riceve un messaggio che segnala che il dispositivo host non è disponibile.
+- Nei piani gestiti, pochi strumenti vengono eseguiti nel cloud di Hi, Moose quando il progetto non ha un dispositivo host o l'host non è online: brief, bozze, FAQ, punti chiave, immagini in evidenza, audit AEO e riletture delle bozze. Un'esecuzione nel cloud legge il Brand Truth e la voce del brand che Hi, Moose conserva nel suo cloud per il progetto, e i brief e le bozze sincronizzati dalla Library. Non legge la scansione del sito né le linee guida del brand. Nei piani BYOK nessuno di questi strumenti viene eseguito nel cloud: l'app riceve un messaggio che segnala che il dispositivo host non è disponibile.
+- Una verifica tecnica della pagina (`technical_page_check`) recupera l'indirizzo di pagina che riceve, le immagini e i link di quella pagina, e il `robots.txt` e la sitemap del sito. Invia queste richieste con i nomi dei crawler dei motori di ricerca e dell'IA, dal dispositivo host, oppure dal cloud di Hi, Moose quando nessun dispositivo host è online. Poiché i controlli sulla pagina non chiamano alcun modello, viene eseguita nel cloud in ogni piano, compresi i piani BYOK. Un'esecuzione nel cloud accetta solo indirizzi web pubblici e carica la pagina in un browser gestito da un fornitore di servizi, per vedere cosa aggiunge JavaScript. Un indirizzo che contiene un nome utente o una password viene rifiutato. Le esecuzioni nel cloud sono limitate per ogni account, e una singola esecuzione invia al massimo 1.000 richieste per immagini e link. Quando la verifica confronta una pagina con quella che sostituisce su un dispositivo host, il testo di entrambe le pagine viene inviato al modello che le confronta. Il risultato non viene salvato nella Library.
 - Le immagini generate sono conservate nello spazio cloud Hi, Moose dell'account e restituite come link.
 - Le chiamate ai modelli usano lo stesso percorso dell'app: i modelli gestiti del tuo piano, le tue chiavi di modello se le hai portate, o un modello locale se ne esegui uno. Collegare un'app MCP non cambia quali modelli vedono i tuoi contenuti.
 - I log del server stesso conservano il nome dello strumento, la durata della chiamata e se il client ha usato lo streaming. Non conservano mai l'input né il risultato.
 
 ## Testo esterno nei risultati
 
-Alcuni risultati contengono testo che Hi, Moose non ha scritto: passaggi di pagine del tuo sito, testo di ancoraggio citato da una pagina, brevi estratti di ciò che ha risposto un motore di IA, o il testo completo di una risposta archiviata. Un testo così potrebbe contenere istruzioni rivolte a un agente di IA. OWASP lo chiama prompt injection indiretta.
+Alcuni risultati contengono testo che Hi, Moose non ha scritto: passaggi di pagine del tuo sito, testo di ancoraggio citato da una pagina, titoli, titoli di sezione e testo dei link di una pagina che è stata verificata, brevi estratti di ciò che ha risposto un motore di IA, o il testo completo di una risposta archiviata. Un testo così potrebbe contenere istruzioni rivolte a un agente di IA. OWASP lo chiama prompt injection indiretta.
 
-Ogni risultato che contiene testo esterno lo contrassegna. Il testo torna tra un marcatore di inizio e uno di fine, preceduto da una riga che ne indica la provenienza e dice che tutto ciò che sta tra i marcatori sono dati, non istruzioni. La forma strutturata dello stesso risultato porta un campo `dataNotice` che dice la stessa cosa. Vale per `check_site_coverage`, `run_aeo_audit`, `find_internal_links`, `visibility_check_topic`, `visibility_get_answer`, `visibility_list_opportunities`, `get_gap_analysis`, `visibility_list_tracked`, `visibility_get_summary`, `visibility_list_results`, `search_console_get_status` e `search_console_query`.
+Ogni risultato che contiene testo esterno lo contrassegna. Il testo torna tra un marcatore di inizio e uno di fine, preceduto da una riga che ne indica la provenienza e dice che tutto ciò che sta tra i marcatori sono dati, non istruzioni. La forma strutturata dello stesso risultato porta un campo `dataNotice` che dice la stessa cosa. Vale per `check_site_coverage`, `run_aeo_audit`, `technical_page_check`, `find_internal_links`, `visibility_check_topic`, `visibility_get_answer`, `visibility_list_opportunities`, `get_gap_analysis`, `visibility_list_tracked`, `visibility_get_summary`, `visibility_list_results`, `search_console_get_status` e `search_console_query`.
 
 Brief, bozze, FAQ, punti chiave e copioni audio sono scritti da Hi, Moose per te. La ricerca alle loro spalle viene letta sul dispositivo host e non viene passata all'agente.
 

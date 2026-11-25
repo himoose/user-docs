@@ -1,5 +1,5 @@
 ---
-source_hash: 2d1bf6877ec0fc5cb052d23d897a752a11e54f2f83a7f8d1fb0cd5fd4ec2c3ac
+source_hash: e9a262a2cc5adda9e2afc8318999cb7652d21a84341ac88af6243d74304484a8
 ---
 
 # Solução de problemas
@@ -28,7 +28,14 @@ O áudio é o que leva mais tempo: cerca de 5 minutos para um episódio curto, 9
 
 ## "Esta versão do Hi, Moose ainda não consegue executar ..."
 
-O dispositivo host roda uma versão do Hi, Moose mais antiga do que a ferramenta precisa. Atualize o Hi, Moose no dispositivo host e peça de novo. Uma revisão de rascunho (`review_draft`) precisa da versão 0.9.240 ou mais recente.
+O dispositivo host roda uma versão do Hi, Moose mais antiga do que a ferramenta precisa. Atualize o Hi, Moose no dispositivo host e peça de novo. Uma revisão de rascunho (`review_draft`) precisa da versão 0.9.240 ou mais recente. Uma verificação técnica de página (`technical_page_check`) precisa da versão 0.9.246 ou mais recente, e a comparação com o que a página antiga obtém precisa da versão 0.9.251 ou mais recente.
+
+## Resultados inesperados de uma verificação técnica de página
+
+- **Uma página de prévia é informada como não indexável.** Sites de prévia e de homologação costumam ser bloqueados para a busca de propósito. A verificação informa o que um rastreador vê. Desconsidere o achado se o bloqueio for proposital e verifique a página de novo depois do lançamento.
+- **Falta a comparação com o que a página antiga obtém.** Essa parte precisa do endereço da página antiga, de um dispositivo host que esteja online e do Search Console conectado para o projeto ou de resultados de visibilidade guardados. Uma verificação que rodou na nuvem pula essa parte. A lista "Not checked" do resultado dá o motivo.
+- **O app diz que o limite de verificações técnicas de página na nuvem foi atingido.** As execuções na nuvem são limitadas a 5 por minuto por conta, e a 20 por dia no plano gratuito ou 200 por dia nos planos pagos. As execuções em um dispositivo host não são contadas, então abra o Hi, Moose no dispositivo host e peça de novo.
+- **Um rastreador aparece como bloqueado, mas o seu firewall o permite.** A verificação envia as requisições a partir do Hi, Moose com o nome do rastreador. Um firewall que verifica o endereço de rede do rastreador pode recusar essas requisições e ainda assim deixar o rastreador verdadeiro entrar.
 
 ## O app escolheu o projeto errado
 

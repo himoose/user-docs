@@ -1,5 +1,5 @@
 ---
-source_hash: 22c2f348bf32b9505e851bb5587d0646d617edd32122835f0193bc57aa10132a
+source_hash: 723aeeb938523997c4657fa066cdd2d3750ab24500628df41a5032c35ce2340d
 ---
 !!! note "Maschinell übersetzt"
     Diese Seite wurde von einer KI übersetzt. Maßgeblich ist die englische Fassung.
@@ -27,6 +27,7 @@ Jedes Werkzeug außer `list_projects` und `get_result` braucht ein **Projekt**, 
 | Prüfung der Search-Console-Verbindung, Search-Console-Abfrage | Wenige Sekunden |
 | Content-Briefing, Entwurf, FAQs, Kernaussagen, Beitragsbild | Ein bis drei Minuten |
 | Entwurfsdurchsicht | Ein bis zwei Minuten |
+| Technische Seitenprüfung | Ein bis drei Minuten |
 | AEO-Audit | Zwei bis vier Minuten |
 | Inhaltsaktualisierung | Drei bis sechs Minuten |
 | Interne Links | Etwa eine Minute |
@@ -298,6 +299,77 @@ Das Ergebnis beginnt mit einer Zeile „Received“: die Wortzahl sowie die erst
 Markierungen, die Google Docs oder Word hinterlassen, etwa ein umgekehrter Schrägstrich vor manchen Zeichen oder eine leere erste Zeile in einer Tabelle, werden ignoriert.
 
 Fragen Sie: „Sieh diesen Entwurf durch, bevor ich ihn veröffentliche: ...“ oder „Sieh mein Google Doc ‚SBOM-Leitfaden‘ für die Suchanfrage ‚Tools zur SBOM-Erstellung‘ durch.“ oder „Sieh diesen Entwurf einer Produktseite durch und setze die Korrekturen um: ...“
+
+### technical_page_check
+
+Prüft eine einzelne Seite technisch: ob Such- und KI-Crawler sie abrufen können, ob sie indexiert werden kann und was in ihrem HTML nicht stimmt. Es funktioniert für eine Live-Seite und für eine Vorschau- oder Staging-Seite vor dem Livegang. Die Seite muss nicht zur Website des Projekts gehören.
+
+| Eingabe | Pflicht | Bedeutung |
+|---|---|---|
+| url | ja | Die vollständige Adresse der einen Seite, die geprüft werden soll, beginnend mit `https://`. Bis zu 2.000 Zeichen. |
+| oldUrl | nein | Die bestehende Seite, die von dieser Seite ersetzt wird, zum Beispiel die Live-Seite, die durch eine neu gestaltete Vorschauseite ersetzt wird. Das Ergebnis vergleicht dann auch die beiden Seiten. |
+
+Die Seitenprüfungen sind feste Regeln, an denen kein Modell beteiligt ist, dieselbe Seite ergibt also dasselbe Ergebnis. Eine Seite, an der nichts falsch ist, liefert keine Befunde, und das ist ein normales Ergebnis.
+
+Das Ergebnis beginnt mit zwei Antworten:
+
+- **Können Crawler die Seite abrufen?** Je eine Zeile für Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot und Perplexity-User. Jede Zeile ergibt sich aus den `robots.txt`-Regeln für diesen Crawler und aus einem Abruf, der seinen Namen trägt.
+- **Kann die Seite indexiert werden?** Ja oder nein, mit dem genauen Grund: dem Statuscode, einem `noindex`-Tag oder -Header, `robots.txt` oder einer Canonical-URL, die auf eine andere Seite zeigt.
+
+Eine Vorschauseite, die für die Suche gesperrt ist, wird als nicht indexierbar gemeldet, denn das ist es, was ein Crawler sieht. Lassen Sie diesen Befund beiseite, wenn die Sperre beabsichtigt ist.
+
+Danach prüft es:
+
+- Weiterleitungen und Antwortzeit
+- die Canonical-URL und die Sitemap
+- was erst vorhanden ist, nachdem JavaScript gelaufen ist (Text, Überschriften, Links, Titel, Canonical-URL, strukturierte Daten), indem das HTML, das der Server sendet, mit der in einem Browser geladenen Seite verglichen wird
+- den Titel, die Meta-Beschreibung, die Tags für das Teilen, das Sprach-Tag und das Viewport-Tag
+- die Zahl der H1-Überschriften, die Reihenfolge der Überschriften, strukturierte Daten, die sich nicht einlesen lassen, und Platzhaltertext
+- Bilder: ein fehlendes alt-Attribut, die Dateigröße, eine Datei, die viel größer ist, als sie angezeigt wird, fehlende Breite und Höhe, ein Bild am Seitenanfang, das auf spätes Laden eingestellt ist, und Bilder, die nicht laden
+- Links: defekt, weiterleitend, mit einer Vorschau-Adresse ausgeschrieben, ohne Text oder nur mit JavaScript funktionsfähig
+- Seitengewicht für KI-Systeme, die die Seite abrufen: Tokens im rohen HTML, Tokens nach der Umwandlung in Text und Tokens, bevor der Hauptinhalt beginnt
+
+Jeder Befund hat dieselben Felder:
+
+| Feld | Bedeutung |
+|---|---|
+| id | Die Regel, die ihn gemeldet hat, zum Beispiel `h1_multiple` |
+| severity | `problem` oder `minor` |
+| area | `crawlable`, `indexable`, `javascript`, `head_tags`, `structure`, `images`, `links`, `page_weight` oder `old_page` |
+| issue | Was nicht stimmt |
+| where | Das genaue Element, die genaue URL oder der genaue Wert |
+| why | Was das Problem kostet |
+| next | Der Schritt, der zu tun ist |
+| examples | Weitere Stellen, an denen dasselbe Problem auftritt |
+
+Das Ergebnis listet außerdem auf, was geprüft wurde, was nicht geprüft werden konnte und warum, sowie die Fakten zur Seite: Titel, Meta-Beschreibung, Canonical-URL, H1, Wortzahl, Antwortzeit, Weiterleitungen, ob die Website eine `llms.txt`-Datei hat, und die gefundenen Typen strukturierter Daten. Es kommt als lesbarer Text und als strukturiertes JSON mit veröffentlichtem Ausgabeschema zurück, das Teil der Werkzeugliste unter `https://mcp.himoose.com/tools.json` ist.
+
+#### Vergleich mit der Seite, die sie ersetzt
+
+Mit `oldUrl` listet das Ergebnis auch auf, was die alte Seite hat und die neue Seite verloren hat: Titel, Meta-Beschreibung, H1, Abschnittsüberschriften, Textlänge, interne Links, strukturierte Daten und Canonical-URL, und ob sich der Pfad geändert hat und eine Weiterleitung braucht.
+
+Läuft die Prüfung auf einem Host-Gerät, sagt sie auch, was die alte Seite heute erzielt, über die letzten 90 Tage:
+
+- ihre Klicks, Impressionen und durchschnittliche Position bei Google sowie die schützenswerten Suchanfragen, wenn die Search Console für das Projekt verbunden ist
+- wie viele gespeicherte KI-Antworten sie zitieren und zu welchen Prompts, wenn das Projekt gespeicherte Sichtbarkeitsergebnisse hat
+
+Eine Suchanfrage ist schützenswert bei 10 oder mehr Klicks oder bei einer durchschnittlichen Position in den Top 10 mit 100 oder mehr Impressionen. Ein Prompt ist schützenswert, wenn die alte Seite in 3 oder mehr seiner gespeicherten Antworten und in mindestens 10 % davon zitiert wurde.
+
+Ein Modell vergleicht dann die beiden Seiten und warnt nur dort, wo die neue Seite eine dieser Suchanfragen oder einen dieser Prompts nicht mehr beantwortet, gleich in welcher Formulierung. Ein zweiter Modelldurchlauf prüft jede Warnung gegen beide Seiten. Die Zahlen in einer Warnung stammen aus den Daten, nie vom Modell. Diese Warnungen haben den Bereich `old_page` und eine ID, die auf `_at_risk` endet. Keine Warnungen sind ein normales Ergebnis.
+
+Dieser Teil nutzt das [Modell für Schreibaufgaben](../hi-moose-mcp.md#modell-fur-schreibaufgaben) und zählt zur Modellnutzung Ihres Tarifs. In einem kostenlosen verwalteten Tarif läuft er nur, wenn auf dem Host-Gerät ein lokales Modell geladen ist. Eine Prüfung, die in der Cloud läuft, überspringt diesen Teil und sagt das im Ergebnis.
+
+#### Wo sie läuft und welche Grenzen gelten
+
+Eine technische Seitenprüfung läuft auf dem Host-Gerät. Hat das Projekt kein Host-Gerät oder ist der Host nicht online, läuft sie in der Cloud von Hi, Moose. Das gilt für jeden Tarif: kostenlos, bezahlt und BYOK. Ein Lauf in der Cloud überspringt zwei Bildprüfungen, die die Desktop-App brauchen (eine Datei, die viel größer ist, als sie angezeigt wird, und ein Bild am Seitenanfang, das auf spätes Laden eingestellt ist), sowie den Vergleich mit dem, was die alte Seite erzielt. Das Ergebnis nennt jede Prüfung, die übersprungen wurde.
+
+Läufe in der Cloud sind für jedes Konto begrenzt: 5 pro Minute und 20 pro Tag im kostenlosen Tarif oder 200 pro Tag in bezahlten Tarifen. Läufe auf einem Host-Gerät werden nicht gezählt. Ein Lauf sendet höchstens 1.000 Anfragen für Bilder und Links und höchstens 300 an eine einzelne Website.
+
+Die Abrufe tragen den Namen des jeweiligen Crawlers, kommen aber von Hi, Moose: vom Host-Gerät oder aus der Cloud, wenn kein Host-Gerät online ist. Eine Regel auf der Website, die einen Crawler anhand seiner Netzwerkadresse zulässt oder sperrt, ist für die Prüfung deshalb nicht sichtbar. Eine Adresse, die einen Benutzernamen oder ein Passwort enthält, wird abgelehnt. Eine Seite hinter einem Passwort wird als solche gemeldet, und die übrigen Prüfungen beschreiben dann das Passwortformular.
+
+Das Werkzeug prüft eine Seite pro Aufruf. Es beurteilt nicht den Text, bewertet die Seite nicht und führt keine Live-Suche aus. Nutzen Sie `review_draft` für den Text und `run_aeo_audit` für das Inhalts-Audit mit Bewertung. Das Ergebnis wird nicht in der Library gespeichert.
+
+Fragen Sie: „Führe eine technische Seitenprüfung für https://preview.acme.example/pricing aus.“ oder „Prüfe https://preview.acme.example/pricing gegen die Seite, die sie ersetzt, https://acme.example/pricing.“
 
 ### run_aeo_audit
 

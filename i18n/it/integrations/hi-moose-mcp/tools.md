@@ -1,5 +1,5 @@
 ---
-source_hash: 22c2f348bf32b9505e851bb5587d0646d617edd32122835f0193bc57aa10132a
+source_hash: 723aeeb938523997c4657fa066cdd2d3750ab24500628df41a5032c35ce2340d
 ---
 
 # Riferimento degli strumenti
@@ -22,6 +22,7 @@ Ogni strumento tranne `list_projects` e `get_result` riceve un **progetto**, con
 | Verifica del collegamento a Search Console, query di Search Console | Pochi secondi |
 | Brief di contenuto, bozza, FAQ, punti chiave, immagine in evidenza | Da uno a tre minuti |
 | Rilettura della bozza | Da uno a due minuti |
+| Verifica tecnica della pagina | Da uno a tre minuti |
 | Audit AEO | Da due a quattro minuti |
 | Aggiornamento contenuto | Da tre a sei minuti |
 | Link interni | Circa un minuto |
@@ -293,6 +294,77 @@ Il risultato inizia con una riga «Received»: il conteggio delle parole e il pr
 I segni lasciati da Google Docs o Word, come una barra rovesciata prima di alcuni caratteri o una prima riga vuota in una tabella, vengono ignorati.
 
 Chiedi: «Rileggi questa bozza prima che la pubblichi: ...» oppure «Rileggi il mio Google Doc "Guida SBOM" per la query "strumenti per generare SBOM".» oppure «Rileggi questa bozza di pagina prodotto e applica le correzioni: ...»
+
+### technical_page_check
+
+Controlla il lato tecnico di una pagina: se i crawler dei motori di ricerca e dell'IA possono recuperarla, se può essere indicizzata e cosa non va nel suo HTML. Funziona su una pagina pubblicata e su una pagina di anteprima o di staging prima del lancio. La pagina non deve per forza appartenere al sito del progetto.
+
+| Input | Obbligatorio | Significato |
+|---|---|---|
+| url | sì | L'indirizzo completo dell'unica pagina da controllare, che inizia con `https://`. Fino a 2.000 caratteri. |
+| oldUrl | no | La pagina esistente che questa pagina sostituisce, per esempio la pagina pubblicata che una pagina di anteprima ridisegnata sostituirà. Il risultato confronta allora anche le due pagine. |
+
+I controlli sulla pagina sono regole fisse senza alcun modello, quindi la stessa pagina dà lo stesso risultato. Una pagina in cui non c'è nulla che non va non restituisce rilievi, ed è un risultato normale.
+
+Il risultato inizia con due risposte:
+
+- **I crawler possono recuperare la pagina?** Una riga ciascuno per Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot, PerplexityBot e Perplexity-User. Ogni riga deriva dalle regole di `robots.txt` per quel crawler e da un recupero che porta il suo nome.
+- **La pagina può essere indicizzata?** Sì o no, con il motivo esatto: il codice di stato, un tag o un header `noindex`, `robots.txt`, oppure un canonical che punta a un'altra pagina.
+
+Una pagina di anteprima bloccata per la ricerca viene segnalata come non indicizzabile, perché è ciò che vede un crawler. Metti da parte quel rilievo quando il blocco è voluto.
+
+Poi controlla:
+
+- i reindirizzamenti e il tempo di risposta
+- il canonical e la sitemap
+- ciò che esiste solo dopo l'esecuzione di JavaScript (testo, titoli di sezione, link, titolo, canonical, dati strutturati), confrontando l'HTML inviato dal server con la pagina caricata in un browser
+- il titolo, la meta description, i tag di condivisione, il tag della lingua e il tag viewport
+- il numero di H1, l'ordine dei titoli di sezione, i dati strutturati che non possono essere interpretati e il testo segnaposto
+- le immagini: un attributo alt mancante, la dimensione del file, un file molto più grande di come viene mostrato, larghezza e altezza mancanti, un'immagine in cima alla pagina impostata per caricarsi in ritardo e le immagini che non si caricano
+- i link: interrotti, con reindirizzamento, scritti per esteso con un indirizzo di anteprima, senza testo o che funzionano solo con JavaScript
+- il peso della pagina per i sistemi di IA che la recuperano: i token nell'HTML grezzo, i token dopo la conversione in testo e i token prima dell'inizio del contenuto principale
+
+Ogni rilievo ha gli stessi campi:
+
+| Campo | Significato |
+|---|---|
+| id | La regola che lo ha segnalato, per esempio `h1_multiple` |
+| severity | `problem` o `minor` |
+| area | `crawlable`, `indexable`, `javascript`, `head_tags`, `structure`, `images`, `links`, `page_weight` o `old_page` |
+| issue | Cosa non va |
+| where | L'elemento, l'URL o il valore esatto |
+| why | Cosa costa il problema |
+| next | Il passo da fare |
+| examples | Altri punti in cui compare lo stesso problema |
+
+Il risultato elenca anche cosa è stato controllato, cosa non è stato possibile controllare e perché, e i dati della pagina: titolo, meta description, canonical, H1, conteggio delle parole, tempo di risposta, reindirizzamenti, se il sito ha un file `llms.txt` e i tipi di dati strutturati trovati. Torna come testo leggibile e come JSON strutturato con uno schema di output pubblicato, che fa parte dell'elenco degli strumenti su `https://mcp.himoose.com/tools.json`.
+
+#### Confronto con la pagina che sostituisce
+
+Con `oldUrl`, il risultato elenca anche ciò che la vecchia pagina ha e che la nuova pagina ha perso: titolo, meta description, H1, titoli di sezione, lunghezza del testo, link interni, dati strutturati e canonical, e se il percorso è cambiato e serve un reindirizzamento.
+
+Quando la verifica viene eseguita su un dispositivo host, dice anche cosa ottiene oggi la vecchia pagina, negli ultimi 90 giorni:
+
+- i suoi clic, le sue impressioni e la sua posizione media su Google, e le ricerche che vale la pena proteggere, quando Search Console è collegato per il progetto
+- quante risposte IA salvate la citano, e per quali prompt, quando il progetto ha risultati di visibilità salvati
+
+Vale la pena proteggere una ricerca con 10 o più clic, oppure con una posizione media tra le prime 10 e 100 o più impressioni. Vale la pena proteggere un prompt quando la vecchia pagina è stata citata in 3 o più delle sue risposte salvate e in almeno il 10% di esse.
+
+Un modello confronta poi le due pagine e avvisa solo dove la nuova pagina non risponde più, con nessuna formulazione, a una di quelle ricerche o a uno di quei prompt. Una seconda lettura del modello verifica ogni avviso rispetto a entrambe le pagine. I numeri in un avviso vengono dai dati, mai dal modello. Questi avvisi hanno l'area `old_page` e un id che termina con `_at_risk`. Nessun avviso è un risultato normale.
+
+Questa parte usa il [modello per le attività di scrittura](../hi-moose-mcp.md#modello-per-le-attivita-di-scrittura) e conta nell'utilizzo dei modelli del tuo piano. In un piano gestito gratuito viene eseguita solo quando sul dispositivo host è caricato un modello locale. Una verifica eseguita nel cloud salta questa parte e lo dice nel risultato.
+
+#### Dove viene eseguita e i suoi limiti
+
+Una verifica tecnica della pagina viene eseguita sul dispositivo host. Quando il progetto non ha un dispositivo host o l'host non è online, viene eseguita nel cloud di Hi, Moose. Questo vale per ogni piano: gratuito, a pagamento e BYOK. Un'esecuzione nel cloud salta due controlli sulle immagini che richiedono l'app desktop (un file molto più grande di come viene mostrato e un'immagine in cima alla pagina impostata per caricarsi in ritardo) e il confronto con ciò che ottiene la vecchia pagina. Il risultato indica ogni controllo che è stato saltato.
+
+Le esecuzioni nel cloud sono limitate per ogni account: 5 al minuto, e 20 al giorno nel piano gratuito o 200 al giorno nei piani a pagamento. Le esecuzioni su un dispositivo host non vengono contate. Una singola esecuzione invia al massimo 1.000 richieste per immagini e link, e al massimo 300 a uno stesso sito.
+
+I recuperi portano il nome di ogni crawler, ma partono da Hi, Moose: dal dispositivo host, oppure dal cloud quando nessun dispositivo host è online. Una regola del sito che consente o blocca un crawler in base al suo indirizzo di rete non è quindi visibile alla verifica. Un indirizzo che contiene un nome utente o una password viene rifiutato. Una pagina protetta da password viene segnalata come tale, e gli altri controlli descrivono allora il modulo della password.
+
+Lo strumento controlla una pagina per chiamata. Non giudica la scrittura, non assegna un punteggio alla pagina e non esegue ricerche dal vivo. Usa `review_draft` per il testo e `run_aeo_audit` per l'audit dei contenuti con punteggio. Il risultato non viene salvato nella Library.
+
+Chiedi: «Esegui una verifica tecnica della pagina su https://preview.acme.example/pricing.» oppure «Verifica https://preview.acme.example/pricing rispetto alla pagina che sostituisce, https://acme.example/pricing.»
 
 ### run_aeo_audit
 

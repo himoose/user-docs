@@ -1,5 +1,5 @@
 ---
-source_hash: 2d1bf6877ec0fc5cb052d23d897a752a11e54f2f83a7f8d1fb0cd5fd4ec2c3ac
+source_hash: e9a262a2cc5adda9e2afc8318999cb7652d21a84341ac88af6243d74304484a8
 ---
 !!! note "Maschinell übersetzt"
     Diese Seite wurde von einer KI übersetzt. Maßgeblich ist die englische Fassung.
@@ -33,7 +33,14 @@ Audio dauert am längsten: etwa 5 Minuten für eine kurze Episode, 9 für standa
 
 ## „Diese Version von Hi, Moose kann ... noch nicht ausführen“
 
-Auf dem Host-Gerät läuft eine ältere Version von Hi, Moose, als das Werkzeug braucht. Aktualisieren Sie Hi, Moose auf dem Host-Gerät und fragen Sie erneut. Eine Entwurfsdurchsicht (`review_draft`) braucht Version 0.9.240 oder neuer.
+Auf dem Host-Gerät läuft eine ältere Version von Hi, Moose, als das Werkzeug braucht. Aktualisieren Sie Hi, Moose auf dem Host-Gerät und fragen Sie erneut. Eine Entwurfsdurchsicht (`review_draft`) braucht Version 0.9.240 oder neuer. Eine technische Seitenprüfung (`technical_page_check`) braucht Version 0.9.246 oder neuer, und ihr Vergleich mit dem, was die alte Seite erzielt, braucht Version 0.9.251 oder neuer.
+
+## Unerwartete Ergebnisse einer technischen Seitenprüfung
+
+- **Eine Vorschauseite wird als nicht indexierbar gemeldet.** Vorschau- und Staging-Websites sind meist absichtlich für die Suche gesperrt. Die Prüfung meldet, was ein Crawler sieht. Lassen Sie den Befund beiseite, wenn die Sperre gewollt ist, und prüfen Sie die Seite nach dem Livegang erneut.
+- **Der Vergleich mit dem, was die alte Seite erzielt, fehlt.** Dieser Teil braucht die Adresse der alten Seite, ein Host-Gerät, das online ist, und entweder eine für das Projekt verbundene Search Console oder gespeicherte Sichtbarkeitsergebnisse. Eine Prüfung, die in der Cloud gelaufen ist, überspringt ihn. Die Liste „Not checked“ im Ergebnis nennt den Grund.
+- **Die App sagt, die Grenze für technische Seitenprüfungen in der Cloud sei erreicht.** Läufe in der Cloud sind auf 5 pro Minute je Konto begrenzt und auf 20 pro Tag im kostenlosen Tarif oder 200 pro Tag in bezahlten Tarifen. Läufe auf einem Host-Gerät werden nicht gezählt, öffnen Sie also Hi, Moose auf dem Host-Gerät und fragen Sie erneut.
+- **Ein Crawler wird als gesperrt angezeigt, aber Ihre Firewall lässt ihn zu.** Die Prüfung sendet ihre Anfragen von Hi, Moose aus unter dem Namen des Crawlers. Eine Firewall, die die Netzwerkadresse des Crawlers prüft, kann diese Anfragen ablehnen und den echten Crawler trotzdem durchlassen.
 
 ## Die App hat das falsche Projekt gewählt
 
