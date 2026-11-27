@@ -1,5 +1,5 @@
 ---
-source_hash: 6e6abeb88edd31e840aae59d2d0c367d7fe5c9956e8e983e6c9cdf375a8bef5a
+source_hash: 5146a7acfa173f932282544ade822d8742dbd003ed8c61f12d1f095a5cfd5e2c
 ---
 # Paramètres de Visibility
 
@@ -76,7 +76,7 @@ Choisissez quels moteurs sont présélectionnés chaque fois que vous ajoutez un
 | Google AI Mode | API | Payant |
 | Google AI Overviews | API | Payant |
 | Bing Copilot | API | Payant |
-| Bing Copilot (local fetch) | Depuis votre machine | Payant |
+| Bing Copilot (local fetch) | Depuis votre machine | Tous |
 | DeepSeek | API | Payant |
 | Meta AI | API | Payant |
 

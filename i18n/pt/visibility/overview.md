@@ -1,5 +1,5 @@
 ---
-source_hash: 02c545f70047313a4c36954447b568374fe63b2e3f1f0b6f4722c629bbce64da
+source_hash: 1824095c7621f092f6079b716383abfa987a048390a6da416e0133c4912bb329
 ---
 # Visibilidade
 
@@ -154,6 +154,8 @@ Clique em **Executar agora** para uma verificação sob demanda. O comportamento
 - Os **planos gerenciados** rodam pela infraestrutura do Hi, Moose. Se o seu espaço de trabalho não tiver cota suficiente neste mês para o agendamento atual, as execuções agendadas ficam pausadas até você mudar de plano, ajustar sua [frequência de execução](settings.md#agendamento-das-execucoes) ou a cota renovar. O Hi, Moose informa quantas unidades faltam em relação às restantes.
 
 Você pode interromper uma execução antes do fim, e execuções interrompidas por uma atualização do aplicativo retomam em vez de se perderem.
+
+Se você fez a primeira verificação na busca com IA ao se cadastrar na web, o aplicativo a salva como sua primeira execução na primeira vez que você o abre. Essa verificação leu os mecanismos pela nuvem. Sua próxima execução os lê no seu próprio computador, então pode mostrar um resultado diferente.
 
 ## Quanto histórico é mantido
 

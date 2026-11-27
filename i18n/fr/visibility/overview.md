@@ -1,5 +1,5 @@
 ---
-source_hash: 02c545f70047313a4c36954447b568374fe63b2e3f1f0b6f4722c629bbce64da
+source_hash: 1824095c7621f092f6079b716383abfa987a048390a6da416e0133c4912bb329
 ---
 # Visibility
 
@@ -154,6 +154,8 @@ Cliquez sur **Exécuter maintenant** pour une vérification à la demande. Le co
 - **Les forfaits gérés** passent par l'infrastructure de Hi, Moose. S'il ne reste pas assez d'allocation ce mois-ci à votre espace de travail pour la planification en cours, les exécutions planifiées sont suspendues jusqu'à ce que vous changiez de forfait, ajustiez votre [cadence d'exécution](settings.md#planification-des-executions) ou que l'allocation se réinitialise. Hi, Moose vous indique le nombre d'unités nécessaires par rapport à celles restantes.
 
 Vous pouvez interrompre une exécution en cours, et les exécutions interrompues par une mise à jour de l'application reprennent au lieu d'être perdues.
+
+Si vous avez fait la première vérification en recherche IA lors de votre inscription sur le web, l'application l'enregistre comme votre première exécution à sa première ouverture. Cette vérification a lu les moteurs depuis le cloud. Votre exécution suivante les lit sur votre propre ordinateur, elle peut donc afficher un résultat différent.
 
 ## Quel historique est conservé
 

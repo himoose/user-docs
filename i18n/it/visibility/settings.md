@@ -1,5 +1,5 @@
 ---
-source_hash: 6e6abeb88edd31e840aae59d2d0c367d7fe5c9956e8e983e6c9cdf375a8bef5a
+source_hash: 5146a7acfa173f932282544ade822d8742dbd003ed8c61f12d1f095a5cfd5e2c
 ---
 # Impostazioni di Visibility
 
@@ -76,7 +76,7 @@ Scelga quali motori sono preselezionati ogni volta che aggiunge un prompt nel [P
 | Google AI Mode | API | A pagamento |
 | Google AI Overviews | API | A pagamento |
 | Bing Copilot | API | A pagamento |
-| Bing Copilot (local fetch) | Dal suo computer | A pagamento |
+| Bing Copilot (local fetch) | Dal suo computer | Qualsiasi |
 | DeepSeek | API | A pagamento |
 | Meta AI | API | A pagamento |
 

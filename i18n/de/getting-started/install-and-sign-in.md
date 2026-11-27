@@ -1,5 +1,5 @@
 ---
-source_hash: 8752131a2b250a931754464dabe425c465e2c954eb3dd94617a78b498040b2ca
+source_hash: 9bc01855b0157424dffb501a236a7dd2d8433feab195260bede1424a10605b28
 ---
 # Installation und Anmeldung
 
@@ -21,6 +21,8 @@ Sie können im Web oder in der App beginnen, beide Wege enden am selben Ort.
 
 **Im Web** gehen Sie auf [console.himoose.com/sign-up](https://console.himoose.com/sign-up/). Dort wird gefragt, welche Art von Arbeit Sie machen, Ihre Website abgefragt und Ihr Konto mit Google oder per E-Mail angelegt. Kostenlos zum Start, ohne Karte. Anschließend liest Hi, Moose Ihre Website und schlägt die KI-Suchen vor, die sich zu verfolgen lohnen, sodass Sie mit echten Prompts in der App ankommen statt mit einem leeren Bildschirm. Der letzte Schritt gibt Ihnen das Installationsprogramm für Ihr Betriebssystem.
 
+!!! note "Eine zweite Registrierung im Web endet mit einer Prüfung in der KI-Suche"
+    Wenn Sie von der Hi, Moose-Seite kommen, die eine erste Prüfung in der KI-Suche anbietet, finden Sie Ihre Registrierung unter [console.himoose.com/shortlist-check-onboarding](https://console.himoose.com/shortlist-check-onboarding/). Sie hat dieselben ersten Schritte und prüft danach eine Frage in sechs KI-Engines, statt Suchen zum Verfolgen vorzuschlagen.
 **In der App** laden Sie zuerst das Installationsprogramm herunter und legen das Konto vom Anmeldebildschirm aus an. Verloren geht auf keinem der beiden Wege etwas: Der Weg über das Web erledigt die Einrichtung nur schon vor der Installation.
 
 ### 2. App installieren

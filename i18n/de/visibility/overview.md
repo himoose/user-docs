@@ -1,5 +1,5 @@
 ---
-source_hash: 02c545f70047313a4c36954447b568374fe63b2e3f1f0b6f4722c629bbce64da
+source_hash: 1824095c7621f092f6079b716383abfa987a048390a6da416e0133c4912bb329
 ---
 # Visibility
 
@@ -154,6 +154,8 @@ Klicken Sie auf **Jetzt ausführen** für eine Prüfung auf Abruf. Das Verhalten
 - **Verwaltete Tarife** laufen über die Infrastruktur von Hi, Moose. Reicht das Kontingent Ihres Arbeitsbereichs in diesem Monat für den aktuellen Zeitplan nicht aus, pausieren geplante Läufe, bis Sie den Tarif wechseln, Ihre [Laufhäufigkeit](settings.md#zeitplan-fur-laufe) anpassen oder sich das Kontingent zurücksetzt. Hi, Moose nennt Ihnen, wie viele Einheiten nötig sind und wie viele verbleiben.
 
 Sie können einen Lauf vorzeitig beenden, und Läufe, die von einem App-Update unterbrochen werden, setzen fort, statt verloren zu gehen.
+
+Wenn Sie bei der Registrierung im Web die erste Prüfung in der KI-Suche ausgeführt haben, speichert die App sie beim ersten Öffnen als Ihren ersten Lauf. Diese Prüfung hat die Engines aus der Cloud gelesen. Ihr nächster Lauf liest sie auf Ihrem eigenen Computer und kann deshalb ein anderes Ergebnis zeigen.
 
 ## Wie viel Historie aufbewahrt wird
 

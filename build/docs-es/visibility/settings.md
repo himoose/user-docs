@@ -1,5 +1,5 @@
 ---
-source_hash: 6e6abeb88edd31e840aae59d2d0c367d7fe5c9956e8e983e6c9cdf375a8bef5a
+source_hash: 5146a7acfa173f932282544ade822d8742dbd003ed8c61f12d1f095a5cfd5e2c
 ---
 !!! note "Traducción automática"
     Esta página fue traducida por IA. La versión en inglés es la versión autorizada.
@@ -81,7 +81,7 @@ Elija qué motores se preseleccionan cada vez que añade un prompt en el [Prompt
 | Google AI Mode | API | De pago |
 | Google AI Overviews | API | De pago |
 | Bing Copilot | API | De pago |
-| Bing Copilot (local fetch) | Desde su equipo | De pago |
+| Bing Copilot (local fetch) | Desde su equipo | Cualquiera |
 | DeepSeek | API | De pago |
 | Meta AI | API | De pago |
 

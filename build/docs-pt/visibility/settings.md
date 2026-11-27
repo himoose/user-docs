@@ -1,5 +1,5 @@
 ---
-source_hash: 6e6abeb88edd31e840aae59d2d0c367d7fe5c9956e8e983e6c9cdf375a8bef5a
+source_hash: 5146a7acfa173f932282544ade822d8742dbd003ed8c61f12d1f095a5cfd5e2c
 ---
 !!! note "Tradução automática"
     Esta página foi traduzida por IA. A versão em inglês é a versão oficial.
@@ -81,7 +81,7 @@ Escolha quais mecanismos ficam pré-selecionados sempre que você adiciona um pr
 | Google AI Mode | API | Pago |
 | Google AI Overviews | API | Pago |
 | Bing Copilot | API | Pago |
-| Bing Copilot (local fetch) | Da sua máquina | Pago |
+| Bing Copilot (local fetch) | Da sua máquina | Qualquer |
 | DeepSeek | API | Pago |
 | Meta AI | API | Pago |
 

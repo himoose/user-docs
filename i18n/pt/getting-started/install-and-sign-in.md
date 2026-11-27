@@ -1,5 +1,5 @@
 ---
-source_hash: 8752131a2b250a931754464dabe425c465e2c954eb3dd94617a78b498040b2ca
+source_hash: 9bc01855b0157424dffb501a236a7dd2d8433feab195260bede1424a10605b28
 ---
 # Instalação e login
 
@@ -21,6 +21,8 @@ Você pode começar na web ou no aplicativo: os dois caminhos terminam no mesmo 
 
 **Na web**, vá para [console.himoose.com/sign-up](https://console.himoose.com/sign-up/). Ele pergunta que tipo de trabalho você faz, pega seu site e cria sua conta com Google ou e-mail. Grátis para começar, sem cartão. Depois ele lê seu site e sugere as buscas com IA que valem a pena monitorar, de modo que você chega ao aplicativo com prompts reais já configurados, em vez de uma tela vazia. O último passo entrega o instalador do seu sistema operacional.
 
+!!! note "Um segundo cadastro na web termina com uma verificação na busca com IA"
+    Se você veio da página do Hi, Moose que oferece uma primeira verificação na busca com IA, seu cadastro fica em [console.himoose.com/shortlist-check-onboarding](https://console.himoose.com/shortlist-check-onboarding/). Ele tem os mesmos primeiros passos e depois verifica uma pergunta em seis mecanismos de IA, em vez de sugerir buscas para monitorar.
 **No aplicativo**, baixe o instalador primeiro e crie a conta pela tela de login. Nada se perde de nenhum dos dois jeitos: o fluxo da web apenas adianta o trabalho de configuração antes da instalação.
 
 ### 2. Instale o aplicativo

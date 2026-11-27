@@ -1,5 +1,5 @@
 ---
-source_hash: 6e6abeb88edd31e840aae59d2d0c367d7fe5c9956e8e983e6c9cdf375a8bef5a
+source_hash: 5146a7acfa173f932282544ade822d8742dbd003ed8c61f12d1f095a5cfd5e2c
 ---
 # Visibility-Einstellungen
 
@@ -76,7 +76,7 @@ Wählen Sie, welche Maschinen vorausgewählt sind, wenn Sie im [Prompt Manager](
 | Google AI Mode | API | Kostenpflichtig |
 | Google AI Overviews | API | Kostenpflichtig |
 | Bing Copilot | API | Kostenpflichtig |
-| Bing Copilot (local fetch) | Von Ihrem Rechner | Kostenpflichtig |
+| Bing Copilot (local fetch) | Von Ihrem Rechner | Alle |
 | DeepSeek | API | Kostenpflichtig |
 | Meta AI | API | Kostenpflichtig |
 

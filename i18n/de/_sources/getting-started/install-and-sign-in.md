@@ -18,6 +18,8 @@ You can start on the web or in the app — both end up in the same place.
 
 **On the web**, go to [console.himoose.com/sign-up](https://console.himoose.com/sign-up/). It asks what kind of work you do, takes your website, and creates your account with Google or email. Free to start, no card. It then reads your site and suggests the AI searches worth tracking, so you arrive in the app with real prompts already set up rather than an empty screen. The last step hands you the installer for your operating system.
 
+!!! note "A second web sign-up ends with one AI search check"
+    If you came from the Hi, Moose page that offers a first AI search check, your sign-up is at [console.himoose.com/shortlist-check-onboarding](https://console.himoose.com/shortlist-check-onboarding/). It has the same first steps, then checks one question on six AI engines instead of suggesting searches to track.
 **In the app**, download the installer first and create the account from the sign-in screen instead. Nothing is lost either way — the web flow just does the setup work before you install.
 
 ### 2. Install the app

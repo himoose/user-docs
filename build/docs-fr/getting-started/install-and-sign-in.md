@@ -1,5 +1,5 @@
 ---
-source_hash: 8752131a2b250a931754464dabe425c465e2c954eb3dd94617a78b498040b2ca
+source_hash: 9bc01855b0157424dffb501a236a7dd2d8433feab195260bede1424a10605b28
 ---
 !!! note "Traduction automatique"
     Cette page a été traduite par IA. La version anglaise fait foi.
@@ -26,6 +26,8 @@ Vous pouvez commencer sur le web ou dans l'application : les deux chemins mènen
 
 **Sur le web**, rendez-vous sur [console.himoose.com/sign-up](https://console.himoose.com/sign-up/). On vous demande quel type de travail vous faites, on récupère votre site web et votre compte est créé avec Google ou par e-mail. Gratuit pour démarrer, sans carte. L'outil lit ensuite votre site et propose les recherches IA qui méritent d'être suivies, si bien que vous arrivez dans l'application avec de vrais prompts déjà en place plutôt qu'avec un écran vide. La dernière étape vous remet le programme d'installation correspondant à votre système.
 
+!!! note "Une deuxième inscription sur le web se termine par une vérification en recherche IA"
+    Si vous venez de la page Hi, Moose qui propose une première vérification en recherche IA, votre inscription se trouve sur [console.himoose.com/shortlist-check-onboarding](https://console.himoose.com/shortlist-check-onboarding/). Elle comporte les mêmes premières étapes, puis vérifie une question sur six moteurs d'IA au lieu de proposer des recherches à suivre.
 **Dans l'application**, téléchargez d'abord le programme d'installation et créez le compte depuis l'écran de connexion. Rien n'est perdu dans un cas comme dans l'autre : le parcours web fait simplement le travail de configuration avant l'installation.
 
 ### 2. Installez l'application

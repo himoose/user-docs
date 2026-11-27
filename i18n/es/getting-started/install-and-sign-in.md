@@ -1,5 +1,5 @@
 ---
-source_hash: 8752131a2b250a931754464dabe425c465e2c954eb3dd94617a78b498040b2ca
+source_hash: 9bc01855b0157424dffb501a236a7dd2d8433feab195260bede1424a10605b28
 ---
 # Instalación e inicio de sesión
 
@@ -21,6 +21,8 @@ Puede empezar en la web o en la aplicación: ambos caminos acaban en el mismo si
 
 **En la web**, vaya a [console.himoose.com/sign-up](https://console.himoose.com/sign-up/). Le pregunta a qué se dedica, le pide su sitio web y crea su cuenta con Google o con un correo electrónico. Gratis para empezar, sin tarjeta. Después lee su sitio y le propone las búsquedas con IA que merece la pena supervisar, de modo que llegue a la aplicación con prompts reales ya configurados en lugar de con una pantalla vacía. El último paso le entrega el instalador de su sistema operativo.
 
+!!! note "Un segundo registro en la web termina con una comprobación en búsqueda con IA"
+    Si llegó desde la página de Hi, Moose que ofrece una primera comprobación en búsqueda con IA, su registro está en [console.himoose.com/shortlist-check-onboarding](https://console.himoose.com/shortlist-check-onboarding/). Tiene los mismos primeros pasos y después comprueba una pregunta en seis motores de IA, en lugar de proponer búsquedas que supervisar.
 **En la aplicación**, descargue primero el instalador y cree la cuenta desde la pantalla de inicio de sesión. No se pierde nada por ninguna de las dos vías: el recorrido web simplemente adelanta el trabajo de configuración antes de instalar.
 
 ### 2. Instale la aplicación

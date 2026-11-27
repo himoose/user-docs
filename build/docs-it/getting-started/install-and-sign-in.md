@@ -1,5 +1,5 @@
 ---
-source_hash: 8752131a2b250a931754464dabe425c465e2c954eb3dd94617a78b498040b2ca
+source_hash: 9bc01855b0157424dffb501a236a7dd2d8433feab195260bede1424a10605b28
 ---
 !!! note "Traduzione automatica"
     Questa pagina è stata tradotta da un'IA. La versione inglese è quella di riferimento.
@@ -26,6 +26,8 @@ Può partire dal web o dall'app: entrambe le strade arrivano nello stesso posto.
 
 **Sul web**, vada su [console.himoose.com/sign-up](https://console.himoose.com/sign-up/). Le chiede che tipo di lavoro fa, prende il suo sito e crea l'account con Google o con un'e-mail. Gratis per iniziare, senza carta. Poi legge il suo sito e propone le ricerche con IA che vale la pena monitorare, così arriva nell'app con prompt reali già impostati anziché con una schermata vuota. L'ultimo passaggio le consegna l'installer per il suo sistema operativo.
 
+!!! note "Una seconda registrazione sul web termina con un controllo nella ricerca con IA"
+    Se arriva dalla pagina di Hi, Moose che offre un primo controllo nella ricerca con IA, la sua registrazione è su [console.himoose.com/shortlist-check-onboarding](https://console.himoose.com/shortlist-check-onboarding/). Ha gli stessi primi passaggi, poi controlla una domanda su sei motori IA invece di proporre ricerche da monitorare.
 **Nell'app**, scarichi prima l'installer e crei l'account dalla schermata di accesso. Non si perde nulla in nessuno dei due casi: il percorso web si limita a fare il lavoro di configurazione prima dell'installazione.
 
 ### 2. Installi l'app

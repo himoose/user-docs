@@ -1,5 +1,5 @@
 ---
-source_hash: 02c545f70047313a4c36954447b568374fe63b2e3f1f0b6f4722c629bbce64da
+source_hash: 1824095c7621f092f6079b716383abfa987a048390a6da416e0133c4912bb329
 ---
 !!! note "Traduzione automatica"
     Questa pagina è stata tradotta da un'IA. La versione inglese è quella di riferimento.
@@ -159,6 +159,8 @@ Faccia clic su **Esegui ora** per un controllo su richiesta. Il comportamento di
 - **I piani gestiti** passano dall'infrastruttura di Hi, Moose. Se al suo spazio di lavoro non resta abbastanza dotazione questo mese per la pianificazione attuale, le esecuzioni programmate si sospendono finché non cambia piano, non modifica la sua [frequenza di esecuzione](settings.md#pianificazione-delle-esecuzioni) o la dotazione non si rinnova. Hi, Moose le indica quante unità servono rispetto a quelle rimaste.
 
 Può interrompere un'esecuzione in anticipo, e le esecuzioni interrotte da un aggiornamento dell'app riprendono invece di andare perse.
+
+Se ha fatto il primo controllo nella ricerca con IA quando si è registrato sul web, l'app lo salva come la sua prima esecuzione la prima volta che la apre. Quel controllo ha letto i motori dal cloud. La sua esecuzione successiva li legge sul suo computer, quindi può mostrare un risultato diverso.
 
 ## Quanta cronologia viene conservata
 

@@ -1,5 +1,5 @@
 ---
-source_hash: 02c545f70047313a4c36954447b568374fe63b2e3f1f0b6f4722c629bbce64da
+source_hash: 1824095c7621f092f6079b716383abfa987a048390a6da416e0133c4912bb329
 ---
 # Visibility
 
@@ -154,6 +154,8 @@ Pulse **Ejecutar ahora** para una comprobación bajo demanda. El comportamiento 
 - **Los planes gestionados** se ejecutan a través de la infraestructura de Hi, Moose. Si a su espacio de trabajo no le queda asignación suficiente este mes para la programación actual, las ejecuciones programadas se pausan hasta que cambie de plan, ajuste su [cadencia de ejecución](settings.md#programacion-de-ejecuciones) o se reinicie la asignación. Hi, Moose le indica cuántas unidades hacen falta frente a las restantes.
 
 Puede detener una ejecución antes de tiempo, y las ejecuciones interrumpidas por una actualización de la aplicación se reanudan en lugar de perderse.
+
+Si hizo la primera comprobación en búsqueda con IA al registrarse en la web, la aplicación la guarda como su primera ejecución la primera vez que la abre. Esa comprobación leyó los motores desde la nube. Su siguiente ejecución los lee en su propio ordenador, así que puede mostrar un resultado distinto.
 
 ## Cuánto historial se conserva
 

@@ -73,7 +73,7 @@ Choose which engines are pre-selected whenever you add a new prompt in [Prompt M
 | Google AI Mode | API | Paid |
 | Google AI Overviews | API | Paid |
 | Bing Copilot | API | Paid |
-| Bing Copilot (local fetch) | From your machine | Paid |
+| Bing Copilot (local fetch) | From your machine | Any |
 | DeepSeek | API | Paid |
 | Meta AI | API | Paid |
 

@@ -152,6 +152,8 @@ Click **Run now** for an on-demand check. Behavior depends on your [plan](../get
 
 You can stop a run early, and runs interrupted by an app update resume rather than being lost.
 
+If you ran the first AI search check when you signed up on the web, the app saves it as your first run the first time you open it. That check read the engines from the cloud. Your next run reads them on your own computer, so it can show a different result.
+
 ## How much history is kept
 
 Every observation a run produces is archived locally, so trends, comparisons, and the Mentions and Citations tables can look further back than the last few runs. The archive holds up to **400 days** per workspace, and up to 200,000 observations; beyond either limit the oldest rows are dropped.
