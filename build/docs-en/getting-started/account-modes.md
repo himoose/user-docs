@@ -29,8 +29,8 @@ Preview Mode is the free way to try Hi, Moose. It is genuinely local: 1 project,
 - Connections: WordPress, Webflow, Grav, [Google Search Console](../integrations/google-search-console.md)
 - Limited live search and competitor data, limited AI quality, limited export options
 
-!!! warning "Preview Mode needs a local model for scoring and audits"
-    Preview Mode has no included cloud AI allowance. [AEO audits](../features/aeo-audits.md), and the sentiment, narrative, and feature-parity scoring on [visibility runs](../visibility/overview.md), only run once you've activated a local Gemma 4 model in **Settings → Local Model**. Until one is active, those checks are skipped rather than run in the cloud.
+!!! warning "Preview Mode needs a local model for scoring, and audits are more reliable on one"
+    Preview Mode has no included cloud AI allowance. The sentiment, narrative, and feature-parity scoring on [visibility runs](../visibility/overview.md) only runs once you've activated a local Gemma 4 model in **Settings → Local Model**. Until one is active, those checks are skipped rather than run in the cloud. [AEO audits](../features/aeo-audits.md) run on the local model too. Without one, Hi, Moose offers to try the audit on Google's free hosted Gemma 4 model, whose availability and speed can be mixed.
 
 ### BYOK Free
 

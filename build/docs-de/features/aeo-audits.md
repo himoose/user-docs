@@ -1,5 +1,5 @@
 ---
-source_hash: 8d507a868f7b497bde6ab6ed4a9826d17aab12195b04317adea91787622fcc6a
+source_hash: b9bd94c09cda314fccab00caa0aa9158c9f6c2c426d57472ae106fffffeb9d05
 ---
 !!! note "Maschinell übersetzt"
     Diese Seite wurde von einer KI übersetzt. Maßgeblich ist die englische Fassung.
@@ -76,7 +76,7 @@ AEO Audits erfinden niemals Belege. Kann Hi, Moose die Belege nicht sammeln oder
 
 ## Berechtigungen je Tarif
 
-- **Preview Mode (kostenlos)** führt Audits auf einem aktivierten lokalen Gemma-4-Modell aus. Ein kostenloses monatliches Kontingent für Cloud-Audits gibt es nicht mehr: Richten Sie ein [lokales Modell](../getting-started/settings.md#local-model) ein, und Audits sind kostenfrei, so oft Sie möchten.
+- **Preview Mode (kostenlos)** führt Audits auf einem aktivierten lokalen Gemma-4-Modell aus. Ein kostenloses monatliches Kontingent für Cloud-Audits gibt es nicht mehr: Richten Sie ein [lokales Modell](../getting-started/settings.md#local-model) ein, und Audits sind kostenfrei, so oft Sie möchten. Ist beim Start eines Audits kein lokales Modell bereit, fragt Hi, Moose, ob Sie eines herunterladen oder das Audit mit dem kostenlosen, von Google gehosteten Gemma-4-Modell versuchen möchten. Verfügbarkeit und Geschwindigkeit des gehosteten Modells können schwanken. Kann es das Audit nicht abschließen, teilt Hi, Moose das mit und verweist auf das lokale Modell.
 - **BYOK-Tarife** führen Audits lokal mit Ihrem eigenen OpenRouter-Schlüssel aus.
 - **Verwaltete Tarife** nutzen die verwalteten Modelle von Hi, Moose über das übliche Guthaben Ihres Kontos. Eine gesonderte Währung „Audit-Guthaben" gibt es nicht.
 

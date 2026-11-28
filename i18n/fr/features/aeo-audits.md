@@ -1,5 +1,5 @@
 ---
-source_hash: 8d507a868f7b497bde6ab6ed4a9826d17aab12195b04317adea91787622fcc6a
+source_hash: b9bd94c09cda314fccab00caa0aa9158c9f6c2c426d57472ae106fffffeb9d05
 ---
 # AEO Audits
 
@@ -71,7 +71,7 @@ Les AEO audits n'inventent jamais de preuves. Si Hi, Moose ne parvient pas à co
 
 ## Droits selon le forfait
 
-- **Preview Mode (gratuit)** exécute les audits sur un modèle local Gemma 4 activé. Il n'y a plus d'allocation mensuelle gratuite d'audits dans le cloud : installez un [modèle local](../getting-started/settings.md#local-model) et les audits sont gratuits, aussi souvent que vous le souhaitez.
+- **Preview Mode (gratuit)** exécute les audits sur un modèle local Gemma 4 activé. Il n'y a plus d'allocation mensuelle gratuite d'audits dans le cloud : installez un [modèle local](../getting-started/settings.md#local-model) et les audits sont gratuits, aussi souvent que vous le souhaitez. Si aucun modèle local n'est prêt au lancement d'un audit, Hi, Moose vous demande si vous voulez en télécharger un ou tenter l'audit avec le modèle Gemma 4 gratuit hébergé par Google. La disponibilité et la vitesse du modèle hébergé peuvent varier. S'il ne peut pas terminer l'audit, Hi, Moose vous le signale et vous oriente vers le modèle local.
 - **Les forfaits BYOK** exécutent les audits en local avec votre propre clé OpenRouter.
 - **Les forfaits gérés** utilisent les modèles gérés de Hi, Moose sur le solde de crédits habituel de votre compte. Il n'y a pas de monnaie distincte de « crédits d'audit » à suivre.
 

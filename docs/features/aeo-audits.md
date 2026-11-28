@@ -68,7 +68,7 @@ AEO audits never fabricate evidence. If Hi, Moose can't collect the evidence or 
 
 ## Entitlements
 
-- **Preview Mode (Free)** runs audits on an activated local Gemma 4 model. There is no longer a free monthly allowance of cloud-run audits — set up a [local model](../getting-started/settings.md#local-model) and audits are free to run, as often as you like.
+- **Preview Mode (Free)** runs audits on an activated local Gemma 4 model. There is no longer a free monthly allowance of cloud-run audits — set up a [local model](../getting-started/settings.md#local-model) and audits are free to run, as often as you like. If no local model is ready when you start an audit, Hi, Moose asks whether to download one or try the audit on Google's free hosted Gemma 4 model. The hosted model's availability and speed can be mixed. If it cannot finish the audit, Hi, Moose says so and points you to the local model.
 - **BYOK plans** run audits locally using your own OpenRouter key.
 - **Managed plans** use Hi, Moose's managed models under your account's normal credit balance. There's no separate "audit credit" currency to track.
 

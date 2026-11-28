@@ -1,5 +1,5 @@
 ---
-source_hash: 8d507a868f7b497bde6ab6ed4a9826d17aab12195b04317adea91787622fcc6a
+source_hash: b9bd94c09cda314fccab00caa0aa9158c9f6c2c426d57472ae106fffffeb9d05
 ---
 !!! note "Traducción automática"
     Esta página fue traducida por IA. La versión en inglés es la versión autorizada.
@@ -76,7 +76,7 @@ Las AEO audits nunca inventan evidencias. Si Hi, Moose no puede recopilar las ev
 
 ## Derechos según el plan
 
-- **Preview Mode (gratuito)** ejecuta las auditorías con un modelo local Gemma 4 activado. Ya no hay una asignación gratuita mensual de auditorías en la nube: configure un [modelo local](../getting-started/settings.md#local-model) y las auditorías serán gratuitas, tantas veces como quiera.
+- **Preview Mode (gratuito)** ejecuta las auditorías con un modelo local Gemma 4 activado. Ya no hay una asignación gratuita mensual de auditorías en la nube: configure un [modelo local](../getting-started/settings.md#local-model) y las auditorías serán gratuitas, tantas veces como quiera. Si no hay un modelo local listo al iniciar una auditoría, Hi, Moose le pregunta si quiere descargar uno o probar la auditoría con el modelo Gemma 4 gratuito alojado por Google. La disponibilidad y la velocidad del modelo alojado pueden variar. Si no puede terminar la auditoría, Hi, Moose se lo indica y le remite al modelo local.
 - **Los planes BYOK** ejecutan las auditorías en local con su propia clave de OpenRouter.
 - **Los planes gestionados** utilizan los modelos gestionados de Hi, Moose con el saldo de créditos normal de su cuenta. No hay una moneda aparte de «créditos de auditoría» que controlar.
 

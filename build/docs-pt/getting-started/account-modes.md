@@ -1,5 +1,5 @@
 ---
-source_hash: 960f0dbd50173fe28dd1e5f45be647ca26e5498dfa1dda3cf154efbeb41ea704
+source_hash: 1c2fda9e38f857f909c1c0502576d32de93aed46030af454b96252d4e41861a1
 ---
 !!! note "Tradução automática"
     Esta página foi traduzida por IA. A versão em inglês é a versão oficial.
@@ -37,8 +37,8 @@ O Preview Mode é a forma gratuita de experimentar o Hi, Moose. Ele é realmente
 - Conexões: WordPress, Webflow, Grav, [Google Search Console](../integrations/google-search-console.md)
 - Dados limitados de busca em tempo real e de concorrentes, qualidade de IA limitada, opções de exportação limitadas
 
-!!! warning "O Preview Mode precisa de um modelo local para pontuação e auditorias"
-    O Preview Mode não inclui nenhuma cota de IA na nuvem. As [auditorias de AEO](../features/aeo-audits.md) e a avaliação de sentimento, narrativa e paridade de recursos nas [execuções de visibilidade](../visibility/overview.md) só funcionam depois que você ativa um modelo local Gemma 4 em **Configurações → Local Model**. Enquanto não houver um ativo, essas verificações são puladas em vez de rodarem na nuvem.
+!!! warning "O Preview Mode precisa de um modelo local para pontuação, e as auditorias são mais confiáveis com um"
+    O Preview Mode não inclui nenhuma cota de IA na nuvem. A avaliação de sentimento, narrativa e paridade de recursos nas [execuções de visibilidade](../visibility/overview.md) só funciona depois que você ativa um modelo local Gemma 4 em **Configurações → Local Model**. Enquanto não houver um ativo, essas verificações são puladas em vez de rodarem na nuvem. As [auditorias de AEO](../features/aeo-audits.md) também rodam no modelo local. Sem um modelo local, o Hi, Moose oferece tentar a auditoria no modelo Gemma 4 gratuito hospedado pelo Google, cuja disponibilidade e velocidade podem variar.
 
 ### BYOK Free
 
